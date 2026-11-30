@@ -578,6 +578,10 @@
             android:launchMode="singleTop"
             android:theme="@style/PlayerTheme" />
         <activity
+            android:name=".views.activity.viewer.pager.MediaPagerActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+            android:theme="@style/MediaPagerTheme" />
+        <activity
             android:name=".views.activity.camera.CameraActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"

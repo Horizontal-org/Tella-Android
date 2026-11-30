@@ -35,6 +35,7 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
     private val zoomInterpolator = AccelerateDecelerateInterpolator()
     private var logText = ""
     private var handlingDismiss = false
+    private var multiTouchGesture = false
     private var touchSlop: Float = 0F
     private var oldScale = MIN_SCALE
     private var panAnimator: ValueAnimator? = null
@@ -71,7 +72,9 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
         touchSlop = ViewConfiguration.get(context).scaledTouchSlop.toFloat()
         initTextPaint()
         scaleType = ScaleType.MATRIX
-        scaleDetector = ScaleGestureDetector(context, scaleListener)
+        scaleDetector = ScaleGestureDetector(context, scaleListener).apply {
+            isQuickScaleEnabled = false
+        }
         scroller = OverScroller(context, DecelerateInterpolator())
         tapDetector = GestureDetector(context, object : GestureDetector.SimpleOnGestureListener() {
             override fun onDoubleTap(e: MotionEvent): Boolean {
@@ -82,7 +85,7 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
             }
 
             override fun onSingleTapConfirmed(e: MotionEvent): Boolean {
-                onClickListener?.onClick(this@ZoomImageView)
+                performClick()
                 return true
             }
 
@@ -96,7 +99,8 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
                 distanceX: Float,
                 distanceY: Float
             ): Boolean {
-                if (scaleDetector.isInProgress) return false
+                if (scaleDetector.isInProgress || multiTouchGesture || e2.pointerCount > 1) return false
+                displayRect?.let(preEventImgRect::set)
                 val xAbs = distanceX.absoluteValue
                 val yAbs = distanceY.absoluteValue
                 if (currentScale <= MIN_SCALE) {
@@ -108,8 +112,8 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
                 } else {
                     panImage(distanceX, distanceY)
                 }
-                var disallowParentIntercept = true
-                if (!disallowPagingWhenZoomed) {
+                var disallowParentIntercept = currentScale > MIN_SCALE || handlingDismiss
+                if (disallowParentIntercept && !disallowPagingWhenZoomed) {
                     if (handlingDismiss) {
                         disallowParentIntercept = true
                     } else if (xAbs > yAbs) {
@@ -136,9 +140,9 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
                 velocityX: Float,
                 velocityY: Float
             ): Boolean {
-                if (currentZoom <= MIN_SCALE) return false
-                val maxX = (preEventImgRect.width() - viewWidth).toInt()
-                val maxY = (preEventImgRect.height() - viewHeight).toInt()
+                if (currentZoom <= MIN_SCALE || multiTouchGesture || scaleDetector.isInProgress) return false
+                val maxX = (preEventImgRect.width() - viewWidth).toInt().coerceAtLeast(0)
+                val maxY = (preEventImgRect.height() - viewHeight).toInt().coerceAtLeast(0)
                 flingRunnable.lastX = -preEventImgRect.left
                 flingRunnable.lastY = -preEventImgRect.top
                 scroller.fling(
@@ -179,23 +183,42 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
 
     @SuppressLint("ClickableViewAccessibility")
     override fun onTouchEvent(event: MotionEvent?): Boolean {
-        val disallowIntercept =
-            currentScale > MIN_SCALE || scaleDetector.isInProgress || handlingDismiss
-        if (event?.action == MotionEvent.ACTION_UP) {
-            if (handlingDismiss) {
-                if (currentTransY.absoluteValue > dismissThreshold) {
-                    onDismiss.invoke()
-                } else {
-                    animatePan(0F, currentTransY, 0F, 0F, dismissProgress)
+        event ?: return false
+        when (event.actionMasked) {
+            MotionEvent.ACTION_DOWN -> multiTouchGesture = false
+            MotionEvent.ACTION_POINTER_DOWN -> multiTouchGesture = true
+        }
+        // Both detectors must receive every event, including DOWN. Short circuiting
+        // their results prevents ScaleGestureDetector from recognising a pinch.
+        parent?.requestDisallowInterceptTouchEvent(
+            currentScale > MIN_SCALE || event.pointerCount > 1 || multiTouchGesture || handlingDismiss
+        )
+        scaleDetector.onTouchEvent(event)
+        tapDetector.onTouchEvent(event)
+        when (event.actionMasked) {
+            MotionEvent.ACTION_UP -> {
+                if (handlingDismiss) {
+                    if (currentTransY > dismissThreshold) {
+                        onDismiss.invoke()
+                        handlingDismiss = false
+                    } else {
+                        animatePan(0F, currentTransY, 0F, 0F, dismissProgress)
+                    }
                 }
+                parent?.requestDisallowInterceptTouchEvent(false)
+            }
+            MotionEvent.ACTION_CANCEL -> {
+                if (handlingDismiss) animatePan(0F, currentTransY, 0F, 0F, dismissProgress)
+                parent?.requestDisallowInterceptTouchEvent(false)
             }
         }
-        parent?.requestDisallowInterceptTouchEvent(disallowIntercept)
-        return event?.let { tapDetector.onTouchEvent(it) } == true || return event?.let {
-            scaleDetector.onTouchEvent(
-                it
-            )
-        } == true || return true
+        return true
+    }
+
+    override fun performClick(): Boolean {
+        super.performClick()
+        onClickListener?.onClick(this)
+        return true
     }
 
     private fun setZoom(scale: Float, x: Float, y: Float) {
@@ -233,9 +256,8 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
     override fun setImageDrawable(drawable: Drawable?) {
         super.setImageDrawable(drawable)
         if (drawable != null) {
-            onDrawableLoaded.invoke()
             resetZoom()
-            zoomMatrix.set(imageMatrix)
+            onDrawableLoaded.invoke()
         }
     }
 
@@ -247,22 +269,38 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
     }
 
     fun resetZoom() {
-        val tempSrc = RectF(0F, 0F, drawableWidth.toFloat(), drawableHeight.toFloat())
-        val tempDst = RectF(0F, 0F, viewWidth.toFloat(), viewHeight.toFloat())
-        baseMatrix.setRectToRect(tempSrc, tempDst, Matrix.ScaleToFit.CENTER)
-        setScaleAbsolute(MIN_SCALE, viewWidth / 2F, viewHeight / 2F)
-        imageMatrix = baseMatrix
+        cancelAnimation()
+        panAnimator?.cancel()
+        removeCallbacks(flingRunnable)
+        scroller.forceFinished(true)
+        handlingDismiss = false
+        oldScale = MIN_SCALE
+        zoomMatrix.reset()
+        baseMatrix.reset()
+        if (drawableWidth > 0 && drawableHeight > 0 && viewWidth > 0 && viewHeight > 0) {
+            val source = RectF(0F, 0F, drawableWidth.toFloat(), drawableHeight.toFloat())
+            val destination = RectF(0F, 0F, viewWidth.toFloat(), viewHeight.toFloat())
+            baseMatrix.setRectToRect(source, destination, Matrix.ScaleToFit.CENTER)
+        }
+        updateMatrix(drawMatrix)
     }
 
     private val scaleListener = object : ScaleGestureDetector.SimpleOnScaleGestureListener() {
 
+        override fun onScaleBegin(detector: ScaleGestureDetector): Boolean {
+            cancelAnimation()
+            panAnimator?.cancel()
+            removeCallbacks(flingRunnable)
+            scroller.forceFinished(true)
+            return true
+        }
+
         override fun onScale(detector: ScaleGestureDetector): Boolean {
             if (detector.scaleFactor.isNaN() || detector.scaleFactor.isInfinite())
                 return false
-            if (currentScale > MAX_SCALE && detector.scaleFactor > 1F)
-                return false
             oldScale = currentScale
-            setScale(detector.scaleFactor, detector.focusX, detector.focusY)
+            val nextScale = (currentScale * detector.scaleFactor).coerceIn(MIN_SCALE * 0.75F, MAX_SCALE)
+            setScale(nextScale / currentScale, detector.focusX, detector.focusY)
             return true
         }
 
@@ -441,11 +479,20 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
     }
 
     override fun setOnClickListener(l: OnClickListener?) {
+        isClickable = l != null
         this.onClickListener = l
     }
 
     override fun setOnLongClickListener(l: OnLongClickListener?) {
         this.onLongClickListener = l
+    }
+
+    override fun onDetachedFromWindow() {
+        cancelAnimation()
+        panAnimator?.cancel()
+        removeCallbacks(flingRunnable)
+        scroller.forceFinished(true)
+        super.onDetachedFromWindow()
     }
 
 }

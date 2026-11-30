@@ -42,6 +42,7 @@ class PhotoViewerActivity : BaseLockActivity(), StyledPlayerView.ControllerVisib
     }
 
     private val viewModel: SharedMediaFileViewModel by viewModels()
+    private lateinit var exportController: ViewerExportController
     private lateinit var toolbar: Toolbar
     private var vaultFile: VaultFile? = null
     private var showActions = false
@@ -55,7 +56,7 @@ class PhotoViewerActivity : BaseLockActivity(), StyledPlayerView.ControllerVisib
         binding = ActivityPhotoViewerBinding.inflate(layoutInflater)
         setContentView(binding.root)
         initVaultMediaFile()
-        initContracts()
+        exportController = initContracts(viewModel)
         initObservers()
 
         binding.toolbar.configureAppBar()
@@ -198,6 +199,7 @@ class PhotoViewerActivity : BaseLockActivity(), StyledPlayerView.ControllerVisib
                                 onVisibilityChanged(View.VISIBLE)
                             },
                             toolbar = toolbar,
+                            exportController = exportController,
                             parentId = currentParent
                         )
                     }

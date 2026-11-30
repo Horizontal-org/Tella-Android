@@ -33,7 +33,7 @@ import org.horizontal.tella.mobile.util.C
 import org.horizontal.tella.mobile.util.StringUtils
 import org.horizontal.tella.mobile.views.activity.MainActivity
 import org.horizontal.tella.mobile.views.activity.camera.CameraActivity.Companion.VAULT_CURRENT_ROOT_PARENT
-import org.horizontal.tella.mobile.views.activity.viewer.toolBar
+import androidx.appcompat.widget.Toolbar
 import org.horizontal.tella.mobile.views.base_ui.MetadataBaseLockFragment
 import org.horizontal.tella.mobile.views.fragment.main_connexions.base.BUNDLE_REPORT_AUDIO
 import org.horizontal.tella.mobile.views.fragment.main_connexions.base.BUNDLE_REPORT_VAULT_FILE
@@ -122,7 +122,7 @@ class MicFragment : MetadataBaseLockFragment(),
         freeSpace = view.findViewById(R.id.free_space)
         redDot = view.findViewById(R.id.red_dot)
         recordingName = view.findViewById(R.id.rec_name)
-        toolBar = view.findViewById(R.id.toolbar)
+        val toolBar = view.findViewById<Toolbar>(R.id.toolbar)
 
         if (isCollect || isReport || currentRootParent?.isNotEmpty() == true) {
             mPlay.visibility = View.GONE

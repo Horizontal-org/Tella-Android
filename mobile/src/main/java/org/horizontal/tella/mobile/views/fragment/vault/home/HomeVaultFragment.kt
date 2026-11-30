@@ -28,7 +28,6 @@ import com.hzontal.tella_vault.VaultFile
 import com.hzontal.tella_vault.filter.FilterType
 import com.hzontal.tella_vault.filter.Limits
 import com.hzontal.tella_vault.filter.Sort
-import com.hzontal.utils.MediaFile
 import dagger.hilt.android.AndroidEntryPoint
 import org.horizontal.tella.mobile.BuildConfig
 import org.horizontal.tella.mobile.MyApplication
@@ -64,10 +63,9 @@ import org.horizontal.tella.mobile.views.activity.MainActivity
 import org.horizontal.tella.mobile.views.activity.ServersSettingsActivity
 import org.horizontal.tella.mobile.views.activity.analytics.AnalyticsActions
 import org.horizontal.tella.mobile.views.activity.analytics.AnalyticsIntroActivity
-import org.horizontal.tella.mobile.views.activity.viewer.AudioPlayActivity
-import org.horizontal.tella.mobile.views.activity.viewer.PDFReaderActivity
-import org.horizontal.tella.mobile.views.activity.viewer.PhotoViewerActivity
-import org.horizontal.tella.mobile.views.activity.viewer.VideoViewerActivity
+import org.horizontal.tella.mobile.views.activity.viewer.pager.MediaPagerActivity
+import org.horizontal.tella.mobile.views.activity.viewer.pager.ViewerConfig
+import org.horizontal.tella.mobile.views.activity.viewer.pager.ViewerSource
 import org.horizontal.tella.mobile.views.base_ui.BaseFragment
 import org.horizontal.tella.mobile.views.custom.CountdownTextView
 import org.horizontal.tella.mobile.views.fragment.forms.LOCATION_REQUEST_CODE
@@ -93,6 +91,7 @@ const val VAULT_FILTER = "vf"
 
 @AndroidEntryPoint
 class HomeVaultFragment : BaseFragment(), VaultClickListener {
+    private var recentFileIds: List<String> = emptyList()
     private lateinit var toolbar: ToolbarComponent
     private var timerDuration = 0
     private var panicActivated = false
@@ -401,40 +400,14 @@ class HomeVaultFragment : BaseFragment(), VaultClickListener {
     }
 
     override fun onRecentFilesItemClickListener(vaultFile: VaultFile) {
-        when {
-            MediaFile.isImageFileType(vaultFile.mimeType) -> {
-                val intent = Intent(baseActivity, PhotoViewerActivity::class.java)
-                intent.putExtra(PhotoViewerActivity.VIEW_PHOTO, vaultFile)
-                startActivity(intent)
-            }
-
-            MediaFile.isAudioFileType(vaultFile.mimeType) -> {
-                val intent = Intent(baseActivity, AudioPlayActivity::class.java)
-                intent.putExtra(AudioPlayActivity.PLAY_MEDIA_FILE_ID_KEY, vaultFile.id)
-                startActivity(intent)
-            }
-
-            MediaFile.isVideoFileType(vaultFile.mimeType) -> {
-                val intent = Intent(baseActivity, VideoViewerActivity::class.java)
-                intent.putExtra(VideoViewerActivity.VIEW_VIDEO, vaultFile)
-                startActivity(intent)
-            }
-
-            MediaFile.isPDFFile(vaultFile.name, vaultFile.mimeType) -> {
-                val intent = Intent(baseActivity, PDFReaderActivity::class.java)
-                intent.putExtra(PDFReaderActivity.VIEW_PDF, vaultFile)
-                startActivity(intent)
-            }
-
-            else -> {
-                BottomSheetUtils.showStandardSheet(baseActivity.supportFragmentManager,
-                    baseActivity.getString(R.string.Vault_SaveToDevice_SheetTitle, vaultFile.name),
-                    baseActivity.getString(R.string.Vault_ViewerOther_SheetDesc),
-                    baseActivity.getString(R.string.Vault_SaveToDevice_SheetAction),
-                    baseActivity.getString(R.string.action_cancel),
-                    onConfirmClick = { exportVaultFiles(vaultFile) })
-            }
-        }
+        startActivity(
+            MediaPagerActivity.intent(
+                baseActivity,
+                ViewerSource.FileIds(recentFileIds.ifEmpty { listOf(vaultFile.id) }),
+                ViewerConfig(includeFolders = false),
+                vaultFile.id
+            )
+        )
     }
 
     override fun onFavoriteItemClickListener(form: CollectForm) {
@@ -703,6 +676,7 @@ class HomeVaultFragment : BaseFragment(), VaultClickListener {
     }
 
     private fun handleRecentFilesSuccess(files: List<VaultFile?>) {
+        recentFileIds = files.mapNotNull { it?.id }
         if (files.isNotEmpty()) {
             vaultAdapter.addRecentFiles(files)
         } else {

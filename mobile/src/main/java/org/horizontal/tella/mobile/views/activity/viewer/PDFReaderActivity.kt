@@ -26,6 +26,7 @@ import java.io.InputStream
 @AndroidEntryPoint
 class PDFReaderActivity : BaseLockActivity() {
     private val viewModel: SharedMediaFileViewModel by viewModels()
+    private lateinit var exportController: ViewerExportController
     private lateinit var binding: ActivityPdfReaderBinding
     private var vaultFile: VaultFile? = null
     private var actionsDisabled = false
@@ -44,7 +45,7 @@ class PDFReaderActivity : BaseLockActivity() {
         applyEdgeToEdge(binding.root)
         initVaultMediaFile()
         initObservers()
-        initContracts()
+        exportController = initContracts(viewModel)
         setupToolbar()
     }
 
@@ -182,7 +183,8 @@ class PDFReaderActivity : BaseLockActivity() {
                             {
                                 isInfoShown = true
                             },
-                            toolbar = binding.toolbar
+                            toolbar = binding.toolbar,
+                            exportController = exportController
                         )
                     }
                     false

@@ -11,7 +11,6 @@ import org.hzontal.shared_ui.extensions.onTextChanged
 import org.hzontal.shared_ui.utils.DialogUtils
 
 object VaultSheetUtils {
-    private var lastCheckedId: Int = 0
 
     interface IVaultActions {
         fun upload()
@@ -304,7 +303,8 @@ object VaultSheetUtils {
         filterNameZA: String,
         filterASC: String,
         filterDESC: String,
-        sort: IVaultSortActions
+        sort: IVaultSortActions,
+        selectedItem: Int = R.id.radioBtnNameAZ
     ) {
         val vaultSortSheet =
             CustomBottomSheetFragment.with(fragmentManager).page(R.layout.layout_sort_vault)
@@ -321,11 +321,8 @@ object VaultSheetUtils {
                     radioBtnASC.text = filterASC
                     //Sort DATE DESC
                     radioBtnDESC.text = filterDESC
-                    // check the default radio button (first one)
-                    if (lastCheckedId == 0) lastCheckedId = radioBtnNameAZ.id
-                    radioGroup.check(lastCheckedId)
-                    radioGroup.setOnCheckedChangeListener { radioGroup, checkedId ->
-                        lastCheckedId = checkedId
+                    radioGroup.check(selectedItem)
+                    radioGroup.setOnCheckedChangeListener { radioGroup, _ ->
                         when (radioGroup.checkedRadioButtonId) {
                             R.id.radioBtnNameAZ -> {
                                 vaultSortSheet.dismiss()

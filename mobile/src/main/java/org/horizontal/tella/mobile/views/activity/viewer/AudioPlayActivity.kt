@@ -48,6 +48,7 @@ class AudioPlayActivity : BaseLockActivity(), StyledPlayerView.ControllerVisibil
     private var isInfoShown = false
     private lateinit var binding: ActivityAudioPlayBinding
     private val viewModel: SharedMediaFileViewModel by viewModels()
+    private lateinit var exportController: ViewerExportController
 
     companion object {
         const val PLAY_MEDIA_FILE = "pmf"
@@ -65,7 +66,7 @@ class AudioPlayActivity : BaseLockActivity(), StyledPlayerView.ControllerVisibil
         actionsDisabled = intent.hasExtra(VideoViewerActivity.NO_ACTIONS)
 
         initListeners()
-        initContracts()
+        exportController = initContracts(viewModel)
         setupToolbar()
         overridePendingTransition(R.anim.slide_in_start, R.anim.fade_out)
         enablePlay()
@@ -300,7 +301,8 @@ class AudioPlayActivity : BaseLockActivity(), StyledPlayerView.ControllerVisibil
                                 isInfoShown = true
                                 onVisibilityChanged(View.VISIBLE)
                             },
-                            toolbar = toolbar
+                            toolbar = toolbar,
+                            exportController = exportController
                         )
                     }
                     false

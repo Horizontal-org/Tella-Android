@@ -57,7 +57,7 @@ import com.bumptech.glide.load.engine.DiskCacheStrategy
 import com.google.gson.Gson
 import com.hzontal.tella_vault.VaultFile
 import com.hzontal.tella_vault.filter.FilterType
-import com.hzontal.utils.MediaFile
+import com.hzontal.tella_vault.filter.Sort
 import dagger.hilt.android.AndroidEntryPoint
 import org.horizontal.tella.mobile.MyApplication
 import org.horizontal.tella.mobile.R
@@ -74,10 +74,10 @@ import org.horizontal.tella.mobile.util.VideoResolutionManager
 import org.horizontal.tella.mobile.util.crash.CrashReporterProvider
 import org.horizontal.tella.mobile.util.getDuplicateErrorMessageResId
 import org.horizontal.tella.mobile.util.isDuplicateNameOrFileExistsError
-import org.horizontal.tella.mobile.views.activity.MainActivity
 import org.horizontal.tella.mobile.views.activity.MetadataActivity
-import org.horizontal.tella.mobile.views.activity.viewer.PhotoViewerActivity
-import org.horizontal.tella.mobile.views.activity.viewer.VideoViewerActivity
+import org.horizontal.tella.mobile.views.activity.viewer.pager.MediaPagerActivity
+import org.horizontal.tella.mobile.views.activity.viewer.pager.ViewerConfig
+import org.horizontal.tella.mobile.views.activity.viewer.pager.ViewerSource
 import org.horizontal.tella.mobile.views.custom.CameraCaptureButton
 import org.horizontal.tella.mobile.views.custom.CameraDurationTextView
 import org.horizontal.tella.mobile.views.custom.CameraFlashButton
@@ -466,6 +466,8 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
     }
 
     private fun onLastMediaFileError(throwable: Throwable) {
+        lastMediaFile = null
+        Glide.with(this).clear(previewView)
         if (intentMode != IntentMode.COLLECT || intentMode == IntentMode.ODK) {
             previewView.visibility = View.GONE
         }
@@ -565,29 +567,18 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
     }
 
     private fun createIntentForMediaFile(): Intent? {
-        var intent: Intent? = null
-        lastMediaFile?.mimeType?.let {
-            when {
-                MediaFile.isImageFileType(it) -> {
-                    intent = Intent(this, PhotoViewerActivity::class.java).apply {
-                        putExtra(PhotoViewerActivity.VIEW_PHOTO, lastMediaFile)
-                    }
-                }
-
-                MediaFile.isVideoFileType(it) -> {
-                    intent = Intent(this, VideoViewerActivity::class.java).apply {
-                        putExtra(VideoViewerActivity.VIEW_VIDEO, lastMediaFile)
-                    }
-                }
-
-                else -> {
-                    intent = Intent(this, MainActivity::class.java).apply {
-                        putExtra(MainActivity.PHOTO_VIDEO_FILTER, FilterType.PHOTO_VIDEO.name)
-                    }
-                }
-            }
-        }
-        return intent
+        val file = lastMediaFile ?: return null
+        return MediaPagerActivity.intent(
+            this,
+            ViewerSource.VaultFolder(
+                parentId = null,
+                filterType = FilterType.PHOTO_VIDEO,
+                sortType = Sort.Type.DATE,
+                sortDirection = Sort.Direction.DESC
+            ),
+            ViewerConfig(includeFolders = false),
+            file.id
+        )
     }
 
     private fun maybeStopVideoRecording(): Boolean {
