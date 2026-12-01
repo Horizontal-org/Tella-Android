@@ -333,7 +333,6 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         } else {
             startCamera()
         }
-        previewController.applyZoom()
     }
 
     private val onBackPressedCallback = object : OnBackPressedCallback(true) {
@@ -1282,6 +1281,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
 
     private fun onCameraUseCasesBound() {
         cameraStopped = false
+        previewController.applyZoom()
         resumePendingLocationSettingsCheck()
     }
 
