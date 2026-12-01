@@ -89,6 +89,13 @@
         <item name="android:textSize">15sp</item>
     </style>
 
+    <style name="TextAppearance.Tella.AppBarM">
+        <item name="android:fontFamily">@font/open_sans_semibold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:letterSpacing">0.0278</item>
+        <item name="android:textColor">@color/wa_white</item>
+    </style>
+
     <!-- endregion -->
 
     <!-- region Widget styles -->
@@ -98,6 +105,11 @@
     <style name="Typography.Heading1">
         <item name="android:textAppearance">@style/TextAppearance.Tella.Heading1</item>
         <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="Typography.AppBarM">
+        <item name="android:textAppearance">@style/TextAppearance.Tella.AppBarM</item>
+        <item name="android:letterSpacing">0.0278</item>
     </style>
 
     <style name="Typography.Heading2">

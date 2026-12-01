@@ -38,9 +38,12 @@ class MediaPagerViewModel @Inject constructor(private val savedState: SavedState
         disposables.add(
             MyApplication.keyRxVault.rxVault
                 .firstOrError()
-                .flatMap { rxVault -> query(rxVault, source) }
-                .map { files ->
-                    files.filter { config.includeFolders || it.type != VaultFile.Type.DIRECTORY }
+                .flatMap { rxVault ->
+                    query(rxVault, source)
+                        .map { files ->
+                            files.filter { config.includeFolders || it.type != VaultFile.Type.DIRECTORY }
+                        }
+                        .flatMap { files -> withFolderSizes(rxVault, files) }
                 }
                 .subscribeOn(Schedulers.io())
                 .observeOn(AndroidSchedulers.mainThread())
@@ -82,6 +85,21 @@ class MediaPagerViewModel @Inject constructor(private val savedState: SavedState
                 .map { it.toList() }
         }
 
+    private fun withFolderSizes(rxVault: RxVault, files: List<VaultFile>): Single<List<VaultFile>> =
+        Observable.fromIterable(files.filter { it.type == VaultFile.Type.DIRECTORY })
+            .concatMapCompletable { folder ->
+                folderSize(rxVault, folder).doOnSuccess { folder.size = it }.ignoreElement()
+            }
+            .toSingleDefault(files)
+
+    private fun folderSize(rxVault: RxVault, folder: VaultFile): Single<Long> =
+        rxVault.list(folder)
+            .flattenAsObservable { it }
+            .concatMapSingle { child ->
+                if (child.type == VaultFile.Type.DIRECTORY) folderSize(rxVault, child) else Single.just(child.size)
+            }
+            .reduce(0L) { total, size -> total + size }
+
     fun consumeStartPosition(): Int? = pendingStartPosition.also { pendingStartPosition = null }
 
     fun fileAt(position: Int): VaultFile? = _items.value?.getOrNull(position)
@@ -115,7 +133,11 @@ class MediaPagerViewModel @Inject constructor(private val savedState: SavedState
     }
 
     fun onFileRenamed(renamed: VaultFile) {
-        _items.value = _items.value?.map { if (it.id == renamed.id) renamed else it }
+        _items.value = _items.value?.map { current ->
+            if (current.id != renamed.id) return@map current
+            if (renamed.type == VaultFile.Type.DIRECTORY) renamed.size = current.size
+            renamed
+        }
     }
 
     override fun onCleared() {

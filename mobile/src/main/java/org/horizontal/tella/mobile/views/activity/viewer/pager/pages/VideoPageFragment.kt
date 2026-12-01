@@ -70,7 +70,7 @@ class VideoPageFragment : ViewerPageFragment() {
                     playerView?.keepScreenOn = isPlaying
                 }
                 override fun onPlayerError(error: PlaybackException) {
-                    if (isResumed) DialogUtils.showBottomMessage(requireActivity(), getString(R.string.viewer_cannot_open_file), true)
+                    if (isResumed) DialogUtils.showBottomMessage(requireActivity(), getString(R.string.Vault_Viewer_Cannot_Open_File), true)
                 }
             })
             playerView?.player = it

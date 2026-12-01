@@ -14,6 +14,7 @@ import org.horizontal.tella.mobile.views.base_ui.BaseActivity
 import org.horizontal.tella.mobile.views.fragment.vault.attachements.helpers.AttachmentsSheetHelper
 import org.horizontal.tella.mobile.views.fragment.vault.edit.VaultEditFragment
 import org.horizontal.tella.mobile.views.fragment.vault.info.VaultInfoFragment
+import org.hzontal.shared_ui.appbar.ToolbarComponent
 import org.hzontal.shared_ui.bottomsheet.BottomSheetUtils
 import org.hzontal.shared_ui.bottomsheet.VaultSheetUtils
 import org.hzontal.shared_ui.bottomsheet.VaultSheetUtils.showVaultActionsSheet
@@ -112,7 +113,8 @@ object VaultActionsHelper {
              */
             override fun info() {
                 unitFunction()
-                toolbar.title = getString(R.string.Vault_FileInfo)
+                val infoTitle = getString(R.string.Vault_FileInfo)
+                if (toolbar is ToolbarComponent) toolbar.setStartTextTitle(infoTitle) else toolbar.title = infoTitle
                 toolbar.menu.findItem(R.id.menu_item_more).isVisible = false
                 toolbar.menu.findItem(R.id.menu_item_metadata).isVisible = false
                 toolbar.menu.findItem(R.id.menu_item_edit)?.isVisible = false

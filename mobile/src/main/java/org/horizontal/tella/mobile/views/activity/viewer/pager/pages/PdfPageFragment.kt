@@ -92,7 +92,7 @@ class PdfPageFragment : ViewerPageFragment() {
             } catch (_: PdfTooLargeException) {
                 showError(R.string.viewer_pdf_preview_too_large)
             } catch (_: Exception) {
-                showError(R.string.viewer_cannot_open_file)
+                showError(R.string.Vault_Viewer_Cannot_Open_File)
             } finally {
                 opened?.close()
             }
@@ -162,7 +162,7 @@ class PdfPageFragment : ViewerPageFragment() {
         override fun onBindViewHolder(holder: PageHolder, position: Int) {
             holder.clear()
             val width = (pages?.width?.takeIf { it > 0 } ?: resources.displayMetrics.widthPixels)
-            holder.image.contentDescription = getString(R.string.viewer_pdf_page, position + 1, itemCount)
+            holder.image.contentDescription = getString(R.string.Vault_Viewer_Pdf_Page, position + 1, itemCount)
             holder.job = viewLifecycleOwner.lifecycleScope.launch {
                 var rendered: Bitmap? = null
                 try {
@@ -177,7 +177,7 @@ class PdfPageFragment : ViewerPageFragment() {
                 } catch (cancelled: CancellationException) {
                     throw cancelled
                 } catch (_: Exception) {
-                    holder.image.contentDescription = getString(R.string.viewer_cannot_open_file)
+                    holder.image.contentDescription = getString(R.string.Vault_Viewer_Cannot_Open_File)
                 } finally {
                     rendered?.recycle()
                 }

@@ -68,7 +68,7 @@ class AudioPageFragment : ViewerPageFragment() {
                     override fun onIsPlayingChanged(isPlaying: Boolean) { updateControls() }
                     override fun onPlaybackStateChanged(playbackState: Int) { updateControls() }
                     override fun onPlayerError(error: PlaybackException) {
-                        if (isResumed) DialogUtils.showBottomMessage(requireActivity(), getString(R.string.viewer_cannot_open_file), true)
+                        if (isResumed) DialogUtils.showBottomMessage(requireActivity(), getString(R.string.Vault_Viewer_Cannot_Open_File), true)
                     }
                 })
                 val source = ProgressiveMediaSource.Factory(MediaFileDataSourceFactory(context, file, null))

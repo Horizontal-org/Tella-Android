@@ -11,20 +11,16 @@
         android:layout_height="match_parent"
         android:orientation="vertical">
 
-        <androidx.appcompat.widget.Toolbar
+        <org.hzontal.shared_ui.appbar.ToolbarComponent
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="@color/space_cadet"
+            app:arrowBackIcon="@drawable/ic_arrow_back_white_24dp"
+            app:arrowBackIconContentDescription="@string/action_go_back"
             app:contentInsetLeft="0dp"
             app:contentInsetStart="0dp"
-            app:contentInsetStartWithNavigation="0dp"
-            app:navigationContentDescription="@string/action_go_back"
-            app:navigationIcon="@drawable/ic_arrow_back_white_24dp"
-            app:popupTheme="@style/AppTheme.PopupOverlay"
-            app:titleMarginStart="0dp"
-            app:titleTextAppearance="@style/Toolbar.TitleText"
-            app:titleTextColor="@color/wa_white" />
+            app:popupTheme="@style/AppTheme.PopupOverlay" />
 
         <org.horizontal.tella.mobile.views.custom.SwipeDismissLayout
             android:id="@+id/swipeDismiss"

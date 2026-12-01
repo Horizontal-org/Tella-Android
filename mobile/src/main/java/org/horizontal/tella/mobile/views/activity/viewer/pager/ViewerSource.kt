@@ -51,3 +51,6 @@ enum class ViewerPageKind(val supportsLandscape: Boolean) {
         }
     }
 }
+
+val VaultFile.displayName: String
+    get() = if (type == VaultFile.Type.DIRECTORY) name.orEmpty().replaceFirstChar { it.titlecase() } else name.orEmpty()

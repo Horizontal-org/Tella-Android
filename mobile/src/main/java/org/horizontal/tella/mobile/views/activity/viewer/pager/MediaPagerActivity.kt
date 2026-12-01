@@ -147,7 +147,7 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
     private fun setupToolbar() {
         with(binding.toolbar) {
             configureAppBar()
-            setNavigationOnClickListener { onBackPressedDispatcher.onBackPressed() }
+            backClickListener = { onBackPressedDispatcher.onBackPressed() }
             if (!config.actionsEnabled) return
             inflateMenu(R.menu.photo_view_menu)
             menu.findItem(R.id.menu_item_more).setOnMenuItemClickListener {
@@ -255,7 +255,7 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
         val kind = ViewerPageKind.of(file)
         pagerViewModel.select(file.id)
         if (hasOverlay) return
-        binding.toolbar.title = file.name
+        binding.toolbar.setStartTextTitle(file.displayName)
         binding.toolbar.menu.findItem(R.id.menu_item_more)?.isVisible = config.actionsEnabled
         binding.toolbar.menu.findItem(R.id.menu_item_metadata)?.isVisible = file.metadata != null
         binding.toolbar.menu.findItem(R.id.menu_item_edit)?.isVisible = kind == ViewerPageKind.PHOTO
