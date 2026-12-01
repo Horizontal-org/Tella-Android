@@ -8,10 +8,8 @@
   <string name="LockPatternSet_Draw_Pattern">Draw an unlock pattern</string>
   <string name="UnlockPattern_DrawToUnlock">Draw pattern to unlock Tella</string>
   <string name="LockPatternConfirm_Pattern_Confirmed">Your new unlock pattern</string>
-  <string name="LockPatternSet_Pattern_Recorded">Pattern recorded</string>
   <string name="UnlockPattern_PatternTooShort">Draw your pattern by
  connecting at least six dots</string>
-  <string name="LockPatternSet_RecordingPattern">Release finger when done</string>
   <string name="LockPatternSet_Action_Redraw">Clear</string>
   <string name="LockPatternConfirm_Message_WrongPattern">Incorrect pattern,
  please try again</string>
