@@ -16,11 +16,12 @@ import com.hzontal.tella_vault.VaultFile
 import org.horizontal.tella.mobile.R
 import org.horizontal.tella.mobile.media.MediaFileHandler
 import org.horizontal.tella.mobile.media.exo.MediaFileDataSourceFactory
+import org.horizontal.tella.mobile.views.custom.ZoomablePlayerView
 import org.hzontal.shared_ui.utils.DialogUtils
 
 class VideoPageFragment : ViewerPageFragment() {
 
-    private var playerView: StyledPlayerView? = null
+    private var playerView: ZoomablePlayerView? = null
     private var player: ExoPlayer? = null
     private var position = 0L
     private var updatingChrome = false
@@ -29,12 +30,8 @@ class VideoPageFragment : ViewerPageFragment() {
         inflater: LayoutInflater,
         container: ViewGroup?,
         savedInstanceState: Bundle?
-    ): View = StyledPlayerView(requireContext()).apply {
+    ): View = (inflater.inflate(R.layout.view_zoomable_player, container, false) as ZoomablePlayerView).apply {
         position = savedInstanceState?.getLong("position") ?: position
-        layoutParams = ViewGroup.LayoutParams(
-            ViewGroup.LayoutParams.MATCH_PARENT,
-            ViewGroup.LayoutParams.MATCH_PARENT
-        )
         controllerShowTimeoutMs = 0
         setShowPreviousButton(false)
         setShowNextButton(false)
@@ -44,6 +41,10 @@ class VideoPageFragment : ViewerPageFragment() {
             }
         })
     }.also { playerView = it }
+
+    override fun canStartDismiss(): Boolean = playerView?.isZoomed != true
+
+    override fun canStartPaging(): Boolean = canStartDismiss()
 
     override fun bind(file: VaultFile) {}
 
