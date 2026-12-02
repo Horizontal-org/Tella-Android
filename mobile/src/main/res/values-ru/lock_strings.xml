@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">Нарисуйте шаблон разблокировки</string>
     <string name="UnlockPattern_DrawToUnlock">Draw pattern to unlock Tella</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">Теперь это ваш шаблон для разблокировки Tella</string>
-    <string name="LockPatternSet_Pattern_Recorded">Шаблон записан</string>
     <string name="UnlockPattern_PatternTooShort">Соедините хотя бы %d точек, пожалуйста перерисуйте</string>
-    <string name="LockPatternSet_RecordingPattern">Отпустите палец, когда закончите</string>
     <string name="LockPatternSet_Action_Redraw">Перерисовать</string>
     <string name="LockPatternConfirm_Message_WrongPattern">Неправильный шаблон, попробуйте еще раз</string>
     <string name="LockPatternSet_Message_PatternStarted">Шаблон начался</string>

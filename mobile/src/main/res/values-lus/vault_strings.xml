@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">Tella-ah file engmah i la nei lo. A hnuaia “+” button hi hmet la file dah lut rawh, emaw Camera leh Microphone hmangin siam rawh. File-te fel fai taka dah nan folder i siam thei bawk.</string>
     <string name="Vault_Move_SheetDesc">Folder dangah sawn rawh</string>
     <string name="Vault_Rename_SheetAction">Hming thlak</string>
-    <string name="Vault_Save_SheetAction">Save</string>
     <string name="Vault_Delete_SheetAction">Paih</string>
     <string name="Vault_Share_SheetAction">Share</string>
     <string name="Vault_Upload_SheetAction">Upload</string>
@@ -38,15 +37,12 @@
     <string name="Vault_SortDateAsc_SheetAction">A thar ber aṭanga a hlui ber</string>
     <string name="Vault_SortDateDesc_SheetAction">A hlui ber aṭanga a thar ber</string>
     <string name="Vault_ManageFiles_SheetTitle">File-te enkawl rawh</string>
-    <string name="Vault_DeleteFile_SheetDesc">Tella-a file i dah luh hnuah, a original file chu i device atangin paih a ni ang. Tella-a awm chiah hi a copy bang a ni tawh ang.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">Thla la/Video la rawh</string>
     <string name="Vault_RecordAudio_SheetAction">Audio record rawh</string>
     <string name="Vault_Import_SheetAction">Device atanga dah luh</string>
     <string name="Vault_ImportDelete_SheetAction">Dah lut la, a original paih nghal rawh</string>
-    <string name="Vault_CreateFolder_SheetTitle">Folder thar siam rawh</string>
     <string name="Vault_MoveHere">hetah hian sawn rawh</string>
     <string name="Vault_ViewerOther_SheetDesc">He file format hi Tella chhungah a hawn theih loh. App dang hmanga hawng turin i device-ah export i duh em? Hian file chhunga thu awmte a tilang thei a ni.</string>
-    <string name="Vault_Export_SheetAction">Export</string>
     <plurals name="Vault_Items">
         <item quantity="one">item</item>
         <item quantity="other">items</item>
@@ -67,5 +63,7 @@
     <string name="Vault_SaveToDevice_SheetTitle">\"%1$s\" hi device-ah save tûr em ni?</string>
     <string name="Vault_SaveToDevice_SheetAction">DEVICE-AH SAVE RAWH</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">Verification thuchian</string>
+    <string name="Vault_Viewer_Pdf_Page">Page %1$d of %2$d</string>
+    <string name="Vault_Viewer_Cannot_Open_File">This file could not be opened</string>
+    <string name="Vault_Viewer_unsupported_Format">This file format cannot be opened in Tella</string>
 </resources>

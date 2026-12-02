@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">Aún no tienes ningún archivo en tu Tella. Haz clic en el botón “+” (abajo de todo) para importar tu primer archivo, o ve a la Cámara o al Micrófono para crear uno. También puedes crear carpetas para mantener tus archivos organizados.</string>
     <string name="Vault_Move_SheetDesc">Mover a otra carpeta</string>
     <string name="Vault_Rename_SheetAction">Renombrar</string>
-    <string name="Vault_Save_SheetAction">Guardar</string>
     <string name="Vault_Delete_SheetAction">Borrar</string>
     <string name="Vault_Share_SheetAction">Compartir</string>
     <string name="Vault_Upload_SheetAction">Subir</string>
@@ -39,15 +38,12 @@
     <string name="Vault_SortDateAsc_SheetAction">Más reciente a más antiguo</string>
     <string name="Vault_SortDateDesc_SheetAction">Más antiguo a más reciente</string>
     <string name="Vault_ManageFiles_SheetTitle">Gestionar archivos</string>
-    <string name="Vault_DeleteFile_SheetDesc">Después de importar el archivo a Tella, el archivo original será borrado de tu dispositivo. La única copia que quedará será la de Tella.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">Tomar foto/video</string>
     <string name="Vault_RecordAudio_SheetAction">Grabar audio</string>
     <string name="Vault_Import_SheetAction">Importar desde el dispositivo</string>
     <string name="Vault_ImportDelete_SheetAction">Importar y borrar el archivo original</string>
-    <string name="Vault_CreateFolder_SheetTitle">Crear una nueva carpeta</string>
     <string name="Vault_MoveHere">mover aquí</string>
     <string name="Vault_ViewerOther_SheetDesc">Este formato de archivo no se puede abrir dentro de Tella. ¿Quieres exportar el archivo a tu dispositivo para abrirlo con otra aplicación? Esto podría exponer el contenido del archivo.</string>
-    <string name="Vault_Export_SheetAction">Exportar</string>
     <plurals name="Vault_Items">
         <item quantity="one">elemento</item>
         <item quantity="other">elementos</item>
@@ -68,5 +64,7 @@
     <string name="Vault_SaveToDevice_SheetTitle">¿Confirma grabar \"%1$s\" en el dispositivo?</string>
     <string name="Vault_SaveToDevice_SheetAction">GRABAR EN EL DISPOSITIVO</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">Información de verificación</string>
+    <string name="Vault_Viewer_Pdf_Page">Page %1$d of %2$d</string>
+    <string name="Vault_Viewer_Cannot_Open_File">This file could not be opened</string>
+    <string name="Vault_Viewer_unsupported_Format">This file format cannot be opened in Tella</string>
 </resources>

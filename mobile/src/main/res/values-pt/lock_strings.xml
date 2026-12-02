@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">Desenhe um padrão de desbloqueio</string>
     <string name="UnlockPattern_DrawToUnlock">Desenhe o padrão para desbloquear Tella</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">Seu novo padrão de desbloqueio</string>
-    <string name="LockPatternSet_Pattern_Recorded">Padrão gravado</string>
     <string name="UnlockPattern_PatternTooShort">Desenhe seu padrão conectando pelo menos seis pontos</string>
-    <string name="LockPatternSet_RecordingPattern">Solte o dedo quando terminar</string>
     <string name="LockPatternSet_Action_Redraw">Apagar</string>
     <string name="LockPatternConfirm_Message_WrongPattern">Padrão incorreto. Por favor, tente novamente</string>
     <string name="LockPatternSet_Message_PatternStarted">Padrão iniciado</string>

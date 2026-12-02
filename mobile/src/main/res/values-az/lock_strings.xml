@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">Kilidi açmaq üçün naxış çəkin</string>
     <string name="UnlockPattern_DrawToUnlock">Tella kilidini açmaq üçün naxış çəkin</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">Yeni kilidaçma naxışınız</string>
-    <string name="LockPatternSet_Pattern_Recorded">Naxış qeyd olundu</string>
     <string name="UnlockPattern_PatternTooShort">Azı altı nöqtəni birləşdirən naxış çəkin</string>
-    <string name="LockPatternSet_RecordingPattern">Bitirəndə barmağınızı çəkin</string>
     <string name="LockPatternSet_Action_Redraw">Aydın</string>
     <string name="LockPatternConfirm_Message_WrongPattern">Naxış yanlışdır, yenə cəhd edin</string>
     <string name="LockPatternSet_Message_PatternStarted">Naxış başlandı</string>

@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">Unlock pattern rin rawh</string>
     <string name="UnlockPattern_DrawToUnlock">Tella unlock turin pattern rin rawh</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">I unlock pattern thar</string>
-    <string name="LockPatternSet_Pattern_Recorded">Pattern save a ni</string>
     <string name="UnlockPattern_PatternTooShort">Dot paruk tal thlunzawmin i pattern rin rawh</string>
-    <string name="LockPatternSet_RecordingPattern">I zawh hunah i kutzungṭang la sawn rawh</string>
     <string name="LockPatternSet_Action_Redraw">Paih fai</string>
     <string name="LockPatternConfirm_Message_WrongPattern">Pattern a dik lo, khawngaihin ti nawn leh rawh</string>
     <string name="LockPatternSet_Message_PatternStarted">Pattern ṭan a ni</string>

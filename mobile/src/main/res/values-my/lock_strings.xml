@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">လော့ခ်ဖွင့်ပုံစံတစ်ခု ဆွဲပါ</string>
     <string name="UnlockPattern_DrawToUnlock">Tella ကို လော့ခ်ဖွင့်ရန် သင်၏ပုံစံကို ဆွဲပါ</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">သင်၏ လော့ခ်ဖွင့် Pattern အသစ်</string>
-    <string name="LockPatternSet_Pattern_Recorded">ပုံစံမှတ်တမ်းတင်ပြီးပါပြီ</string>
     <string name="UnlockPattern_PatternTooShort">အနည်းဆုံး အစက်ခြောက်စက်အထိ ချိတ်ဆက်ခြင်းဖြင့် သင်၏ပုံစံကိုဆွဲပါ</string>
-    <string name="LockPatternSet_RecordingPattern">ပြီးလျှင် လက်ကို လွှတ်လိုက်ပါ</string>
     <string name="LockPatternSet_Action_Redraw">ရှင်းလင်းသည်</string>
     <string name="LockPatternConfirm_Message_WrongPattern">ပုံစံ မှားယွင်းနေပါသည်၊ ကျေးဇူးပြု၍ ထပ်မံစမ်းကြည့်ပါ</string>
     <string name="LockPatternSet_Message_PatternStarted">ပုံစံ စတင်ခဲ့သည်</string>

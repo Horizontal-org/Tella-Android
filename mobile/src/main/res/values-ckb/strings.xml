@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">داگرتن</string>
     <string name="settings_text_empty.field">ئەم فیڵدە نابێ بەتاڵ بێت.</string>
     <string name="home_toast_back.exit">بۆ دەرچوون لە ئەپەکە دووبارە پەنجە بنێ بە دوگمەی \"Back\"دا</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">لە بارکردنی لیستی سێرڤەرەکاندا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
     <string name="settings.docu_toast_fail.create.server">لە دروستکردنی ڕێکخستنەکانی سێرڤەردا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
     <string name="settings.docu_toast_fail.update.server">لە نوێکردنەوەی ڕێکخستنەکانی سێرڤەردا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
     <string name="settings.docu_toast_fail.delete.server">لە سڕینەوەی ڕێکخستنەکانی سێرڤەردا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">URLی سێرڤەر</string>
     <string name="collect.sent_tab.title">پێشکەشکراوە</string>
     <string name="home_expl_cancel.quick.delete">بۆ ڕەتکردنەوە لە هەر شوێنێک پەنجە بنێ</string>
-    <string name="recorder_app.bar">تۆمارکەر</string>
     <string name="settings.docu_field_username">ناوی بەکارهێنەر</string>
     <string name="collect.draft_meta_date.updated">نوێکراوەتەوە: %1$s</string>
     <string name="settings.about_app.version">وەشان</string>
@@ -73,25 +71,20 @@
     <string name="action_share">هاوبەشکردن</string>
     <string name="collect_toast_fail.submission.unauthorized">تۆ مۆڵەتت نییە کە ئەم فۆرمە پێشکەش بکەیت. ئەگەر پێت وایە ئەمە هەڵەیە، تکایە پەیوەندی بکە بە ڕێکخراوەکەتەوە</string>
     <string name="gallery_toast_fail.importing.file">لە هاوردەکردنی فایلەکاندا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
-    <string name="collect.end_heading">کۆتایی فۆرمەکە</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">تۆ پەیوەندیت بە ئینتەرنێتەوە نییە. کاتێک پەیوەندییەکەت سازدرایەوە، دووبارە هەوڵ بدەوە</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">چەند بەش یان هەموو فۆرمەکە نەنێردران. دڵنیایت کە دەتەوێت فڕێی بدەیت؟</string>
     <string name="action_discard">فڕێدان</string>
     <string name="collect.end_action_submit">پێشکەشکردن</string>
     <string name="gallery_toast_fail.exporting.to.device">لە هەناردەکردنی فایلەکاندا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
-    <string name="permission_dialog.expl_device.storage">بۆ هەناردەکردنی فایلەکان، تێلا پێویستی بە مۆڵەتە بۆ نووسین لەسەر شوێنی خەزنکردنی ئامێرەکە.</string>
     <string name="gallery_toast_fail.deleting.files">لە سڕینەوەی فایلەکاندا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە.</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="one">%1$d file saved to the device</item>
         <item quantity="other">%1$d files saved to the device</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">فایلەکە بسڕێتەوە؟</string>
-    <string name="gallery_delete.files_dialog.expl">فایلە هەڵبژێردراوەکە بۆ هەمیشە لە گەلەرییەکەت دەسڕێتەوە.</string>
     <string name="gallery_save.to.device_dialog.title">لە گەلەریی ئامێرەکەدا پاشەکەوت بێت؟</string>
     <string name="gallery_save.to.device_dialog.expl">ئەمە وا دەکات فایلەکەت لە دەرەوەی تێلا و لە گەلەری ئامێرەکەتدا و لە ڕێگەی ئەپەکانی ترەوە بەردەست بێت.</string>
     <string name="gallery_dialog.expl_encrypting">کۆدکردن</string>
     <string name="gallery_save.to.device_dialog.progress.expl">کۆدکردنەوە</string>
-    <string name="gallery_toast_fail.import">لە کردنەوەی گەلەری بۆ هاوردەکردنی فایلەکاندا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
     <string name="gallery_toast_fail.saving.file">لە پاشەکەوتکردنی فایلەکەدا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
     <string name="collect_toast_fail.attaching.file.to.form">لە هاوپێچکردنی فایلەکەدا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">لە داگرتنی فۆرمەکەدا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
@@ -136,12 +129,10 @@
     <string name="collect.form_dialog.action_dont.add.group">زیاد مەکە</string>
     <string name="collect.form_select.attachment_app.bar">هەڵبژاردنی فایل</string>
     <string name="collect.form_geopoint_app.bar">تۆمارکردنی شوێن</string>
-    <string name="collect.form_geopoint_marker_content.desc">شوێنی تۆمارکراو</string>
     <string name="collect.form_geopoint_meta_latitude">پانی: %1$s</string>
     <string name="collect.form_geopoint_meta_longitude">درێژایی: %1$s</string>
     <string name="collect.form_geopoint_meta_altitude">بەرزی: %1$s مەتر</string>
     <string name="collect.form_geopoint_meta_accuracy">وردی: %1$s مەتر</string>
-    <string name="collect.form_attachment_meta_file.name">ناوی فایل: %s</string>
     <string name="collect.form_meta_file.size">قەبارەی فایل: %s</string>
     <string name="collect.form_toast_fail.load.attachment">لە بارکردنی هاوپێچەکەدا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">لە هەر شوێنێک بۆ ماوەی 3 چرکە پەنجە بنێ بۆ ئەوەی شوێن تۆمار بکات.</string>
@@ -200,15 +191,10 @@
     <string name="collect_toast_fail.connection.too.weak">هێڵی ئینتەرنێتەکەت بۆ ناردنی فۆرمەکە زۆر لاوازە. تکایە دووبارە هەوڵ بدەوە</string>
     <string name="gallery_toast_file.encrypted">فایلەکە کۆدکراوە</string>
     <string name="settings.docu_toast_disconnect.servers.delete">هەموو فۆرمەکان و سێرڤەرەکان سڕاونەتەوە</string>
-    <string name="collect.help_expl_not.connected.to.server">بۆ وەرگرتنی فۆرمەکان و پێشکەشکردنی داتا، پێویستە سەرەتا پەیوەندی بکەیت بە سێرڤەرێکەوە. داوا لە ڕێکخراوەکەت بکە بۆ زانیاری سێرڤەرەکە و سێرڤەرەکە دابمەزرێنە.</string>
-    <string name="collect.help_expl_odk">ئەگەر دەتەوێت فۆرمی خۆت دروست بکەیت، <a href="https://hzontal.org/contact/">پەیوەندیمان پێوە بکە</a> یان <a href="https://opendatakit.org/help/help-for-hire/">هەر خزمەتگوزارییەک بەکار بهێنە کە لەسەر بنەمای کیتی داتا کراوەکە (ODK) بێت </a></string>
-    <string name="collect.help_expl_no.internet">ئەگەر پەیوەندیت بە ئینتەرنێتەوە نەبوو، هێشتا دەتوانیت فۆرمەکان پڕ بکەیتەوە. هەر کە ئۆنلاین بوویتەوە، داتاکە بە زووترین کات پێشکەش دەکرێت و دەنێردرێت.</string>
     <string name="collect_toast_fail.data.too.large">فۆرمەکەت نانێردرێت چونکە هاوپێچکراوەکان زۆر گەورەن. تکایە فایلە بچووکەکان هاوپێچ بکە</string>
     <string name="collect.end_heading_submitting">پێشکەشکردن</string>
     <string name="collect.end_exit_dialog.expl">ئەگەر ئێستا دەربچیت، ناردنەکە دەوەستێت بەڵام دواتر دەتوانیت فایلەکانی دیکە بنێریت.</string>
-    <string name="collect.end_subheading.expl_unchecked.items">ئەو ئایتێمانەی نیشانەی سەحەیان لەسەر نییە هەڵدەگیرێن بۆ ناردنی دواتر.</string>
     <string name="collect_toast_form.saved.for.later.submission">فۆرمەکە بۆ ناردنی دواتر پاشەکەوت کراوە</string>
-    <string name="collect.blank_action_unpin">لەسەرەوە Unpin بکە</string>
     <string name="collect.blank_action_pin">Pin بکە بۆ سەرەوە</string>
     <string name="verification.prompt_dialog.expl">دۆخی سەلماندن ONـە بەڵام GPS، OFFـە. GPS، ON بکە بۆ ئەوەی شوێنی بەڵگەکانت تۆمار بکات.</string>
     <string name="verification.prompt_action_ignore">پشتگوێخستن</string>
@@ -266,8 +252,6 @@
     <string name="action_upload">بارکردن</string>
     <string name="collect.blank_action.desc_more.options">بژاردەی زیاتر</string>
     <string name="action_next">داهاتوو</string>
-    <string name="meter">%f m</string>
-    <string name="meter_per_second">%f m/s</string>
     <string name="tella">تێلا</string>
     <string name="intro_document_protect">دۆکیومێنت &amp; پاراستن</string>
     <string name="onboard_setup_lock">حەز دەکەیت چۆن تێلا قفڵ بکەیت؟</string>
@@ -287,7 +271,6 @@
     <string name="settings.servers.title_server.settings">سێرڤەرەکان</string>
     <string name="settings.servers.add_server.expl">پەیوەندی بکە بە سێرڤەرەکان بۆ کۆکردنەوە و ناردنی داتا بۆ ڕێکخراوەکەت</string>
     <string name="settings.servers_auto.upload_action">بارکردنی ئۆتۆماتیکی بۆ سێرڤەر</string>
-    <string name="settings.servers_auto.upload_action.expl">هەر کە فایلەکانت تۆمارکران و گیران (وینەکان، ڤیدیۆکان، یان تۆمارە دەنگییکان) یان هاوردەکران بۆ ناو تێلا، ئەو فایلانە بار بکە بۆ سێرڤەری ڕاپۆرتەکانت.</string>
     <string name="settings.servers_auto.delete_action.expl">ئەگەر چالاک بوو، هەر کە بارکردنەکە تەواو بوو، تێلا بە شێوەیەکی ئۆتۆماتیکی فایلە بارکراوەکان دەسڕێتەوە.</string>
     <string name="settings.servers_auto.upload.server.selection">سێرڤەر بۆ بارکردنی ئۆتۆماتیکی</string>
     <string name="settings.servers_add.server.forms">فۆرمەکان</string>
@@ -323,17 +306,10 @@
     <string name="settings.servers_remove.camouflage.method">لابردنی CAMOUFLAGE</string>
     <string name="settings.servers_hide_tella_title">شاردنەوەی تێلا</string>
     <string name="settings.servers_hide_tella_desc">شێوازی هەڵبژاردەی خۆت بۆ شاردنەوەی تێلا هەڵبژێرە</string>
-    <string name="settings.servers_setup_camouflage_title">دامەزراندنی Camouflage</string>
-    <string name="settings.servers_setup_camouflage_description">دوو بژاردەی Camouflage بەردەستن. یەکەمیان خێراترە بەڵام کەمتر پارێزراوە؛ دووەمیان کەمتر گونجاوە بەڵام پارێزراوترە.</string>
-    <string name="settings.servers_setup_change_camouflage_title">گۆڕینی ناو و ئایکۆن</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">تێلا لەسەر شاشەی سەرەکی بە ناو و ئایکۆنی ئەپێکی جیاواز دەردەکەوێت</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">خۆشاردنەوە لە پشت ئەپێکی ڕاستەقینە</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">پارێزراوترین بژاردە: تێلا لە پشت ئەپێکی کارای ڕاستەقینەوە حەشار بدە</string>
     <string name="settings.servers_setup_change_name_icon_title">گۆڕینی ناو و ئایکۆن</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b>کەمتر پارێزراوە:</b> تێلا بە ناو و ئایکۆنی ئەپێکی جیاوازەوە لەسەر شاشەی سەرەکی دەردەکەوێت. بە کرتەکردن لەسەر ئایکۆنە نوێکە تێلا دەکریتەوە.</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">خۆشاردنەوە لە پشت ئەپێکی ژمێرەر</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b>پارێزراوتر:</b> تێلا لە پشت ئەپێکی کارای ژمیرەر حەشار بدە. PINـەکەت بخەرە سەر ژمێرەرەکە بۆ کردنەوەی قفڵی تێلا.</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">The Calculator camouflage is only possible if you use a PIN lock.<font color="#D6933B"><b> Change lock here</b></font></string>
     <string name="settings.sec_change_lock_type_warning">ئەگەر شێوازی قفلەکەت بگۆرێت، Camouflage ناچالاک دەبێت</string>
     <string name="action_continue">بەردەوامبوون</string>
     <string name="settings.camo_icamera">iCamera</string>
@@ -351,7 +327,6 @@
     <string name="settings.camo_time">کات</string>
     <string name="settings.camo_stopwatch">کاتژمێری کات پێوان</string>
     <string name="fragment_mic">مایکرۆفۆن</string>
-    <string name="mic_recording">تۆمارکردن</string>
     <string name="mic_rename_recording">ناو گۆڕینی تۆمارکردنەکە</string>
     <string name="recorder_toast_recording.saved">تۆمارە دەنگییەکە لە فایلەکانی تێلاکەتدا پاشەکەوت کرا</string>
     <string name="onboard.intro_title">بەخێر بێن بۆ تێلا</string>
@@ -376,13 +351,11 @@
     <string name="onboard.default_btn_title_hide_tella">سیمای بنەڕەتی تێلا بپارێزە</string>
     <string name="onboard.default_btn_subtitle_hide_tella">تێلا لەسەر شاشەیی سەرەکی دەبیندرێت</string>
     <string name="onboard.title_advanced_complete">تایبەتمەندکردنی پێشکەوتوو تەواو بوو!</string>
-    <string name="onboard.expl_advanced_complete">هەمیشە دەتوانیت بەردەوام بیت لە گۆڕینی هەڵبژاردەکانت لە ڕێکخستنەکاندا.</string>
     <string name="onboard.title_connected_server">بە سێرفەرەوە بەستراوەتەوە</string>
     <string name="onboard.expl_connected_server">بە سەرکەوتوویی تێلات بە سێرڤەرەکەوە بەستەوە و دەتوانیت داتاکانت هاوبەش بکەیت.</string>
     <string name="onboard.expl_hide_tella_set">camouflageت دامەزراوە. دەتوانیت هەر کاتێک لە ڕێکخستنەکاندا بیگۆڕیت.</string>
     <string name="onboard.hide_behind_calculator_not_possible">خۆحەشاردان لە ژمێرەرەکە تەنیا لەو کاتەدا دەکرێت کە قفڵی PIN بەکار بهێنیت.</string>
     <string name="onboard.calculator_button">هەڵبژاردنی ژمێرەر</string>
-    <string name="onboard.calculator_expl">تێلا لە پشت ئەپێکی ژمێرەری کارا دەشاردرێتەوە. بە داخڵکردنی PINـەکەت لەسەر ژمێرەرەکە قفڵی تێلا بکەرەوە و دواتر =</string>
     <string name="settings.general_recent_files_switch_title">فایلەکانی ئەم دواییە</string>
     <string name="settings.general_recent_files_switch_expl">پێشبینینەکان و قەدبڕێک بۆ فایلەکانی ئەم دواییەت لەسەر شاشەی سەرەکی تێلا نیشان بدە.</string>
     <string name="settings.general_favorite_forms_switch_title">فۆرمە دڵخوازەکان</string>
@@ -391,36 +364,13 @@
     <string name="settings.sec_confirm_camouflage_desc">بۆ دووبارەکردنەوەی تێلا، لەناو ئەپەکانتدا بەدوای ئایکۆنی ئەپی %sدا بگەڕێ.</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">بۆ دووبارەکردنەوەی تێلا لەناو ئەپەکانتدا بەدوای ئایکۆنی ئەپی ژمێرەرەکەدا بگەڕێ. بە داخڵکردنی PINـەکەت لە ژمێرەرەکەدا قفڵی تێلا بکەرەوە و دواتر “=”.</string>
     <string name="settings.sec_confirm_exit_tella">دەرچوون لە تێلا</string>
-    <string name="Vault_Move_AppBar">جووڵان \"%s\"</string>
     <string name="Vault_CreateFolder_SheetAction">دروستکردن</string>
-    <string name="ServerSettings_ServerName_ToolTip">ناوێک بدە بە سێرڤەرەکەت کە ئەگەر دواتر سێرڤەری دیکەت زیاد کرد، بیناسیتەوە. ئەو ناوە دەتوانێت ناوی ڕێکخراوەکە، ناوی پرۆژەکە، و هتد بێت.</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="one">file imported</item>
         <item quantity="other">files imported</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">هاوردەکردن و کۆدکردن</string>
-    <string name="Rec_Exit_SheetTitle">تۆمارکردن پاشەکەوت بکرێت؟</string>
-    <string name="Rec_Exit_SheetText">تۆمارکردنەکەت پاشەکەوت نەکراوە. حەزت لێیە پێش دەرچوون پاشەکەوتی بکەیت؟</string>
-    <string name="Vault_AudioRecordings_AppBar">تۆمارە دەنگییەکان</string>
-    <string name="Vault_Encryting_SheetText">%d% تەواو بووە</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">کۆدکردن ڕەتدەکەیتەوە و فایلەکە دەسڕیتەوە؟</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">ئەگەر ڕەتیبکەیتەوە، فایلەکەت لەدەست دەچێت</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">دەستپێکردنەوەی کۆدکردن</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">سڕینەوەی فایل</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">شێوازی قفل بگۆڕە و camouflage لاببە؟</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">camouflageی ئێستای ژمێرەر تەنیا لەگەڵ قفڵی PINدا دەگونجێت. ئەگەر شێوازی قفڵەکەت بگۆڕیت تێلا چیتر camouflage نابێت و لەسەر شاشەی مۆبایلەکەت دەبینرێت.</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">لابردنی CAMOUFLAGE</string>
-    <string name="SettingsCamo_EnterLock_Password">بۆ گۆڕینی شێوازی CAMOUFLAGEـەکەت وشەی نهێنی بنووسە</string>
-    <string name="settings.gen_select_about">دەربارەی &amp; یارمەتی</string>
     <string name="settings.gen_select_language">زمان</string>
-    <string name="home_action.desc_quick.exit">دەرچوون</string>
-    <string name="settings.camo_camera4">کامێرا</string>
-    <string name="settings.camo_camera3">کامێراپرۆ</string>
-    <string name="settings.camo_camera2">سوپەرکام</string>
-    <string name="settings.camo_camera1">EasyCam</string>
-    <string name="settings.camo_weather3">کەشوهەوای ئێستا</string>
-    <string name="settings.camo_weather2">کەشوهەوای ناوچەیی</string>
-    <string name="settings.camo_weather1">کەشوهەوا</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">تێلا وێب</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">ئووازی</string>
     <string name="collect.outbox_tab.title">Outbox</string>
@@ -431,7 +381,6 @@
     <string name="Uwazi_Action_FillEntity">پێکهاتەیەک دروست بکە</string>
     <string name="Uwazi_Action_RemoveTemplate">سڕینەوەی قاڵب</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">دڵنیایت لەوەی دەتەوێت ئەم قاڵبە لاببەیت؟</string>
-    <string name="UWAZI_Language_Header_Title">زمانی ئووازی</string>
     <string name="Uwazi_Language_Screen_Description">ئەم کۆمەڵە ئووازییە بە چەند زمانێک بەردەستە. تکایە ئەو زمانە هەڵبژێرە کە دەتەوێت قاڵبەکانی پێ دابگریت.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">قەدبڕەکانی قاڵبە دڵخوازەکانت لەسەر شاشەی سەرەکی تێلانیشان بدە.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">قاڵبە دڵخوازەکان</string>
@@ -441,10 +390,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">تۆ هیچ پێکهاتەیەکی ڕەشنووست نییە.</string>
     <string name="Uwazi_Action_Save_Draft">پاشەکەوتکردنی ڕەشنووس</string>
     <string name="Uwazi_Subtitle_RemoveDraft">دڵنیایت لەوەی دەتەوێت ئەم ڕەشنووسە لاببەیت؟</string>
-    <string name="Uwazi_Form_MediaHeader">فایلی هاوپێچکراوە</string>
     <string name="Uwazi_EntryInstance_SavedInfo">پێکهاتەکە وەک ڕەشنووسێک پاشەکەوت کراوە.</string>
     <string name="Uwazi_Action_EditDraft">دەستکاریی ڕەشنووس</string>
-    <string name="Uwazi_Action_RemoveDraft">لابردنی ڕەشنووس</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">پوختە</string>
     <string name="Uwazi_Action_ViewEntity">بینینی پێکهاتە</string>
     <string name="Uwazi_Action_DeleteEntity">سڕینەوەی پێکهاتە</string>
@@ -465,7 +412,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">شاردنەوەی فایلەکان</string>
     <string name="Uwazi_MiltiFileWidget_Help">هەرچەند فایل کە حەز دەکەیت هەڵبژێرە</string>
     <string name="Uwazi_WidgetMedia_Select_Text">فایلێکی ڤیدیۆیی یان دەنگی هەڵبژێرە</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">وێنەکان هەڵبژێرە</string>
     <string name="Uwazi_WidgetMedia_Description_Text">فایلێکی ڤیدیۆیی یان دەنگی هاوپێچ بکە</string>
     <string name="Uwazi_WidgetImage_Select_Text">فایلی وێنەیی هەڵبژێرە</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">فایلێکی وێنەیی هاوپێچ بکە</string>
@@ -473,7 +419,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">بە کامێرا وێنە بگرە</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">لە فایلەکانی تێلا هەڵبژێرە</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">لە ئامێرەکەتەوە هەڵبژێرە</string>
-    <string name="Uwazi_Widget_Sheet_Description">هەڵبژێرە چۆن دەتەوێت فایلەکان زیاد بکەیت</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">ئەم شوێنە زۆرەملێیە.</string>
     <string name="Uwazi_Server_Title">سێرڤەر :</string>
     <string name="Uwazi_Template_Title">قاڵب :</string>
@@ -485,12 +430,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">فایلە PDFـەکان هەڵبژێرە</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">دۆکیومێنتە سەرەتاییەکان</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">هەرچەند فایلی PDF کە حەز دەکەیت هاوپێچ بکە</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">هەڵبژێرە چۆن دەتەوێت فایلە PDFـەکان زیاد بکەیت</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">پشتگیری فایلەکان</string>
     <string name="Uwazi_Drafts_Header_Text">ئەمانه ئەو پێکهاتانەن که پێشکەشت نەکردوون. بۆ بەردەوامبوون لە کارکردن لەسەری پەنجە بخە سەر پێکهاتەیەک.</string>
     <string name="Uwazi_Outbox_Header_Text">ئەمانه ئەو پێکهاتانەن که ئامادەی ناردنن یان تا ڕادەیەک نێردراون.</string>
     <string name="Uwazi_Submitted_Header_Text">ئەمانه ئەو پێکهاتانەن که پێشکەشت کردوون.</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">هەڵبژێرە چۆن دەتەوێت فایلەکان زیاد بکەیت</string>
     <string-array name="Uwazi_Language_Array">
         <item>ئینگلیزی</item>
         <item>عربي</item>
@@ -570,64 +513,15 @@
     <string name="settings.serv_add.server.selection_dialog.description">ئەگەر دڵنیا نیت، تکایە لە ڕێکخراوەکەت بپرسە.</string>
     <string name="Timeout_Warning_Title">ئاگاداری</string>
     <string name="Timeout_Warning_Description">بۆ ئەنجامدانی ئەم چالاکییە، تێلا بۆ ماوەی 3 خولەک بە کراوەیی دەمێنێتەوە.</string>
-    <string name="onboard_setup_text">حەز دەکەیت چۆن تێلا دابمەزرێنیت؟</string>
-    <string name="onboard_full_setup">دامەزراندنی تەواو</string>
-    <string name="onboard_quick_setup">دامەزراندنی خێرا</string>
-    <string name="onboard_setup_explore_custom">بگەڕێ و بەتەواوی ئەپەکە تایبەتمەند بکە</string>
-    <string name="onboard_setup_start">قفڵەکە دابنێ و دەستبەجێ دەست پێ بکە</string>
-    <string name="onboard_setup_customization">کۆد/فایلێکی تایبەتمەندکردنت هەیە؟</string>
     <string name="settings.camo_clock">کاتژمێر</string>
     <string name="onboard.intro_organization_code">لە ڕێکخراوەکەمەوە کۆدێکم هەیە</string>
-    <string name="onboard.customization_title">تایبەتمەندکردن</string>
-    <string name="onboard.customization_subtitle">کۆدی تایبەتمەندکردنەکەت داخڵ بکە</string>
-    <string name="onboard.customization_expl">ڕەنگە ڕێکخراوەکەت کۆدێکت بۆ دابین بکات کە بەپێی ڕێکخستنەکانیان تێلا دامەزرێنیت.</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">لە دۆزینەوەی شوێنی زانیاریی سەلماندنی فایلەکەدا هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
-    <string name="upload_toast.fail.finding.file.to.upload">لە دۆزینەوەی شوێنی فایلەکە بۆ بارکردن هەڵيیەک ڕوویدا. تکایە دووبارە هەوڵ بدەوە</string>
-    <string name="gallery_app.bar">گەلەری</string>
-    <string name="home_gallery.button">گەلەری</string>
-    <string name="onboarding_action_create.pattern">دروستکردنی شێواز</string>
-    <string name="permission_dialog.expl_mic">بۆ تۆمارکردنی دەنگ، تێلا پێویستی بە مۆڵەتی دەستڕاگەیشتن بە مایکرۆفۆنەکەت هەیە.</string>
-    <string name="home_action.expl_camera">بۆ کردنەوەی کامێراکە پەنجە لەسەر هەرشوێنێک دابنێ</string>
-    <string name="gallery_toast_file.imported.from.device">فایلەکە زیاد کرا بۆ گەلەرییەکەت</string>
     <string name="permission_dialog.expl_camera.mic">بۆ گرتنی ڤیدیۆ، وێنە و تۆمارکردنی فایلە دەنگییەکان، تێلا پێویستی بە مۆڵەتی دەستڕاگەیشتن بە کامێراکەت و مایکرۆفۆنەکەت هەیە.</string>
-    <string name="permission_dialog.expl_camera">بۆ گرتنی وێنە و ڤیدیۆ، تێلا پێویستی بە مۆڵەتی دەستڕاگەیشتن بە کامێراکەت هەیە.</string>
-    <string name="gallery_subheading_show">پیشاندان</string>
-    <string name="gallery_list.item_show.all.files">هەموو</string>
-    <string name="gallery_list.items_show.only.photos">وێنەکان</string>
-    <string name="gallery_list.items_show.only.videos">ڤیدیۆکان</string>
-    <string name="gallery_list.items_show.only.audio">تۆمارە دەنگییەکان</string>
-    <string name="onboard.camo_heading">کامۆفلاج</string>
-    <string name="settings.camo_calculator1">بیرکاریی ئاسان</string>
-    <string name="settings.docu_dialog.action_hide">خۆحەشاردان</string>
-    <string name="settings.docu_auto.upload.server.selection_select">سێرڤەر</string>
-    <string name="upload_dialog.title_select.server">هەڵبژاردنی سێرڤەر</string>
-    <string name="settings.docu_connect.to.servers_enable_action">پەیوەندیکردن بە سێرڤەرەکانەوە</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">پەیوەندیەکەت بە سێرڤەرەکانەوە بەڕێوەبەرە بۆ ناردنی داتا.</string>
-    <string name="settings.docu_disable.servers_dialog.title">پەیوەندیی سێرڤەرەکان پچڕاوە</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">حەز دەکەیت پەیوەندییەکانی سێرڤەرەکەت بەتەواوی بسڕیتەوە، یان بەئاسانی حەشاریان دەیت؟ حەشاردان زانیاریی سێرڤەر لە بیرگەدا ڕادەگرێت بۆ ئەوەی بەئاسانی بتوانی دووبارە پەیوەندیت هەبێت و داتا بۆ سێرڤەرەکان بنێریت.</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">ئەگەر ئەم سێرڤەرە بسڕیتەوە، چیتر فایلەکانت بە شێوەیەکی ئۆتۆماتیکی بەرز ناکرێنەوە.</string>
-    <string name="settings.docu_auto.upload_action">بەرزکردنەوەی ئۆتۆماتیکی</string>
-    <string name="settings.docu_auto.delete_action.expl">تێلا بە شێوەیەکی ئۆتۆماتیکی هەر خێرا دوای بەرزکردنەوەی فایلەکان بۆ سەر سێرڤەرەکە، فایلەکان لە ئامێرەکەت دەسڕێتەوە.</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">چیتر ناتوانیت فایلەکان بۆ سەر ئەم سێرڤەرە بەرز بکەیتەوە.</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="one">One file</item>
         <item quantity="other">%d files</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">%d/%d MB بارکراوە</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="one">%d file uploaded</item>
-        <item quantity="other">%d files uploaded</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="one">%d minute left</item>
-        <item quantity="other">%d minutes left</item>
-    </plurals>
     <string name="settings.select_customization">تایبەتمەندکردن</string>
-    <string name="Uwazi_Send_Header_Title">کۆتاییهاتنی پێکهاتە</string>
-    <string name="Uwazi_Send_Entity_Title">کۆتاییهاتنی پێکهاتە</string>
     <string name="action_yes_in">YES, I’M IN!</string>
-    <string name="clean_insights.signed_for_days">You have signed up to share your data.</string>
-    <string name="Javarosa_Upgrade_Warning_Description">ئێمە هەندێک لە کتێبخانەکانی تێلامان نوێ کردەوە و پێویستە هەموو فۆڕمەکان دووبارە داگرینەوە.</string>
     <string name="Javarosa_Upgrade_Toast">تکایە چاوەڕوان بە تا فۆرمەکان نوێ دەکەینەوە.</string>
     <string name="Settings_Reports_Choose_Credentials">ئایا ناوی بەکارهێنەر و وشەی نهێنیت هەیە؟</string>
     <string name="Server_Connect_Icon">وێنەی پەیوەندیی سێرڤەر</string>
@@ -641,8 +535,6 @@
     <string name="Setting_Reports_Share_Information_Description">لە کاتی ناردنی ڕاپۆرتەکان زانیاری دەربارەی ئامێرەکەت و شوێنەکەت دابنێ بۆ ئەوەی فایلەکانت سەلمێندراو بن.</string>
     <string name="Setting_Reports_Background_Upload">بارکردنی باکگراوند</string>
     <string name="Setting_Reports_Background_Upload_Description">Continue uploading reports while doing other tasks or if you exit Tella. WARNING: If enabled, Tella will remain unlocked until all reports are fully uploaded.</string>
-    <string name="Setting_Reports_Settings_Completed">ڕێکخستنە پێشکەوتووەکان تەواو بوون</string>
-    <string name="Setting_Reports_Settings_Completed_Description">هەمیشە دەتوانیت هەڵبژاردەکانی ڕاپۆرتەکانت لە ڕێکخستنەکانی تێلادا بگۆڕیت.</string>
     <string name="Drafts_Reports_Empty_Message">لە ئێستادا ڕەشنووسەکانت بەتاڵن. ئەو ڕاپۆرتانەی کە تۆ پێشکەشت نەکردووە لێرەدا دەردەکەون.</string>
     <string name="Outbox_Reports_Empty_Message">لە ئێستادا Outboxـەکەت بەتاڵە. ئەو ڕاپۆرتانەی کە ئامادەی ناردنن لێرەدا دەردەکەون.</string>
     <string name="Submitted_Reports_Empty_Message">هیچ ڕاپۆرتێکی پێشکەشکراوت نییە.</string>
@@ -660,7 +552,6 @@
     <string name="File_Uploaded_on">بارکراوە لەسەر</string>
     <string name="File_Uploaded">بارکراوە</string>
     <string name="Delete_Report_Confirmation">دڵنیایت لەوەی دەتەوێت ئەم ڕاپۆرتە بسڕیتەوە؟</string>
-    <string name="Delete_Submitted_Report_Confirmation">ئایا دڵنیایت لەوەی کە دەتەوێت ئەم ڕاپۆرتە نێردراوە لە تۆمارەکانتدا بسڕیتەوە؟</string>
     <string name="View_Report">دیمەن</string>
     <string name="Delete_Report">سڕینەوە</string>
     <string name="Paused_Report">ڕاگیراوە</string>
@@ -701,7 +592,6 @@
     <string name="action_open_bottom_sheet">کردنەوەی لاپەڕەی خوارەوە</string>
     <string name="action_add">زیادکردن</string>
     <string name="action_go_next">بڕۆ بۆ داهاتوو</string>
-    <string name="action_move">جووڵان</string>
     <string name="action_favorite">دڵخواز</string>
     <string name="action_unfavorite">نادڵخواز</string>
     <string name="action_select">هەڵبژاردن</string>
@@ -741,15 +631,11 @@
     <string name="Settings_Ten_Attempts">10 attempts</string>
     <string name="Settings_Twenty_Attempts">20 attempts</string>
     <string name="Settings_Off">Off</string>
-    <string name="Settings_On">On</string>
     <string name="Settings_Disabled">Disabled</string>
-    <string name="Settings_remaining_attempts_before_deletion">On the unlock screen, show the remaining number of failed unlocking attempts before everything inside Tella is deleted</string>
     <string name="Settings_failed_unlock_message_template">Your Tella data will be deleted after %1$d failed unlock attempts</string>
     <string name="Settings_feature_not_available_camouflage">This feature is not available with the calculator camouflage. Change your camouflage to enable this feature.</string>
-    <string name="Auto_Upload_Report">The file(s) you imported have been automatically uploaded as a report.</string>
     <string name="Auto_Upload_Media_Report">The photo(s)/video you took has been automatically uploaded as a report.</string>
     <string name="Auto_Upload_Recording_Report">The recording you made has been automatically uploaded as a report.</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">The file(s) you imported have been uploaded as a report and automatically deleted.</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">The photo/video you took has been uploaded as a report and automatically deleted.</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">The recording you made has been uploaded as a report and automatically deleted.</string>
     <string name="Report_Available_in_Outbox">Your report is available in the Outbox</string>
@@ -790,13 +676,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">These are empty forms you can fill out.</string>
     <string name="background_activities">Background activities</string>
     <string name="current_background_activities">These are the activities currently ongoing in the background.</string>
-    <string name="file_encryption_in_progress">File encryption in progress</string>
     <string name="no_background_activity">There are currently no ongoing activities in the background.</string>
     <string name="encryption_in_progress">File encryption in progress</string>
     <string name="encryption_exit_prompt">There are files being encrypted in the background. Do you want to exit and lose the files?</string>
     <string name="exit_discard_files">Exit and discard files</string>
-    <string name="exit_and_discard_files">Exit and discard files</string>
-    <string name="files_being_encrypted_message">There are files being encrypted in the background. Do you want to exit and lose the files?</string>
     <string name="Home_BottomNav_Resources">Resources</string>
     <string name="Resources_DownloadedTitle">Downloaded</string>
     <string name="Resources_DownloadedEmptyMessage">You have not downloaded any resources. Tap on the “download” icon next to each resource below to get started.</string>
@@ -809,15 +692,12 @@
     <string name="Resources_DialogTitle_StopDownload">Stop download and exit?</string>
     <string name="Resources_DialogMsg_StopDownload">Your download progress will be lost. You can always come back later to download the resource again.</string>
     <string name="Resources_KeepDownloading">KEEP DOWNLOADING</string>
-    <string name="Resources_Exit">EXIT</string>
     <string name="Error_DownloadFailed">Error: Download failed</string>
     <string name="exit_and_discard_verification_info">Exit and discard verification information</string>
     <string name="recording_in_progress_exit_warning">Tella is still recording information about your device and location. If you exit, your file will not be verifiable.</string>
     <string name="exit_and_discard_info">EXIT AND DISCARD INFORMATION</string>
     <string name="back">BACK</string>
     <string name="encrypting">Encrypting</string>
-    <string name="Sensitive_Chnage_Title">⚠️ Sensitive changes in next release</string>
-    <string name="Sensitive_Chnage_Description">The next version of Tella (to be released on 15 July 2024) will include major technical improvements. These changes carry a small risk that some files are lost when updating to the new version. If you store sensitive files in Tella, we advise you to copy them to a safe place outside of Tella before the update. Tap ‘Learn More’ below for more information on the upcoming changes and guidance on how to export all files from Tella.</string>
     <string name="Learn_More">LEARN MORE</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="one">%1$d entity selected</item>
@@ -830,7 +710,6 @@
     <string name="Analytics_contribute_more_info2">visit this page.</string>
     <string name="Analytics_contribute_title">Would you like to contribute?</string>
     <string name="Analytics_contribute_description">You can opt out anytime by going to Settings.</string>
-    <string name="Analytics_contribute_info_link">For more information on how we collect data, visit this page.</string>
     <string name="Analytics_how_works_title">How it works</string>
     <string name="Analytics_how_works_description">• We use DivviUp, a privacy-respecting system for analytics. • We collect as little data as possible. • All data is anonymous and can never be linked to you.</string>
     <string name="Analytics_questions_title">Specific questions</string>
@@ -884,8 +763,6 @@
     <string name="NextCloud">Nextcloud</string>
     <string name="NextCloud_Create_New_Folder">Create new folder</string>
     <string name="NextCloud_Create_New_Folder_Description">Your reports will be uploaded to a new folder on your Nextcloud. Choose a name for this folder here.</string>
-    <string name="NextCloud_Folder_Name">Folder name</string>
-    <string name="Error_Connecting_To_Server_Msg">Error connecting to server. Please try again.</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -913,9 +790,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">Go to Nextcloud</string>
     <string name="google_drive_create_folder_description">Your reports will be uploaded to a new folder on your Google Drive. Choose a name for this folder here.</string>
     <string name="folder_name">Folder name</string>
@@ -929,7 +803,6 @@
     <string name="Collect_MediaWidget_Attach_File">Attach file</string>
     <string name="form_successfully_submitted">%1$s successfully submitted</string>
     <string name="error_file_not_found">The file you are trying to import is no longer available. Please try again.</string>
-    <string name="select_file_picker">Select a file manager</string>
     <string name="gallery_toast_fail_import_no_file_manager">No file manager app found. Please install a file manager app (like Google Files, Fossify File Manager, or any other file manager) to import files.</string>
     <string name="onboard_lock_warning_title">Don\'t lose your files</string>
     <string name="onboard_lock_warning_message">Your lock is the only way to access your Tella files.</string>
@@ -944,8 +817,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">Delete entity?</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">دڵنیایت لەوەی دەتەوێت ئەم فۆڕمە لە ئامێرەکەت بسڕیتەوە؟ سەرنج بدە کە لەبەر ئەوەی پێشتر پێشکەشکراوە، داتاکە لەسەر سێرڤەری ڕێکخراوەکەت دەمێنێتەوە.</string>
     <string name="Uwazi_Entity_Deleted_Toast">\"%1$s\" has been deleted.</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">Create a new Google Drive folder</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella no longer supports shared drives. To continue submitting reports to Google Drive, please create a new personal folder.</string>
     <string name="google_drive_reconnect_sheet_title">Reconnect Google Drive</string>
     <string name="google_drive_reconnect_sheet_message">This folder is no longer accessible. To continue submitting reports, please create a new folder or reconnect your account.</string>
     <string name="onboard.nearby_sharing_expl">Share files with devices near you, without an Internet connection.</string>
@@ -957,21 +828,16 @@
     <string name="connect_manually">Connect manually</string>
     <string name="show_device_information">Show your device information</string>
     <string name="device_connection_instructions">The sender needs to input the following to connect to your device.</string>
-    <string name="connect_code">Connect code</string>
     <string name="pin">PIN</string>
     <string name="port">Port</string>
     <string name="verification">Verification</string>
-    <string name="verify_sequence_match">Make sure that this sequence matches what is shown on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_sender">To ensure that the connection is safe, make sure that the sequence of numbers above matches what is shown on the recipient’s device.</string>
     <string name="nearbySharing_verifyConnection_recipient">To ensure the connection is safe, make sure the sequence of characters above matches the sequence on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_warning">If the sequences do not match, the connection may not be secure and should be discarded.</string>
     <string name="confirm_and_connect">Confirm and connect</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">Get connected</string>
-    <string name="wifi_connection_instruction">Make sure both devices are connected to the same Wi-Fi network</string>
     <string name="tips_to_connect_title">Nearby Sharing help</string>
-    <string name="tips_to_connect_body">1. The Wi-Fi network does not need to be connected to the internet. 2. You can create your own Wi-Fi network using your phone’s hotspot feature. 3. Disable any VPN connections.</string>
-    <string name="current_wifi_network">Current Wifi network</string>
     <string name="same_wifi_text">Yes, we are on the same Wi-Fi network</string>
     <string name="NearBySharing">Nearby Sharing</string>
     <string name="share_files_description">Share files with nearby devices without needing an Internet connection.</string>
@@ -982,8 +848,6 @@
     <string name="how_it_works">Nearby Sharing</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">Enter the recipient’s device information to find it on the network.</string>
-    <string name="make_sure_sequence_matches">Make sure that this sequence matches what is shown on the sender’s device.</string>
-    <string name="make_sure_sequence_matches_recipient">Make sure that this sequence matches what is shown on the recipient’s device.</string>
     <string name="discard_and_start_over">Discard and start over</string>
     <string name="waiting_for_the_sender_to_share_files">Waiting for the sender to share files</string>
     <string name="prepare_upload_message">The sender is trying to send you %1$d files</string>
@@ -994,13 +858,10 @@
     <string name="your_progress_will_be_lost">Your progress will be lost.</string>
     <string name="ip_address">IP address</string>
     <string name="sender_files_rejected">Sender\'s files rejected.</string>
-    <string name="the_receiver_accepted_the_files_transfer">"The receiver accepted the files transfer "</string>
     <string name="recipient_rejected_the_files">Recipient rejected the files.</string>
     <string name="receiving_and_encrypting_files">Receiving and encrypting files</string>
     <string name="sending_files">Sending files</string>
     <string name="send_files_title">Send files</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">Location permission is required to get WiFi SSID.</string>
-    <string name="failed_to_open_location_settings">Failed to open location settings.</string>
     <string name="try_again">دووبارە هەوڵ بدەوە</string>
     <string name="stop_sharing_files">Stop sharing files?</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">Nearby Sharing will be stopped. The recipient will not have access to files that were not fully transferred.</string>
@@ -1046,15 +907,10 @@
     <string name="prepare_upload_question">Would you like to accept them?</string>
     <string name="peer_to_peer_missing_file_hash">Some files are missing a checksum and can\'t be sent. Try again later or re-add the files.</string>
     <string name="nearby_sharing_sender_transfer_content_too_large">Transfer is too large. Remove some files or shrink file sizes and try again.</string>
-    <string name="peer_to_peer_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
-    <string name="peer_to_peer_invalid_pin">Invalid PIN.</string>
     <string name="peer_to_peer_invalid_request_format">Invalid request format.</string>
     <string name="peer_to_peer_active_session_exists">A session is already active on the other device. Try again later.</string>
     <string name="peer_to_peer_server_error_try_later">Server error. Try again later.</string>
     <string name="peer_to_peer_receiver_rejected_registration">The recipient rejected the connection.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Could not start the transfer. Check your files and try again.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Another transfer may be active. Try again later.</string>
-    <string name="peer_to_peer_upload_interrupted">The transfer could not be completed. Try again later.</string>
     <string name="transfer_interrupted_title">Transfer interrupted</string>
     <string name="no_file_selected">No file selected</string>
     <string name="nearby_sharing_connection_successful">Success! Connected to device</string>
@@ -1074,19 +930,13 @@
     <string name="collect_form_geopoint_first_load_message">Please wait until the map finishes loading before selecting a location.</string>
     <string name="verification.prompt_dialog.media.file.expl">In verification mode, GPS is required to record geolocation information. Turn on GPS so Tella can record the geolocation of your media file.</string>
     <string name="collect.form_geopoint_enable_gps_dialog.expl">Enable GPS to get your location on the map.</string>
-    <string name="camera_shutter_dnd_dialog_expl">To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” mode for the Tella app.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">For added security, you can silence the shutter sound on Tella’s camera. To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” for the Tella app.</string>
-    <string name="camera_shutter_dnd_enable_action">Enable</string>
-    <string name="camera_shutter_dnd_disable_action">ناچالاککردن</string>
     <string name="Show_Project_Url_Sheet_Title">Show project URL in settings?</string>
     <string name="Show_Project_Url_Sheet_Description">For increased security, you can hide the project URL in the Tella settings.</string>
     <string name="Show_Project_Url_Sheet_Hide_Url">Hide URL</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Show URL</string>
-    <string name="action_go_to_settings">go to settings</string>
     <string name="Show_Project_Url_Sheet_Description_Warning">WARNING: This setting is permanent. To change it, you will have to delete this Connection and start over.</string>
     <string name="qr_code_sender_show_instruction">Step 1: Show this QR code for the recipient to scan</string>
     <string name="qr_code_recipient_show_instruction">Step 2: Show this QR code for the sender to scan</string>
-    <string name="scan_recipient_qr_code">Scan recipient QR code</string>
     <string name="continue_to_step_2">Continue to step 2</string>
     <string name="qr_code_scan_sender_instruction">Step 1: Scan the sender’s QR code</string>
     <string name="connection_failed">Connection failed</string>

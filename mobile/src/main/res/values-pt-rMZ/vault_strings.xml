@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">Ainda não tem ficheiros na sua Tella. Clique no botão “+” abaixo para importar o seu primeiro ficheiro, ou aceda à Câmara, ou ao Microfone para criar um. Também pode criar pastas para manter os seus ficheiros organizados.</string>
     <string name="Vault_Move_SheetDesc">Mover para outra pasta</string>
     <string name="Vault_Rename_SheetAction">Mudar o nome</string>
-    <string name="Vault_Save_SheetAction">Guardar</string>
     <string name="Vault_Delete_SheetAction">Apagar</string>
     <string name="Vault_Share_SheetAction">Partilhar</string>
     <string name="Vault_Upload_SheetAction">Carregar</string>
@@ -38,15 +37,12 @@
     <string name="Vault_SortDateAsc_SheetAction">Do mais recente ao mais antigo</string>
     <string name="Vault_SortDateDesc_SheetAction">Do mais antigo ao mais recente</string>
     <string name="Vault_ManageFiles_SheetTitle">Gerir ficheiros</string>
-    <string name="Vault_DeleteFile_SheetDesc">Depois de importar o ficheiro para o Tella, o original será eliminado do seu dispositivo. A única cópia restante será a que está no Tella.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">Tirar fotografia/vídeo</string>
     <string name="Vault_RecordAudio_SheetAction">Gravar áudio</string>
     <string name="Vault_Import_SheetAction">Importar do dispositivo</string>
     <string name="Vault_ImportDelete_SheetAction">Importar e apagar o ficheiro original.</string>
-    <string name="Vault_CreateFolder_SheetTitle">Criar uma nova pasta</string>
     <string name="Vault_MoveHere">deslocar para aqui</string>
     <string name="Vault_ViewerOther_SheetDesc">Este formato de ficheiro não pode ser aberto no Tella. Gostaria de exportar o ficheiro para o seu dispositivo para o abrir através de um aplicativo diferente? Isto pode expor o conteúdo do ficheiro.</string>
-    <string name="Vault_Export_SheetAction">Exportar</string>
     <plurals name="Vault_Items">
         <item quantity="one">item</item>
         <item quantity="other">items</item>
@@ -67,5 +63,7 @@
     <string name="Vault_SaveToDevice_SheetTitle">Save \"%1$s\" to device?</string>
     <string name="Vault_SaveToDevice_SheetAction">SAVE TO DEVICE</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">Informações de verificação</string>
+    <string name="Vault_Viewer_Pdf_Page">Page %1$d of %2$d</string>
+    <string name="Vault_Viewer_Cannot_Open_File">This file could not be opened</string>
+    <string name="Vault_Viewer_unsupported_Format">This file format cannot be opened in Tella</string>
 </resources>

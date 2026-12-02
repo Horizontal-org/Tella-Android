@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">Tella tətbiqinizdə hələ ki, fayl yoxdur. Aşağıda \"+\" düyməsinə klikləyərək, ilk faylı idxal edə, yaxud Kamera və ya Mikrofona keçərək, yeni fayl yarada bilərsiz. Həmçinin qovluqlar yaradaraq, fayllarınızı səliqə ilə yerləşdirə bilərsiz.</string>
     <string name="Vault_Move_SheetDesc">Digər qovluğa köçür</string>
     <string name="Vault_Rename_SheetAction">Adını dəyiş</string>
-    <string name="Vault_Save_SheetAction">Saxla</string>
     <string name="Vault_Delete_SheetAction">Sil</string>
     <string name="Vault_Share_SheetAction">Paylaş</string>
     <string name="Vault_Upload_SheetAction">Yüklə</string>
@@ -40,15 +39,12 @@
     <string name="Vault_SortDateAsc_SheetAction">Yenidən köhnəyə</string>
     <string name="Vault_SortDateDesc_SheetAction">Köhnədən yeniyə</string>
     <string name="Vault_ManageFiles_SheetTitle">Faylları idarə et</string>
-    <string name="Vault_DeleteFile_SheetDesc">Faylı Tellaya ixrac edəndən sonra alətinizdəki orijinal fayl silinəcək. Yalnız Telladakı nüsxə qalacaq.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">Foto/video çək</string>
     <string name="Vault_RecordAudio_SheetAction">Səs yaz</string>
     <string name="Vault_Import_SheetAction">Cihazdan idxal et</string>
     <string name="Vault_ImportDelete_SheetAction">İdxal et və orijinal faylı sil</string>
-    <string name="Vault_CreateFolder_SheetTitle">Yeni qovluq yarat</string>
     <string name="Vault_MoveHere">bura köçür</string>
     <string name="Vault_ViewerOther_SheetDesc">Bu fayl formatı Tella daxilində açılmır. Faylı başqa tətbiq vasitəsilə açmaq üçün cihazınıza köçürmək istərdiniz? Ancaq bu, faylın mətninin ifşasına səbəb ola bilər.</string>
-    <string name="Vault_Export_SheetAction">İxrac</string>
     <plurals name="Vault_Items">
         <item quantity="one">ədəd</item>
         <item quantity="other">Boş</item>
@@ -69,5 +65,7 @@
     <string name="Vault_SaveToDevice_SheetTitle">Save \"%1$s\" to device?</string>
     <string name="Vault_SaveToDevice_SheetAction">SAVE TO DEVICE</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">Təsdiqləmə məlumatı</string>
+    <string name="Vault_Viewer_Pdf_Page">Page %1$d of %2$d</string>
+    <string name="Vault_Viewer_Cannot_Open_File">This file could not be opened</string>
+    <string name="Vault_Viewer_unsupported_Format">This file format cannot be opened in Tella</string>
 </resources>

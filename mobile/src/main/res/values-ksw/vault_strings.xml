@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">လၢန Tella ပူၤအံၤ လံာ်ဒၢတအိၣ်နီတဖျၢၣ်ဒံးဘၣ်. စံၣ်လီၤဖဲ + တၢ်ပနီၣ်အလိၤ ဖဲလာ်အံၤ လၢတၢ်ဆှၢနုာ်လီၤလံာ်တြံာ်အဂီၢ် (မ့တမ့ၢ်) လၢတၢ်ကဒုးအိၣ်ထီၣ်လံာ်ဒၢတဖျၢၣ်အဂီၢ်န့ၣ်တက့ၢ်</string>
     <string name="Vault_Move_SheetDesc">သုးအလီၢ်ဆူလံာ်ဒၢအဂၤတဖျၢၣ်အပူၤ</string>
     <string name="Vault_Rename_SheetAction">ယုၢ်က့ၤအမံၤလၢအသီ</string>
-    <string name="Vault_Save_SheetAction">ကပာ်ကီၤဃာ်အီၤလီၤ</string>
     <string name="Vault_Delete_SheetAction">ထူးသံကွံာ်</string>
     <string name="Vault_Share_SheetAction">ဟ့ၣ်နီၤလီၤ</string>
     <string name="Vault_Upload_SheetAction">တီၣ်ထီၣ်</string>
@@ -38,15 +37,12 @@
     <string name="Vault_SortDateAsc_SheetAction">အသီကတၢၢ်ဆူအလီၢ်လံၤကတၢၢ်</string>
     <string name="Vault_SortDateDesc_SheetAction">အလီၢ်လံၤကတၢၢ်ဆူအသီကတၢၢ်</string>
     <string name="Vault_ManageFiles_SheetTitle">ရဲၣ်ကျဲၤဘၣ်လံာ်တြံ၁်တဖၣ်</string>
-    <string name="Vault_DeleteFile_SheetDesc">ဖဲတၢ်ဆှၢနုာ်လီၤလံာ်တြံ၁်ဆူ Tella အပူၤဝံၤအလီၢ်ခံ, ဂံၢ်ခီၣ်ထံးလံာ်တြံ၁်အံၤ ကဘၣ်တၢ်ထူးသံကွံာ်အီၤ လၢနတၢ်ပီးတၢ်လီအပူၤန့ၣ်လီၤ. ထဲဒၣ်လံာ်တြံ၁်အဒိ တဘ့ၣ်ဧိၤ ကအိၣ်တ့ၢ်ဒံးဝဲဖဲ Tella အပူၤန့ၣ်လီၤ.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">ကဒိတၢ်ဂီၤ/တၢ်ဂီၤမူ</string>
     <string name="Vault_RecordAudio_SheetAction">ကဖီၣ်ဃာ်တၢ်ကလုၢ်</string>
     <string name="Vault_Import_SheetAction">ကဆှၢနုာ်လီၤ လၢတၢ်ပီးတၢ်လီအပူၤ</string>
     <string name="Vault_ImportDelete_SheetAction">ကဆှၢနုာ်လီၤဒီးထုးသံကွံာ်ဂံၢ်ခီၣ်ထံးလံာ်တြံ၁်</string>
-    <string name="Vault_CreateFolder_SheetTitle">ကတ့ထီၣ်လံာ်ဒၢအသီတဖျၢၣ်</string>
     <string name="Vault_MoveHere">ကသုးကွံာ်ဖဲအံၤ</string>
     <string name="Vault_ViewerOther_SheetDesc">လံာ်တြံ၁်အက့ၢ်အဂီၤဒ်အံၤတကလုာ်အံၤ တၢ်အိးထီၣ်အီၤလၢ Tellaပူၤအံၤတန့ၢ်ဘၣ်ႋ မ့ၢ်နဘၣ်သးဆှၢထီၣ်အီၤဆူနတၢ်ပီးတၢ်လီပူၤလၢ နကအိးထီၣ်ကွၢ်အီၤ ဒီးအဲး(ပ်)အဂၤအဂီၢ်န့ၣ်ဧါ? တၢ်အံၤကပာ်ဖျါထီၣ်ဝဲ လံာ်တြံာ်အတၢ်ဂ့ၢ်တၢ်ကျိၤသ့န့ၣ်လီၤႋ</string>
-    <string name="Vault_Export_SheetAction">ဆှၢထီၣ်အီၤဆူတၢ်ပီးတၢ်လီအပူၤ</string>
     <plurals name="Vault_Items">
         <item quantity="one">item</item>
         <item quantity="other">items</item>
@@ -67,5 +63,7 @@
     <string name="Vault_SaveToDevice_SheetTitle">Save \"%1$s\" to device?</string>
     <string name="Vault_SaveToDevice_SheetAction">SAVE TO DEVICE</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">တၢ်သမံထံပာ်ဂၢၢ်ပာ်ကျၢၤတၢ်ဂ့ၢ်တၢ်ကျိၤ</string>
+    <string name="Vault_Viewer_Pdf_Page">Page %1$d of %2$d</string>
+    <string name="Vault_Viewer_Cannot_Open_File">This file could not be opened</string>
+    <string name="Vault_Viewer_unsupported_Format">This file format cannot be opened in Tella</string>
 </resources>

@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">A wu se va na arkivho ka Tella ya wena. Deketa botawu “+” kuva unghenisa arkivho ya wena yo sungula, kumbe uya eka Kamera kumbe Mikrofoni kuva utumbuluxa yin\'wana. U nga tlhela u tumbuluxa mapaxta kuva uhlayisa maarkivho ya wena hi kuhleleka.</string>
     <string name="Vault_Move_SheetDesc">Rurhisa uyisa ka paxta lin\'wana</string>
     <string name="Vault_Rename_SheetAction">Cinca vito</string>
-    <string name="Vault_Save_SheetAction">Grvahara</string>
     <string name="Vault_Delete_SheetAction">Tima</string>
     <string name="Vault_Share_SheetAction">Partilhara</string>
     <string name="Vault_Upload_SheetAction">Rhumela</string>
@@ -38,15 +37,12 @@
     <string name="Vault_SortDateAsc_SheetAction">Kusukela ka lesva nyiwani ku ya ka svakhale</string>
     <string name="Vault_SortDateDesc_SheetAction">Kusukela ka svakhale ku ya ka lesva nyiwani</string>
     <string name="Vault_ManageFiles_SheetTitle">Fambisa maarkivho</string>
-    <string name="Vault_DeleteFile_SheetDesc">Andzhaku ka kunghenisa arkivho ka Tella, arkivho ya kusungula yi ta susiwa ka xitirhisiwa xa wena. Kopiya leyi salaka yi tava ntsena leyi nga ka Tella.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">Endla mufoto/vhidiyo</string>
     <string name="Vault_RecordAudio_SheetAction">Gravhara awudiyo</string>
     <string name="Vault_Import_SheetAction">Tisa ku suka ka xitirhisiwa</string>
     <string name="Vault_ImportDelete_SheetAction">Nghenisa u tlhela utima arkivho ya kusungula</string>
-    <string name="Vault_CreateFolder_SheetTitle">Endla paxta leyimpshwa</string>
     <string name="Vault_MoveHere">tisa laha</string>
     <string name="Vault_ViewerOther_SheetDesc">Matshamelo ya arkivho leyi a ma pfumeleli kupfuleka ndzeni ka Tella. Xana u lava ku humesa arkivho ka xitirhisiwa xa wena leswaku u yi pfula hi aplikativho lin\'wana? Lesvi svi nga ha paluxa lesvi nga ka arkivho.</string>
-    <string name="Vault_Export_SheetAction">Kuhumesa</string>
     <plurals name="Vault_Items">
         <item quantity="one">item</item>
         <item quantity="other">items</item>
@@ -67,5 +63,7 @@
     <string name="Vault_SaveToDevice_SheetTitle">Save \"%1$s\" to device?</string>
     <string name="Vault_SaveToDevice_SheetAction">SAVE TO DEVICE</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">Mahungu ya kutiyisisa</string>
+    <string name="Vault_Viewer_Pdf_Page">Page %1$d of %2$d</string>
+    <string name="Vault_Viewer_Cannot_Open_File">This file could not be opened</string>
+    <string name="Vault_Viewer_unsupported_Format">This file format cannot be opened in Tella</string>
 </resources>

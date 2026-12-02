@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">يُرجى رسم نمط إلغاء التأمين</string>
     <string name="UnlockPattern_DrawToUnlock">ارسم النمط لفتح قفل Tella</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">نمط فتح القفل الجديد الخاص بك</string>
-    <string name="LockPatternSet_Pattern_Recorded">لقد تم تسجيل النمط</string>
     <string name="UnlockPattern_PatternTooShort">ارسم النمط الخاص بك من خلال توصيل ست نقاط على الأقل</string>
-    <string name="LockPatternSet_RecordingPattern">حرر إصبعك عند الانتهاء</string>
     <string name="LockPatternSet_Action_Redraw">Clear</string>
     <string name="LockPatternConfirm_Message_WrongPattern">نمط غير صحيح، يُرجى المحاولة مرة أخرى</string>
     <string name="LockPatternSet_Message_PatternStarted">تم بدء استخدام النمط</string>

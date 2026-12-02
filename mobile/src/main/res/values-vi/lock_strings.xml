@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">Vẽ mẫu hình mở khóa</string>
     <string name="UnlockPattern_DrawToUnlock">Vẽ mẫu khóa để mở khóa Tella</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">Mẫu khóa mới của bạn</string>
-    <string name="LockPatternSet_Pattern_Recorded">Đã ghi lại mẫu khóa</string>
     <string name="UnlockPattern_PatternTooShort">Vẽ mẫu khóa của bạn bằng cách kết nối ít nhất sáu điểm</string>
-    <string name="LockPatternSet_RecordingPattern">Nhả ngón tay khi hoàn thành</string>
     <string name="LockPatternSet_Action_Redraw">Làm trống</string>
     <string name="LockPatternConfirm_Message_WrongPattern">Mẫu khóa chưa đúng, vui lòng thử lại</string>
     <string name="LockPatternSet_Message_PatternStarted">Mẫu khóa đã bắt đầu</string>

@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">绘制解锁图案</string>
     <string name="UnlockPattern_DrawToUnlock">请输入图案解锁 Tella</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">新的解锁图案</string>
-    <string name="LockPatternSet_Pattern_Recorded">图案已记录</string>
     <string name="UnlockPattern_PatternTooShort">绘制您的图案 连接至少六个点</string>
-    <string name="LockPatternSet_RecordingPattern">完成后松开手指</string>
     <string name="LockPatternSet_Action_Redraw">清除</string>
     <string name="LockPatternConfirm_Message_WrongPattern">图案错误，请重试</string>
     <string name="LockPatternSet_Message_PatternStarted">图案已开始</string>
