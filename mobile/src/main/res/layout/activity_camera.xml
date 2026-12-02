@@ -176,13 +176,8 @@
                 android:includeFontPadding="false" android:singleLine="true" android:textDirection="ltr"
                 android:textColor="@android:color/white"
                 android:visibility="gone" tools:text="00:00:37" />
-            <TextView android:id="@+id/gridFeedback" style="@style/Typography.Subheading2"
-                android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:layout_marginTop="4dp" android:accessibilityLiveRegion="polite"
-                android:background="@drawable/camera_feedback_off" android:gravity="center"
-                android:minHeight="28dp" android:paddingStart="10dp" android:paddingTop="4dp"
-                android:paddingEnd="10dp" android:paddingBottom="4dp" android:textColor="@color/camera_design_surface"
-                android:visibility="gone" tools:text="@string/camera_grid_on_feedback" />
+            <org.horizontal.tella.mobile.views.custom.CameraStatusBadgeView android:id="@+id/statusBadge"
+                style="@style/CameraDesignStatusBadge" tools:text="@string/camera_flash_off_feedback" />
         </LinearLayout>
     </FrameLayout>
 

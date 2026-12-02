@@ -78,7 +78,7 @@ class VideoPageFragment : ViewerPageFragment() {
             it.setMediaSource(mediaSource)
             it.seekTo(position)
             it.prepare()
-            it.playWhenReady = false
+            it.playWhenReady = true
         }
         updatingChrome = false
         onChromeVisibilityChanged(viewerHost.isChromeVisible)
@@ -96,7 +96,7 @@ class VideoPageFragment : ViewerPageFragment() {
 
     private fun releasePlayer() {
         updatingChrome = true
-        player?.let { position = it.currentPosition }
+        player?.let { position = if (it.playbackState == Player.STATE_ENDED) 0L else it.currentPosition }
         playerView?.player = null
         player?.release()
         player = null

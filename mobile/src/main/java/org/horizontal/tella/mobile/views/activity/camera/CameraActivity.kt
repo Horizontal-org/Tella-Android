@@ -6,7 +6,11 @@ import android.app.ProgressDialog
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.hardware.camera2.CameraCaptureSession
 import android.hardware.camera2.CameraCharacteristics
+import android.hardware.camera2.CaptureRequest
+import android.hardware.camera2.CaptureResult
+import android.hardware.camera2.TotalCaptureResult
 import android.hardware.SensorManager
 import android.media.MediaActionSound
 import android.os.Build
@@ -29,6 +33,7 @@ import androidx.activity.viewModels
 import androidx.annotation.OptIn
 import androidx.appcompat.app.AlertDialog
 import androidx.camera.camera2.interop.Camera2CameraInfo
+import androidx.camera.camera2.interop.Camera2Interop
 import androidx.camera.camera2.interop.ExperimentalCamera2Interop
 import androidx.camera.core.AspectRatio
 import androidx.camera.core.Camera
@@ -132,6 +137,11 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
     private var flashMode = ImageCapture.FLASH_MODE_OFF
     private var flashSupportsAuto = true
     private var flashSupportsTorch = true
+    @Volatile
+    private var lastSensorSensitivity: Int? = null
+    @Volatile
+    private var lastExposureTimeNs: Long? = null
+    private var autoTorchActive = false
     private var gridEnabled = false
     private var photoAspectRatio = PhotoAspectRatio.THREE_FOUR
     private var shutterSound: MediaActionSound? = null
@@ -537,6 +547,10 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         hideCameraOptions()
         gridEnabled = !gridEnabled
         updateGridUi()
+        binding.statusBadge.show(
+            if (gridEnabled) R.string.camera_grid_on_feedback else R.string.camera_grid_off_feedback,
+            gridEnabled
+        )
     }
 
     private fun onSwitchClicked() {
@@ -944,12 +958,23 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         if (selectedMode == ImageCapture.FLASH_MODE_AUTO && !flashSupportsAuto) return
         flashMode = selectedMode
         if (mode == CameraMode.VIDEO) {
+            autoTorchActive = false
             camera?.cameraControl?.enableTorch(selectedMode == ImageCapture.FLASH_MODE_ON)
         } else {
             camera?.cameraControl?.enableTorch(false)
             imageCapture?.flashMode = selectedMode
         }
         updateFlashButtonIcon()
+        showFlashStatusBadge()
+    }
+
+    private fun showFlashStatusBadge() {
+        val textRes = when (flashMode) {
+            ImageCapture.FLASH_MODE_ON -> R.string.camera_flash_on_feedback
+            ImageCapture.FLASH_MODE_AUTO -> R.string.camera_flash_auto_feedback
+            else -> R.string.camera_flash_off_feedback
+        }
+        binding.statusBadge.show(textRes, flashMode != ImageCapture.FLASH_MODE_OFF)
     }
 
     private fun updateFlashOptionsSelection() {
@@ -966,7 +991,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
             )
         }
         binding.flashAutoOption.visibility =
-            if (mode == CameraMode.PHOTO && flashSupportsAuto) View.VISIBLE else View.GONE
+            if (flashSupportsAuto) View.VISIBLE else View.GONE
     }
 
     private fun selectPhotoAspectRatio(selectedRatio: PhotoAspectRatio) {
@@ -1112,7 +1137,9 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         videoRecording = true
         lastClickTime = System.currentTimeMillis()
         playCameraSound(MediaActionSound.START_VIDEO_RECORDING)
+        maybeEnableAutoTorch()
         if (!recordVideo()) {
+            disableAutoTorch()
             videoRecording = false
             return
         }
@@ -1156,6 +1183,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
 
         private const val RATIO_4_3_VALUE = 4.0 / 3.0
         private const val RATIO_16_9_VALUE = 16.0 / 9.0
+        private const val AUTO_TORCH_EXPOSURE_THRESHOLD = 40.0
     }
 
     @SuppressLint("UnsafeOptInUsageError")
@@ -1217,10 +1245,11 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
             val localCameraProvider = cameraProvider
                 ?: throw IllegalStateException("Camera initialization failed.")
 
-            preview = Preview.Builder()
+            val previewBuilder = Preview.Builder()
                 .setTargetAspectRatio(aspectRatio)
                 .setTargetRotation(rotation)
-                .build()
+            trackSceneExposure(previewBuilder)
+            preview = previewBuilder.build()
 
             initVideoResolutionManager(localCameraProvider)
             val qualitySelector = videoResolutionManager?.qualitySelector
@@ -1245,11 +1274,53 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
                 )
                 preview?.surfaceProvider = viewFinder.surfaceProvider
                 updateCameraControlVisibility(localCameraProvider)
+                camera?.cameraControl?.enableTorch(
+                    flashSupportsTorch && flashMode == ImageCapture.FLASH_MODE_ON
+                )
                 onCameraUseCasesBound()
             } catch (e: Exception) {
                 Timber.e("Failed to bind use cases %s", e.message)
             }
         }, ContextCompat.getMainExecutor(context))
+    }
+
+    @OptIn(ExperimentalCamera2Interop::class)
+    private fun trackSceneExposure(previewBuilder: Preview.Builder) {
+        lastSensorSensitivity = null
+        lastExposureTimeNs = null
+        Camera2Interop.Extender(previewBuilder).setSessionCaptureCallback(
+            object : CameraCaptureSession.CaptureCallback() {
+                override fun onCaptureCompleted(
+                    session: CameraCaptureSession,
+                    request: CaptureRequest,
+                    result: TotalCaptureResult
+                ) {
+                    if (autoTorchActive) return
+                    lastSensorSensitivity = result.get(CaptureResult.SENSOR_SENSITIVITY)
+                    lastExposureTimeNs = result.get(CaptureResult.SENSOR_EXPOSURE_TIME)
+                }
+            }
+        )
+    }
+
+    private fun isSceneDark(): Boolean {
+        val iso = lastSensorSensitivity ?: return false
+        val exposureNs = lastExposureTimeNs ?: return false
+        val exposureSeconds = exposureNs / 1_000_000_000.0
+        return iso * exposureSeconds >= AUTO_TORCH_EXPOSURE_THRESHOLD
+    }
+
+    private fun maybeEnableAutoTorch() {
+        if (mode != CameraMode.VIDEO || flashMode != ImageCapture.FLASH_MODE_AUTO) return
+        if (!flashSupportsTorch || !isSceneDark()) return
+        autoTorchActive = true
+        camera?.cameraControl?.enableTorch(true)
+    }
+
+    private fun disableAutoTorch() {
+        if (!autoTorchActive) return
+        autoTorchActive = false
+        camera?.cameraControl?.enableTorch(false)
     }
 
     private fun aspectRatio(width: Int, height: Int): Int {
@@ -1380,6 +1451,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
                         }
                         recording?.close()
                         recording = null
+                        disableAutoTorch()
                         captureButton.displayVideoButton()
                         durationView.stop()
                         videoRecording = false

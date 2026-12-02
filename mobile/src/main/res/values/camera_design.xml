@@ -34,6 +34,9 @@
     <string name="camera_flash_auto_description">Automatic flash</string>
     <string name="camera_grid_on_feedback">GRID ON</string>
     <string name="camera_grid_off_feedback">GRID OFF</string>
+    <string name="camera_flash_off_feedback">FLASH OFF</string>
+    <string name="camera_flash_on_feedback">FLASH ON</string>
+    <string name="camera_flash_auto_feedback">FLASH AUTO</string>
     <string name="camera_error_unavailable">Unable to start the camera. Try opening it again.</string>
     <string name="camera_error_capture">Unable to take the photo. Please try again.</string>
     <string name="camera_error_recording">Unable to save the recording. Please try again.</string>
@@ -138,6 +141,23 @@
         <item name="android:duplicateParentState">true</item>
         <item name="android:importantForAccessibility">no</item>
         <item name="android:textColor">@color/camera_control_tint</item>
+    </style>
+
+    <style name="CameraDesignStatusBadge" parent="@style/Typography.Body2.SemiBold">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:accessibilityLiveRegion">polite</item>
+        <item name="android:background">@drawable/camera_feedback_off</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:textColor">@color/camera_design_surface</item>
+        <item name="android:visibility">gone</item>
     </style>
 
     <style name="CameraDesignMode">
