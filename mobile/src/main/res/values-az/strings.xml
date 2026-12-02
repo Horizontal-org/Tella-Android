@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">Yüklə</string>
     <string name="settings_text_empty.field">Bu sahə boş qala bilməz.</string>
     <string name="home_toast_back.exit">Tətbiqdən çıxmaq üçün yenə \"Geri\" düyməsinə vurun</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">Serverlər siyahısını yükləyərkən xəta oldu. Yenə cəhd edin</string>
     <string name="settings.docu_toast_fail.create.server">Server parametrlərini yaradarkən xəta oldu. Yenə cəhd edin</string>
     <string name="settings.docu_toast_fail.update.server">Server parametrlərini yeniləyərkən xəta oldu. Yenə cəhd edin</string>
     <string name="settings.docu_toast_fail.delete.server">Server parametrlərini silərkən xəta oldu. Yenə cəhd edin.</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">Server URL-i</string>
     <string name="collect.sent_tab.title">Göndərildi</string>
     <string name="home_expl_cancel.quick.delete">Ləğv etmək üçün kliklə</string>
-    <string name="recorder_app.bar">Səsyazan</string>
     <string name="settings.docu_field_username">İstifadəçi adı</string>
     <string name="collect.draft_meta_date.updated">Yeniləndi: %1$s</string>
     <string name="settings.about_app.version">Versiya</string>
@@ -73,25 +71,20 @@
     <string name="action_share">Paylaş</string>
     <string name="collect_toast_fail.submission.unauthorized">Bu formanı göndərməyə icazəniz yoxdur. Bunun səhv olduğunu düşünürsüzsə, təşkilatınızla əlaqə saxlayın</string>
     <string name="gallery_toast_fail.importing.file">Faylı idxal edəndə xəta oldu. Yenə cəhd edin</string>
-    <string name="collect.end_heading">Formanın sonu</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">İnternetə qoşulmamısız. Qoşulamda yenidən cəhd edərsiz</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">Forma və ya onun hissələri göndərilmədi. Pozmaq istədiyinizə əminsiz?</string>
     <string name="action_discard">Poz</string>
     <string name="collect.end_action_submit">Göndər</string>
     <string name="gallery_toast_fail.exporting.to.device">Faylları ixrac edəndə xəta oldu. Yenə cəhd edin</string>
-    <string name="permission_dialog.expl_device.storage">Faylları ixrac etmək üçün Tella-nın cihaz yaddaşına giriş icazəsi olmalıdır.</string>
     <string name="gallery_toast_fail.deleting.files">Faylları siləndə xəta oldu. Yenə cəhd edin.</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="one">%d fayl cihazda saxlandı</item>
         <item quantity="other">%d fayl cihazda saxlandı</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">Fayl silinsin?</string>
-    <string name="gallery_delete.files_dialog.expl">Seçilən fayl qalereyanızdan həmişəlik silinəcək.</string>
     <string name="gallery_save.to.device_dialog.title">Cihazın qalereyasında saxlansın?</string>
     <string name="gallery_save.to.device_dialog.expl">Bu, faylınızı Tella xaricində, cihazınızın qalereyasında və başqa tətbiqlər üçün əlçatan edəcək.</string>
     <string name="gallery_dialog.expl_encrypting">Şifrələnir</string>
     <string name="gallery_save.to.device_dialog.progress.expl">Şifrə açılır</string>
-    <string name="gallery_toast_fail.import">Faylları idxal etməkçün qalereyanı açanda xəta oldu. Yenə cəhd edin.</string>
     <string name="gallery_toast_fail.saving.file">Fayl yaddaşa veriləndə xəta oldu. Yenə cəhd edin</string>
     <string name="collect_toast_fail.attaching.file.to.form">Fayl qoşulanda xəta oldu. Yenə cəhd edin</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">Forma yüklənəndə xəta oldu. Yenə cəhd edin</string>
@@ -136,12 +129,10 @@
     <string name="collect.form_dialog.action_dont.add.group">Əlavə etməyin</string>
     <string name="collect.form_select.attachment_app.bar">Faylı seçin</string>
     <string name="collect.form_geopoint_app.bar">Mövqeyi qeyd edin</string>
-    <string name="collect.form_geopoint_marker_content.desc">Mövqe qeyd edildi</string>
     <string name="collect.form_geopoint_meta_latitude">Enlik: %1$s</string>
     <string name="collect.form_geopoint_meta_longitude">Uzunluq: %1$s</string>
     <string name="collect.form_geopoint_meta_altitude">Yüksəklik: %1$s m</string>
     <string name="collect.form_geopoint_meta_accuracy">Dəqiqlik: %1$s m</string>
-    <string name="collect.form_attachment_meta_file.name">Fayl adı: %s</string>
     <string name="collect.form_meta_file.size">Fayl ölçüsü: %s</string>
     <string name="collect.form_toast_fail.load.attachment">Qoşmanı yükləyəndə xəta oldu. Yenə cəhd edin.</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">Yeri qeyd etmək üçün istənilən nöqtəyə basıb, saniyə saxlayın.</string>
@@ -200,15 +191,10 @@
     <string name="collect_toast_fail.connection.too.weak">İnternetiniz formanı göndərmək üçün çox zəifdir. Yenə cəhd edin</string>
     <string name="gallery_toast_file.encrypted">Fayl şifrələndi</string>
     <string name="settings.docu_toast_disconnect.servers.delete">Bütün forma və serverlər silindi</string>
-    <string name="collect.help_expl_not.connected.to.server">Formaları almaq və məlumatları göndərmək üçün əvvəl serverə qoşulmalısız. Təşkilatınızdan server haqda məlumat alın və onu quraşdırın.</string>
-    <string name="collect.help_expl_odk">Öz formanızı yaratmaq istəyirsizsə, <a href="https://hzontal.org/contact/">bizimlə əlaqə saxlayın</a>, ya da <a href="https://opendatakit.org/help/help-for-hire/"> istənilən Open Data Kit (ODK) əsaslı xidmətdən istifadə edin</a></string>
-    <string name="collect.help_expl_no.internet">İnternetə qoşulmasanız da, formaları doldura bilərsiz. Məlumatlar siz internetə qoşulan kimi göndəriləcək.</string>
     <string name="collect_toast_fail.data.too.large">Formanızı göndərmək mümkün deyil, çünki qoşmalar çox böyükdür. Daha kiçik faylları qoşun</string>
     <string name="collect.end_heading_submitting">Göndərilir</string>
     <string name="collect.end_exit_dialog.expl">İndi çıxsanız, göndərmə prosesi dayanacaq, amma qalan faylları sonra göndərə bilərsiz.</string>
-    <string name="collect.end_subheading.expl_unchecked.items">Seçilməyənlər sonra göndərilmək üçün saxlanacaq.</string>
     <string name="collect_toast_form.saved.for.later.submission">Forma sonra göndərilmək üçün saxlandı</string>
-    <string name="collect.blank_action_unpin">Yuxarı bərkitmədən çıxar</string>
     <string name="collect.blank_action_pin">Yuxarı bərkit</string>
     <string name="verification.prompt_dialog.expl">Təsdiqləmə rejimi AKTİV, GPS SONÜLÜ. Sübutunuzun yerini qeyd etmək üçün GPS-i AKTİV edin.</string>
     <string name="verification.prompt_action_ignore">Vaz keç</string>
@@ -266,8 +252,6 @@
     <string name="action_upload">Yüklə</string>
     <string name="collect.blank_action.desc_more.options">Digər seçimlər</string>
     <string name="action_next">Növbəti</string>
-    <string name="meter">%f m</string>
-    <string name="meter_per_second">%f m/s</string>
     <string name="tella">Tella</string>
     <string name="intro_document_protect">Sənədləşdir &amp; Qoru</string>
     <string name="onboard_setup_lock">Tella-nı necə kilidləmək istərdiz?</string>
@@ -287,7 +271,6 @@
     <string name="settings.servers.title_server.settings">Serverlər</string>
     <string name="settings.servers.add_server.expl">Məlumatları toplamaq və təşkilatınıza göndərmək üçün serverlərə qoşulun</string>
     <string name="settings.servers_auto.upload_action">Serverə avtomatik yükləmək</string>
-    <string name="settings.servers_auto.upload_action.expl">Faylları (foto, video, səsyazmalar) əldə edən kimi və ya Tella-ya idxal edən kimi Hesabatlar serverinə yükləyin.</string>
     <string name="settings.servers_auto.delete_action.expl">Funksiya aktivləşdirilibsə, Tella yüklənmiş faylları yükləmə tamamlanan kimi siləcək.</string>
     <string name="settings.servers_auto.upload.server.selection">Avtomatik yükləmə serveri</string>
     <string name="settings.servers_add.server.forms">FORMALAR</string>
@@ -323,17 +306,10 @@
     <string name="settings.servers_remove.camouflage.method">KAMUFLYAJDAN ÇIXAR</string>
     <string name="settings.servers_hide_tella_title">Tella-nı gizlət</string>
     <string name="settings.servers_hide_tella_desc">Tella-nın sizə uyğun şəkildə gizlədilməsi yolunu seçin</string>
-    <string name="settings.servers_setup_camouflage_title">Kamuflyajı quraşdır</string>
-    <string name="settings.servers_setup_camouflage_description">İki kamuflyaj seçimi var. Birinci daha sürətli, az təhlükəsizdir; ikinci daha sadə, amma daha təhlükəsizdir.</string>
-    <string name="settings.servers_setup_change_camouflage_title">AD &amp; TƏSVİRİ DƏYİŞ</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">Tella əsas ekranda fərqli tətbiq adı və fərqli təsvirlə görünəcək</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">real tətbiqin arxasında gizlət</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">Ən təhlükəsiz seçim: Tella-nı işlək tətbiqin arxasında gizlət</string>
     <string name="settings.servers_setup_change_name_icon_title">AD VƏ TƏSVİRİ DƏYİŞ</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b>Az təhlükəsizlik:</b> Tella əsas ekranda fərqli tətbiq adı və fərqli təsvirlə görünür. Təsvirə klikləyib, Tella-nı açırsız.</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">kalkulyator tətbiqinin arxasında gizlət</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b>Daha təhlükəsiz:</b> Tella-nı işlək kalkulyator tətbiqinin arxasında kamuflyaj et. PİN-i kalkulyatora yazmaqla Tella-nın kilidini aç.</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">Kalkulyator kamuflyajı yalnız PİN kilidi ilə mümkündür. <font color="#D6933B"><b>Kilidi burdan dəyiş</b></font></string>
     <string name="settings.sec_change_lock_type_warning">Kilid üsulunu dəyişsən, Kamuflyaj sönəcək</string>
     <string name="action_continue">Növbəti</string>
     <string name="settings.camo_icamera">iKamera</string>
@@ -351,7 +327,6 @@
     <string name="settings.camo_time">Vaxt</string>
     <string name="settings.camo_stopwatch">Saniyəölçən</string>
     <string name="fragment_mic">Mikrofon</string>
-    <string name="mic_recording">Yazılır</string>
     <string name="mic_rename_recording">Səs yazısının adını dəyişin</string>
     <string name="recorder_toast_recording.saved">Tella fayllarınıza səs yazısı əlavə olundu</string>
     <string name="onboard.intro_title">Tella-ya xoş gəldiniz</string>
@@ -376,13 +351,11 @@
     <string name="onboard.default_btn_title_hide_tella">Tella-nın standart görünüşünü SAXLA</string>
     <string name="onboard.default_btn_subtitle_hide_tella">Tella əsas ekranda görünür</string>
     <string name="onboard.title_advanced_complete">Əlavə uyğunlaşdırma bitdi!</string>
-    <string name="onboard.expl_advanced_complete">İstədiyiniz vaxt Ayarlara keçib parametrlərinizi dəyişə bilərsiz.</string>
     <string name="onboard.title_connected_server">Serverə qoşulub</string>
     <string name="onboard.expl_connected_server">Tella-nı serverə uğurla qoşduz, məlumatlarınızı paylaşa biləcəksiz.</string>
     <string name="onboard.expl_hide_tella_set">Kamuflyajınız hazırdır! Ayarlara keçərək onu istədiyiniz vaxt dəyişə bilərsiz.</string>
     <string name="onboard.hide_behind_calculator_not_possible">Kalkulyator kamuflyajı yalnız PİN kilidi ilə mümkündür.</string>
     <string name="onboard.calculator_button">Kalkulyatoru seç</string>
-    <string name="onboard.calculator_expl">Tella işlək Kalkulyator tətbiqinin arxasında gizlənəcək. Tella-nı kalkulyatorda PIN kodunuzu, sonra isə = işarəsini yazmaqla aça bilərsiz</string>
     <string name="settings.general_recent_files_switch_title">Son fayllar</string>
     <string name="settings.general_recent_files_switch_expl">Tella-nın əsas ekranında son faylların bildirişlərini və son fayllara keçidləri göstərin.</string>
     <string name="settings.general_favorite_forms_switch_title">Sevimli formalar</string>
@@ -391,36 +364,13 @@
     <string name="settings.sec_confirm_camouflage_desc">Tella-nı yenidən açmaq üçün tətbiqləriniz arasında %s tətbiqinin təsvirini axtarın.</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">Tella-nı yenidən açmaq üçün tətbiqlər arasında Kalkulyator təsvirini tapın. Kalkulyatorda PIN-i, sonra “=” yazıb, Tella-nı açın.</string>
     <string name="settings.sec_confirm_exit_tella">Telladan çıx</string>
-    <string name="Vault_Move_AppBar">Köçür \"%s\"</string>
     <string name="Vault_CreateFolder_SheetAction">Yarat</string>
-    <string name="ServerSettings_ServerName_ToolTip">Serverinizi adlandırın ki, onu sonra əlavə edəcəyiniz serverlərdən fərqləndirəsiz. Təşkilat adı, layihə adı və s. ola bilər.</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="one">%d fayl idxal edildi</item>
         <item quantity="other">%d fayl idxal edildi</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">İdxal və şifrələmə</string>
-    <string name="Rec_Exit_SheetTitle">Yazı saxlansın?</string>
-    <string name="Rec_Exit_SheetText">Yazı saxlanmadı. Çıxmamışdan əvvəl onu yaddaşa vermək istəyirsiz?</string>
-    <string name="Vault_AudioRecordings_AppBar">Səs yazıları</string>
-    <string name="Vault_Encryting_SheetText">%d% bitdi</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">Şifrələmə dayansın və fayl silinsin?</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">Ləğv etsən, fayl itəcək</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">ŞİFRƏLƏMƏYƏ DAVAM ET</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">FAYLI SİL</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">Kilid üsulu dəyişsin və kamuflyaj götürülsün?</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">Hazırkı Kalkulyator kamuflyajınız yalnız PIN koda uyğundur. Kilid üsulunu dəyişsəniz, Tella kamuflyaj olunmayacaq və telefonun əsas ekranında görünəcək.</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">KAMUFLYAJDAN ÇIXAR</string>
-    <string name="SettingsCamo_EnterLock_Password">Kamuflyaj üsulunu dəyişmək üçün parolunu yaz</string>
-    <string name="settings.gen_select_about">Haqqında &amp; Yardım</string>
     <string name="settings.gen_select_language">Dil</string>
-    <string name="home_action.desc_quick.exit">Çıx</string>
-    <string name="settings.camo_camera4">Kamera</string>
-    <string name="settings.camo_camera3">KameraPro</string>
-    <string name="settings.camo_camera2">SuperCam</string>
-    <string name="settings.camo_camera1">EasyCam</string>
-    <string name="settings.camo_weather3">İndiki hava</string>
-    <string name="settings.camo_weather2">Yerli hava</string>
-    <string name="settings.camo_weather1">Hava</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">Tella Veb</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Uwazi</string>
     <string name="collect.outbox_tab.title">Gedənlər</string>
@@ -431,7 +381,6 @@
     <string name="Uwazi_Action_FillEntity">Obyekt yarat</string>
     <string name="Uwazi_Action_RemoveTemplate">Şablonu sil</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">Bu nümunəni silmək istədiyinizə əminsiz?</string>
-    <string name="UWAZI_Language_Header_Title">Uwazi dili</string>
     <string name="Uwazi_Language_Screen_Description">Uwazi kolleksiyası müxtəlif dillərdə mövcuddur. Şablonları yükləmək istədiyiniz dili seçin.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">Tella-nın əsas ekranında sevimli nümunələrinizə keçidləri göstərin.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">Sevimli şablonlar</string>
@@ -441,10 +390,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">Qaralama obyektlərin yoxdur.</string>
     <string name="Uwazi_Action_Save_Draft">Qaralamanı saxla</string>
     <string name="Uwazi_Subtitle_RemoveDraft">Bu qaralamanı silmək istədiyinizə əminsiz?</string>
-    <string name="Uwazi_Form_MediaHeader">Qoşma fayl</string>
     <string name="Uwazi_EntryInstance_SavedInfo">Obyekt qaralama kimi saxlandı.</string>
     <string name="Uwazi_Action_EditDraft">Qaralamanı redaktə et</string>
-    <string name="Uwazi_Action_RemoveDraft">Qaralamanı sil</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">Xülasə</string>
     <string name="Uwazi_Action_ViewEntity">Obyektə bax</string>
     <string name="Uwazi_Action_DeleteEntity">Obyekti sil</string>
@@ -465,7 +412,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">Faylları Gizlət</string>
     <string name="Uwazi_MiltiFileWidget_Help">İstədiyiniz qədər fayl seç</string>
     <string name="Uwazi_WidgetMedia_Select_Text">Audio və ya video fayl seçin</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">Fotoları seç</string>
     <string name="Uwazi_WidgetMedia_Description_Text">Video və ya audio fayl əlavə et</string>
     <string name="Uwazi_WidgetImage_Select_Text">Şəkil faylını seç</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">Şəkil faylını qoş</string>
@@ -473,7 +419,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">Kamera ilə şəkil çək</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">Tella fayllarından seç</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">Cihazından seç</string>
-    <string name="Uwazi_Widget_Sheet_Description">Faylları əlavə edəcəyin yolu seç</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">Bu bölmə məcburidir:</string>
     <string name="Uwazi_Server_Title">Server:</string>
     <string name="Uwazi_Template_Title">Nümunə:</string>
@@ -485,12 +430,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">PDF faylları seçin</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">Əsas sənədlər</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">İstədiyiniz qədər PDF faylı qoşun</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">PDF faylları əlavə edəcəyiniz yolu seçin</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">Yardımçı fayllar</string>
     <string name="Uwazi_Drafts_Header_Text">Bunlar göndərmədiyiniz obyektlərdir. Obyekt üzərində işə davam etmək üçün onun üstünə tıklayın.</string>
     <string name="Uwazi_Outbox_Header_Text">Bunlar göndərilməyə hazır və ya qismən göndərilmiş obyektlərdir.</string>
     <string name="Uwazi_Submitted_Header_Text">Bunlar göndərdiyiniz obyektlərdir.</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">Faylları əlavə edəcəyin yolu seç</string>
     <string-array name="Uwazi_Language_Array">
         <item>İngilis</item>
         <item>Ərəb</item>
@@ -570,64 +513,15 @@
     <string name="settings.serv_add.server.selection_dialog.description">Əmin deyilsizsə, təşkilatınızdan soruşun.</string>
     <string name="Timeout_Warning_Title">Xəbərdarlıq</string>
     <string name="Timeout_Warning_Description">Bu əməliyyatı yerinə yetirmək üçün Tella 3 dəqiqə kilidsiz qalacaq.</string>
-    <string name="onboard_setup_text">Tella-nı necə quraşdırmaq istərdiz?</string>
-    <string name="onboard_full_setup">TAM QURAŞDIRMA</string>
-    <string name="onboard_quick_setup">TEZ QURAŞDIRMA</string>
-    <string name="onboard_setup_explore_custom">Tətbiqi araşdırıb öyrənin və tam uyğunlaşdırın</string>
-    <string name="onboard_setup_start">Kilidi müəyyən edin və dərhal başlayın</string>
-    <string name="onboard_setup_customization">Fərdiləşdirmə kodu/faylınız var?</string>
     <string name="settings.camo_clock">Saat</string>
     <string name="onboard.intro_organization_code">Təşkiltın mənə verdiyi kod var</string>
-    <string name="onboard.customization_title">Fərdiləşdirmək</string>
-    <string name="onboard.customization_subtitle">Fərdiləşdirmə kodunuzu daxil edin</string>
-    <string name="onboard.customization_expl">Təşkilatınız Tella-nı onların parametrlərinə uyğun qurmağınız üçün sizə kod verə bilər.</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">Xəta: Faylın təsdiqləmə məlumatları tapılmadı. Yenə cəhd edin</string>
-    <string name="upload_toast.fail.finding.file.to.upload">Xəta: Yüklənəcək fayl tapılmadı. Yenə cəhd edin</string>
-    <string name="gallery_app.bar">Galereya</string>
-    <string name="home_gallery.button">Galereya</string>
-    <string name="onboarding_action_create.pattern">Nümunə yaradın</string>
-    <string name="permission_dialog.expl_mic">Səs yazmaq üçün Tella-nın mikrofonunuza giriş icazəsi olmalıdır.</string>
-    <string name="home_action.expl_camera">Kameranı açmaq üçün istənilən yerə klikləyin</string>
-    <string name="gallery_toast_file.imported.from.device">Fayl qalereyanıza əlavə olundu</string>
     <string name="permission_dialog.expl_camera.mic">Foto və video çəkmək, səs yazmaq üçün Tella-nın kamera və mikrofonunuza girişi olmalıdır.</string>
-    <string name="permission_dialog.expl_camera">Foto və videoları çəkmək üçün Tella-nın kameranıza giriş icazəsi olmalıdır.</string>
-    <string name="gallery_subheading_show">Göstər</string>
-    <string name="gallery_list.item_show.all.files">Hamısı</string>
-    <string name="gallery_list.items_show.only.photos">Fotolar</string>
-    <string name="gallery_list.items_show.only.videos">Videolar</string>
-    <string name="gallery_list.items_show.only.audio">Səs yazıları</string>
-    <string name="onboard.camo_heading">Kamuflyaj</string>
-    <string name="settings.camo_calculator1">Asan Riyaziyyat</string>
-    <string name="settings.docu_dialog.action_hide">Gizlət</string>
-    <string name="settings.docu_auto.upload.server.selection_select">Server</string>
-    <string name="upload_dialog.title_select.server">Server seçimi</string>
-    <string name="settings.docu_connect.to.servers_enable_action">Serverlərə qoşulun</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">Məlumatı göndərmək üçün serverlərlə əlaqənizi idarə edin.</string>
-    <string name="settings.docu_disable.servers_dialog.title">Serverlərdən çıx</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">Bütün server bağlantılarınızı silmək, ya sadəcə gizlətmək istərdiz? Gizlətməklə server məlumatlarını yaddaşda saxlaya, beləliklə, serverlərə yenidən bağlana və məlumat göndərə bilərsiz.</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">Bu serveri silsəniz, fayllarınız avtomatik yüklənməyəcək.</string>
-    <string name="settings.docu_auto.upload_action">Avtomatik yükləmə</string>
-    <string name="settings.docu_auto.delete_action.expl">Fayllarınız serverə yüklənən kimi Tella onları cihazınızdan avtomatik siləcək.</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">Daha bu serverə fayl yükləyə bilməyəcəksiz.</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="one">Bir fayl</item>
         <item quantity="other">fayl</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">%d/%d MB yükləndi</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="one">%d fayl yüklənib</item>
-        <item quantity="other">%d fayl yüklənib</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="one">%d dəqiqə qaldı</item>
-        <item quantity="other">%d dəqiqə qaldı</item>
-    </plurals>
     <string name="settings.select_customization">Fərdiləşdirmək</string>
-    <string name="Uwazi_Send_Header_Title">Obyektin sonu</string>
-    <string name="Uwazi_Send_Entity_Title">Obyektin sonu</string>
     <string name="action_yes_in">YES, I’M IN!</string>
-    <string name="clean_insights.signed_for_days">You have signed up to share your data.</string>
-    <string name="Javarosa_Upgrade_Warning_Description">Bəzi Tella kitabxanalarını təkmilləşdirdik və bütün formaları yenidən endirməli olduq.</string>
     <string name="Javarosa_Upgrade_Toast">Formaların yenilənməsini gözləyin.</string>
     <string name="Settings_Reports_Choose_Credentials">İstifadəçi adı və parolunuz var?</string>
     <string name="Server_Connect_Icon">serverə qoşulma şəkli</string>
@@ -641,8 +535,6 @@
     <string name="Setting_Reports_Share_Information_Description">Fayllarınızı yoxlamaq mümkün olsun deyə, hesabatları göndərərkən cihazınız və məkanınız haqda məlumatı da əlavə edin.</string>
     <string name="Setting_Reports_Background_Upload">Arxa fon yükləməsi</string>
     <string name="Setting_Reports_Background_Upload_Description">Başqa işləri görərkən, yaxud Tella-dan çıxanda hesabatların yüklənməsini davam etdir. XƏBƏRDARLIQ: Aktivləşibsə, Tella kilidi bütün hesabatlar tam yüklənənə qədər açıq qalacaq.</string>
-    <string name="Setting_Reports_Settings_Completed">Əlavə seçimlər tamamlandı</string>
-    <string name="Setting_Reports_Settings_Completed_Description">Hesabat seçiminizə Tella Ayarlarına keçərək dəyişiklik edə bilərsiz.</string>
     <string name="Drafts_Reports_Empty_Message">Qaralamalar qutusu boşdur. Göndərmədiyiniz hesabatlar burda görünəcək.</string>
     <string name="Outbox_Reports_Empty_Message">Gedənlər qutusu boşdur. Göndərilməyə hazır hesabatlar burda görünəcək.</string>
     <string name="Submitted_Reports_Empty_Message">Göndərilmiş hesabatınız yoxdur</string>
@@ -660,7 +552,6 @@
     <string name="File_Uploaded_on">Yüklənib</string>
     <string name="File_Uploaded">yükləndi</string>
     <string name="Delete_Report_Confirmation">Bu hesabatı silmək istədiyinizə əminsiz?</string>
-    <string name="Delete_Submitted_Report_Confirmation">Göndərilmiş hesabatı qeydlərinizdən silmək istədiyinizə əminsiz?</string>
     <string name="View_Report">Bax</string>
     <string name="Delete_Report">Sil</string>
     <string name="Paused_Report">Fasilə verildi</string>
@@ -701,7 +592,6 @@
     <string name="action_open_bottom_sheet">alt lövhəni aç</string>
     <string name="action_add">əlavə et</string>
     <string name="action_go_next">növbəti</string>
-    <string name="action_move">köçür</string>
     <string name="action_favorite">sevimli et</string>
     <string name="action_unfavorite">sevimlidən çıxar</string>
     <string name="action_select">seç</string>
@@ -741,15 +631,11 @@
     <string name="Settings_Ten_Attempts">10 cəhd</string>
     <string name="Settings_Twenty_Attempts">20 cəhd</string>
     <string name="Settings_Off">Söndür</string>
-    <string name="Settings_On">Yandır</string>
     <string name="Settings_Disabled">Söndürülüb</string>
-    <string name="Settings_remaining_attempts_before_deletion">Kilidaçma ekranında, Tella daxilindəki məlumatlar silinməzdən əvvəl uğursuz kilidaçma cəhdlərinin qalan sayını göstərin.</string>
     <string name="Settings_failed_unlock_message_template">Tella datanız %1$d uğursuz kilidaçma cəhdindən sonra silinəcək.</string>
     <string name="Settings_feature_not_available_camouflage">Bu funkasiya kalkulyator kamuflyajı ilə işləmir, funksiyanı aktivləşdirməkdən ötrü kamuflyajı dəyişməlisiz.</string>
-    <string name="Auto_Upload_Report">İdxal etdiyiniz fayl(lar) avtomatik olaraq hesabat kimi yükləndi.</string>
     <string name="Auto_Upload_Media_Report">Foto/video çəkilişiniz avtomatik olaraq hesabat kimi yükləndi.</string>
     <string name="Auto_Upload_Recording_Report">Səsyazmanız avtomatik olaraq hesabat kimi yükləndi.</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">İdxal etdiyiniz fayl(lar) hesabat kimi yükləndi və avtomatik silindi.</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">Foto/video çəkilişiniz hesabat kimi yükləndi və avtomatik silindi.</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">"Səsyazmanız hesabat kimi yükləndi və avtomatik  silindi."</string>
     <string name="Report_Available_in_Outbox">Hesabatınız Gedənlərdədir</string>
@@ -790,13 +676,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">Bunlar, doldura biləcəyiniz boş formalardır.</string>
     <string name="background_activities">Arxa fon prosesləri</string>
     <string name="current_background_activities">Arxa fon prosesləri bunlardır</string>
-    <string name="file_encryption_in_progress">Faylların şifrələnməsi davam edir</string>
     <string name="no_background_activity">Arxa fonda hazırda heç bir proses getmir</string>
     <string name="encryption_in_progress">Faylların şifrələnməsi davam edir</string>
     <string name="encryption_exit_prompt">Arxa fonda şifrələnməkdə olan fayllar var. Çıxsanız onları itirəcəksiniz?</string>
     <string name="exit_discard_files">Çıxın və faylları silin</string>
-    <string name="exit_and_discard_files">Çıxın və faylları silin</string>
-    <string name="files_being_encrypted_message">Arxa fonda şifrələnməkdə olan fayllar var. Çıxsanız onları itirəcəksiniz?</string>
     <string name="Home_BottomNav_Resources">Resurslar</string>
     <string name="Resources_DownloadedTitle">Yükləndi</string>
     <string name="Resources_DownloadedEmptyMessage">Heç bir resursu yükləməmisiz. Başlamaq üçün aşağıda, hər resursun yanındakı \"yüklə\" işarəsinə klikləyin.</string>
@@ -809,15 +692,12 @@
     <string name="Resources_DialogTitle_StopDownload">Yükləməni dayandır və çıx?</string>
     <string name="Resources_DialogMsg_StopDownload">Sizin yükləmə ardıcıllığınız yox olacaq. Resursu yenidən yükləmək üçün əvvələ qayıda bilərsiz.</string>
     <string name="Resources_KeepDownloading">YÜKLƏMƏYƏ DAVAM ET</string>
-    <string name="Resources_Exit">ÇIX</string>
     <string name="Error_DownloadFailed">Xəta: Yüklənmədi</string>
     <string name="exit_and_discard_verification_info">Çıx və təsdiləmə məlumatını sil</string>
     <string name="recording_in_progress_exit_warning">Tella hələ də cihazınız və məkanınız haqda məlumatı qeyd etməkdədir. Proqramdan cıxsanız, sizin faylı yoxlamaq mümkün olmayacaq.</string>
     <string name="exit_and_discard_info">ÇIXIN VƏ MƏLUMATI SİLİN</string>
     <string name="back">GERİ</string>
     <string name="encrypting">Şifrələnir</string>
-    <string name="Sensitive_Chnage_Title">Həssas dəyişikliklər növbəti buraxılışda</string>
-    <string name="Sensitive_Chnage_Description">Tella-nın növbəti versiyası ( 2024-cü il, iyulun 15-də buraxılmalıdır) əsas texniki təkmilləşdirmələri əhatə edir. Ancaq dəyişikliklər, yeni versiyaya keçərkən bəzi faylların itirilməsi riskini daşıyır. Tella-da vacib fayllarınız varsa, yenilənmədən əvvəl onları Tella-dan kənarda təhlükəsiz yerə köçürməyi tövsiyə edirik. Növbəti dəyişikliklər haqqında ətraflı məlumat almaq və Tella-dakı faylları ixrac etmək qaydası ilə tanış olmaq üçün \"Ətraflı məlumat alın\" üzərinə klikləyin.</string>
     <string name="Learn_More">ƏTRAFLI MƏLUMAT AL</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="one">obyekt seçilib</item>
@@ -830,7 +710,6 @@
     <string name="Analytics_contribute_more_info2">bu səhifəyə bax</string>
     <string name="Analytics_contribute_title">Proqrama töhfə vermək istərdizmi?</string>
     <string name="Analytics_contribute_description">İstədiyiniz vaxt Ayarlara keçib, proqramdan imtina edə bilərsiz.</string>
-    <string name="Analytics_contribute_info_link">Məlumatı necə topladığımızı öyrənmək üçün bu səhifəyə baxın.</string>
     <string name="Analytics_how_works_title">İşləmə yolu</string>
     <string name="Analytics_how_works_description">• Analiz üçün məxfiliyə hörmətlə yanaşan DivviUp sistemindən istifadə edirik. • Mümkün qədər az məlumat toplamağa çalışırıq. • Bütün məlumatlar anonim qalır və heç vaxt sizinlə əlaqələndirilə bilməz.</string>
     <string name="Analytics_questions_title">Xüsusi suallar</string>
@@ -884,8 +763,6 @@
     <string name="NextCloud">Nextcloud</string>
     <string name="NextCloud_Create_New_Folder">Yeni qovluq yaradın</string>
     <string name="NextCloud_Create_New_Folder_Description">Hesabatlarınız Nextcloud-da yeni qovluğa yüklənəcək. Qovluq üçün ad seçin.</string>
-    <string name="NextCloud_Folder_Name">Qovluq adı</string>
-    <string name="Error_Connecting_To_Server_Msg">Serverə qoşulma xətası. Bir daha sınayın.</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -913,9 +790,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">Nextcloud-a keç</string>
     <string name="google_drive_create_folder_description">Hesabatlarınız Google Drive-dakı yeni qovluğa yüklənəcək. Qovluq adını burda seçin.</string>
     <string name="folder_name">Qovluq adı</string>
@@ -929,7 +803,6 @@
     <string name="Collect_MediaWidget_Attach_File">Faylı qoş</string>
     <string name="form_successfully_submitted">%1$s uğurla göndərildi</string>
     <string name="error_file_not_found">The file you are trying to import is no longer available. Please try again.</string>
-    <string name="select_file_picker">Select a file manager</string>
     <string name="gallery_toast_fail_import_no_file_manager">No file manager app found. Please install a file manager app (like Google Files, Fossify File Manager, or any other file manager) to import files.</string>
     <string name="onboard_lock_warning_title">Don\'t lose your files</string>
     <string name="onboard_lock_warning_message">Your lock is the only way to access your Tella files.</string>
@@ -944,8 +817,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">Delete entity?</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">Bu formanı cihazınızdan silmək istədiyinizə əminsiz? Unutmayın ki, artıq göndərdiyinizə görə məlumatlar təşkilatınızın serverində qalır.</string>
     <string name="Uwazi_Entity_Deleted_Toast">\"%1$s\" has been deleted.</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">Create a new Google Drive folder</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella no longer supports shared drives. To continue submitting reports to Google Drive, please create a new personal folder.</string>
     <string name="google_drive_reconnect_sheet_title">Reconnect Google Drive</string>
     <string name="google_drive_reconnect_sheet_message">This folder is no longer accessible. To continue submitting reports, please create a new folder or reconnect your account.</string>
     <string name="onboard.nearby_sharing_expl">Share files with devices near you, without an Internet connection.</string>
@@ -957,21 +828,16 @@
     <string name="connect_manually">Connect manually</string>
     <string name="show_device_information">Show your device information</string>
     <string name="device_connection_instructions">The sender needs to input the following to connect to your device.</string>
-    <string name="connect_code">Connect code</string>
     <string name="pin">PİN</string>
     <string name="port">Port</string>
     <string name="verification">Verification</string>
-    <string name="verify_sequence_match">Make sure that this sequence matches what is shown on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_sender">To ensure that the connection is safe, make sure that the sequence of numbers above matches what is shown on the recipient’s device.</string>
     <string name="nearbySharing_verifyConnection_recipient">To ensure the connection is safe, make sure the sequence of characters above matches the sequence on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_warning">If the sequences do not match, the connection may not be secure and should be discarded.</string>
     <string name="confirm_and_connect">Confirm and connect</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">Get connected</string>
-    <string name="wifi_connection_instruction">Make sure both devices are connected to the same Wi-Fi network</string>
     <string name="tips_to_connect_title">Nearby Sharing help</string>
-    <string name="tips_to_connect_body">1. The Wi-Fi network does not need to be connected to the internet. 2. You can create your own Wi-Fi network using your phone’s hotspot feature. 3. Disable any VPN connections.</string>
-    <string name="current_wifi_network">Current Wifi network</string>
     <string name="same_wifi_text">Yes, we are on the same Wi-Fi network</string>
     <string name="NearBySharing">Nearby Sharing</string>
     <string name="share_files_description">Share files with nearby devices without needing an Internet connection.</string>
@@ -982,8 +848,6 @@
     <string name="how_it_works">Nearby Sharing</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">Enter the recipient’s device information to find it on the network</string>
-    <string name="make_sure_sequence_matches">Make sure that this sequence matches what is shown on the sender’s device.</string>
-    <string name="make_sure_sequence_matches_recipient">Make sure that this sequence matches what is shown on the recipient’s device.</string>
     <string name="discard_and_start_over">Discard and start over</string>
     <string name="waiting_for_the_sender_to_share_files">Waiting for the sender to share files</string>
     <string name="prepare_upload_message">The sender is trying to send you %1$d files</string>
@@ -994,13 +858,10 @@
     <string name="your_progress_will_be_lost">Your progress will be lost.</string>
     <string name="ip_address">IP address</string>
     <string name="sender_files_rejected">Sender\'s files rejected.</string>
-    <string name="the_receiver_accepted_the_files_transfer">"The receiver accepted the files transfer "</string>
     <string name="recipient_rejected_the_files">Recipient rejected the files.</string>
     <string name="receiving_and_encrypting_files">Receiving and encrypting files</string>
     <string name="sending_files">Sending files</string>
     <string name="send_files_title">Send files</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">Location permission is required to get WiFi SSID.</string>
-    <string name="failed_to_open_location_settings">Failed to open location settings.</string>
     <string name="try_again">Yenə cəhd elə</string>
     <string name="stop_sharing_files">Stop sharing files?</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">Nearby Sharing will be stopped. The recipient will not have access to files that were not fully transferred.</string>
@@ -1046,15 +907,10 @@
     <string name="prepare_upload_question">Would you like to accept them?</string>
     <string name="peer_to_peer_missing_file_hash">Some files are missing a checksum and can\'t be sent. Try again later or re-add the files.</string>
     <string name="nearby_sharing_sender_transfer_content_too_large">Transfer is too large. Remove some files or shrink file sizes and try again.</string>
-    <string name="peer_to_peer_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
-    <string name="peer_to_peer_invalid_pin">Invalid PIN.</string>
     <string name="peer_to_peer_invalid_request_format">Invalid request format.</string>
     <string name="peer_to_peer_active_session_exists">A session is already active on the other device. Try again later.</string>
     <string name="peer_to_peer_server_error_try_later">Server error. Try again later.</string>
     <string name="peer_to_peer_receiver_rejected_registration">The recipient rejected the connection.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Could not start the transfer. Check your files and try again.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Another transfer may be active. Try again later.</string>
-    <string name="peer_to_peer_upload_interrupted">The transfer could not be completed. Try again later.</string>
     <string name="transfer_interrupted_title">Transfer interrupted</string>
     <string name="no_file_selected">No file selected</string>
     <string name="nearby_sharing_connection_successful">Success! Connected to device</string>
@@ -1074,19 +930,13 @@
     <string name="collect_form_geopoint_first_load_message">Please wait until the map finishes loading before selecting a location.</string>
     <string name="verification.prompt_dialog.media.file.expl">In verification mode, GPS is required to record geolocation information. Turn on GPS so Tella can record the geolocation of your media file.</string>
     <string name="collect.form_geopoint_enable_gps_dialog.expl">Enable GPS to get your location on the map.</string>
-    <string name="camera_shutter_dnd_dialog_expl">To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” mode for the Tella app.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">For added security, you can silence the shutter sound on Tella’s camera. To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” for the Tella app.</string>
-    <string name="camera_shutter_dnd_enable_action">Enable</string>
-    <string name="camera_shutter_dnd_disable_action">Söndür</string>
     <string name="Show_Project_Url_Sheet_Title">Show project URL in settings?</string>
     <string name="Show_Project_Url_Sheet_Description">For increased security, you can hide the project URL in the Tella settings.</string>
     <string name="Show_Project_Url_Sheet_Hide_Url">Hide URL</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Show URL</string>
-    <string name="action_go_to_settings">go to settings</string>
     <string name="Show_Project_Url_Sheet_Description_Warning">WARNING: This setting is permanent. To change it, you will have to delete this Connection and start over.</string>
     <string name="qr_code_sender_show_instruction">Step 1: Show this QR code for the recipient to scan</string>
     <string name="qr_code_recipient_show_instruction">Step 2: Show this QR code for the sender to scan</string>
-    <string name="scan_recipient_qr_code">Scan recipient QR code</string>
     <string name="continue_to_step_2">Continue to step 2</string>
     <string name="qr_code_scan_sender_instruction">Step 1: Scan the sender’s QR code</string>
     <string name="connection_failed">Connection failed</string>

@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">Unduh</string>
     <string name="settings_text_empty.field">Kolom ini tidak boleh kosong.</string>
     <string name="home_toast_back.exit">Ketuk lagi tombol \"Kembali\" untuk keluar dari aplikasi</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">Terjadi kesalahan saat memuat daftar peladen. Silakan coba lagi</string>
     <string name="settings.docu_toast_fail.create.server">Terjadi kesalahan dalam membuat pengaturan peladen. Silakan coba lagi</string>
     <string name="settings.docu_toast_fail.update.server">Terjadi kesalahan memperbarui pengaturan peladen. Silakan coba lagi</string>
     <string name="settings.docu_toast_fail.delete.server">Terjadi kesalahan dalam menghapus pengaturan peladen. Silakan coba lagi</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">peladen URL</string>
     <string name="collect.sent_tab.title">Terkirim</string>
     <string name="home_expl_cancel.quick.delete">Ketuk mana saja untuk membatalkan</string>
-    <string name="recorder_app.bar">Perekam</string>
     <string name="settings.docu_field_username">Nama pengguna</string>
     <string name="collect.draft_meta_date.updated">Diperbarui: %1$s</string>
     <string name="settings.about_app.version">Versi</string>
@@ -73,24 +71,19 @@
     <string name="action_share">Bagikan</string>
     <string name="collect_toast_fail.submission.unauthorized">Anda tidak memiliki izin untuk mengirimkan formulir ini. Jika menurut Anda ini adalah kesalahan, silakan hubungi organisasi Anda</string>
     <string name="gallery_toast_fail.importing.file">Ada kesalahan dalam mengimpor berkas. Silakan coba lagi</string>
-    <string name="collect.end_heading">Akhir formulir</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">Anda tidak terhubung ke internet. Coba lagi saat terhubung</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">Sebagian atau seluruh formulir tidak terkirim. Anda yakin ingin membuangnya?</string>
     <string name="action_discard">Buang</string>
     <string name="collect.end_action_submit">Kirim</string>
     <string name="gallery_toast_fail.exporting.to.device">Terjadi kesalahan saat mengekspor berkas. Silakan coba lagi</string>
-    <string name="permission_dialog.expl_device.storage">Untuk mengekspor file, Tella butuh izin untuk memodifikasi penyimpanan gawai.</string>
     <string name="gallery_toast_fail.deleting.files">Ada kesalahan dalam menghapus berkas. Silakan coba lagi.</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="other">%1$d files saved to the device</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">Hapus berkas?</string>
-    <string name="gallery_delete.files_dialog.expl">Berkas yang dipilih akan dihapus secara permanen dari galeri Anda.</string>
     <string name="gallery_save.to.device_dialog.title">Simpan dalam galeri gawai?</string>
     <string name="gallery_save.to.device_dialog.expl">Ini akan membuat berkas Anda dapat diakses dari luar Tella, di galeri perangkat Anda dan oleh aplikasi lain.</string>
     <string name="gallery_dialog.expl_encrypting">Mengenkripsi</string>
     <string name="gallery_save.to.device_dialog.progress.expl">Membuka enkripsi</string>
-    <string name="gallery_toast_fail.import">Terjadi kesalahan saat membuka galeri untuk mengimpor berkas. Silakan coba lagi</string>
     <string name="gallery_toast_fail.saving.file">Terjadi kesalahan saat menyimpan berkas. Silakan coba lagi</string>
     <string name="collect_toast_fail.attaching.file.to.form">Terjadi kesalahan saat melampirkan berkas. Silakan coba lagi</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">Terjadi kesalahan saat mengunduh formulir. Silakan coba lagi</string>
@@ -135,12 +128,10 @@
     <string name="collect.form_dialog.action_dont.add.group">Jangan tambahkan</string>
     <string name="collect.form_select.attachment_app.bar">Pilih berkas</string>
     <string name="collect.form_geopoint_app.bar">Rekam posisi</string>
-    <string name="collect.form_geopoint_marker_content.desc">Posisi direkam</string>
     <string name="collect.form_geopoint_meta_latitude">Lintang: %1$s</string>
     <string name="collect.form_geopoint_meta_longitude">Bujur: %1$s</string>
     <string name="collect.form_geopoint_meta_altitude">Ketinggian: %1$s m</string>
     <string name="collect.form_geopoint_meta_accuracy">Akurasi: %1$s m</string>
-    <string name="collect.form_attachment_meta_file.name">Nama berkas: %s</string>
     <string name="collect.form_meta_file.size">Ukuran berkas: %s</string>
     <string name="collect.form_toast_fail.load.attachment">Terjadi kesalahan saat memuat lampiran. Silakan coba lagi</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">Sentuh di mana saja selama 3 detik untuk posisi merekam.</string>
@@ -198,15 +189,10 @@
     <string name="collect_toast_fail.connection.too.weak">Koneksi internet Anda terlalu lemah untuk mengirim formulir. Silakan coba lagi</string>
     <string name="gallery_toast_file.encrypted">Berkas dienkripsi</string>
     <string name="settings.docu_toast_disconnect.servers.delete">Semua formulir dan peladen telah dihapus</string>
-    <string name="collect.help_expl_not.connected.to.server">Untuk menerima formulir dan mengirimkan data, Anda harus terlebih dahulu terhubung ke peladen. Mintalah informasi peladen kepada organisasi Anda dan siapkan peladen.</string>
-    <string name="collect.help_expl_odk">Jika Anda ingin membuat formulir sendiri, <a href="https://hzontal.org/contact/"> hubungi kami </a> atau gunakan <a href="https://opendatakit.org/help/help-for-hire/"> layanan apa pun berdasarkan Open Data Kit (ODK) </a></string>
-    <string name="collect.help_expl_no.internet">Jika Anda tidak terhubung ke internet, Anda tetap dapat mengisi formulir. Datanya akan dikirimkan ketika Anda dalam jaringan.</string>
     <string name="collect_toast_fail.data.too.large">Formulir Anda tidak dapat dikirimkan karena ukuran lampirannya terlalu besar. Mohon lampirkan berkas yang lebih kecil.</string>
     <string name="collect.end_heading_submitting">Mengirimkan</string>
     <string name="collect.end_exit_dialog.expl">Jika Anda keluar sekarang, pengiriman akan dihentikan namun Anda dapat mengirimkan berkas yang tersisa kemudian.</string>
-    <string name="collect.end_subheading.expl_unchecked.items">Butir yang tidak dicentang akan disimpan untuk pengiriman nanti.</string>
     <string name="collect_toast_form.saved.for.later.submission">Formulir disimpan untuk dikirimkan nanti</string>
-    <string name="collect.blank_action_unpin">Lepaskan sematan dari puncak</string>
     <string name="collect.blank_action_pin">Sematkan ke puncak</string>
     <string name="verification.prompt_dialog.expl">Mode verifikasi AKTIF namun GPS NONAKTIF. Aktifkan GPS untuk mencatat posisi dari bukti Anda.</string>
     <string name="verification.prompt_action_ignore">Abaikan</string>
@@ -264,8 +250,6 @@
     <string name="action_upload">Unggah</string>
     <string name="collect.blank_action.desc_more.options">Opsi lainnya</string>
     <string name="action_next">Berikutnya</string>
-    <string name="meter">%f m</string>
-    <string name="meter_per_second">%f m/dtk</string>
     <string name="tella">Tella</string>
     <string name="intro_document_protect">Document &amp; Protect</string>
     <string name="onboard_setup_lock">How would you like to lock Tella?</string>
@@ -285,7 +269,6 @@
     <string name="settings.servers.title_server.settings">Servers</string>
     <string name="settings.servers.add_server.expl">Connect to servers to collect and send data to your organization</string>
     <string name="settings.servers_auto.upload_action">Auto-upload to server</string>
-    <string name="settings.servers_auto.upload_action.expl">Upload your files to your Reports server as soon as they are captured (photos, videos, or audio recordings) or imported into Tella.</string>
     <string name="settings.servers_auto.delete_action.expl">If activated, Tella will automatically delete the files uploaded as soon as the upload is complete.</string>
     <string name="settings.servers_auto.upload.server.selection">Server for auto-upload</string>
     <string name="settings.servers_add.server.forms">FORMS</string>
@@ -321,17 +304,10 @@
     <string name="settings.servers_remove.camouflage.method">REMOVE CAMOUFLAGE</string>
     <string name="settings.servers_hide_tella_title">Hide Tella</string>
     <string name="settings.servers_hide_tella_desc">Select your preferred method of hiding Tella</string>
-    <string name="settings.servers_setup_camouflage_title">Set Up Camouflage</string>
-    <string name="settings.servers_setup_camouflage_description">Tersedia dua pilihan kamuflase. Pilihan pertama lebih cepat namun kurang aman; pilihan kedua kurang nyaman namun lebih aman.</string>
-    <string name="settings.servers_setup_change_camouflage_title">CHANGE NAME &amp; ICON</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">Tella will appear on the home screen with a different app name and icon</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">hide behind a real app</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">The most secure option: Camouflage Tella behind an actual functioning app</string>
     <string name="settings.servers_setup_change_name_icon_title">CHANGE NAME AND ICON</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b>Kurang aman.</b> Tella akan muncul di layar utama dengan nama dan ikon berbeda. Mengetuk ikon baru tersebut akan membuka Tella.</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">sembunyikan dibalik kalkulator</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b>Lebih aman.</b> Kamuflase Tella dibalik aplikasi kalkulator yang berfungsi. Masukkan PIN Anda di kalkulator untuk membuka Tella.</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">The Calculator camouflage is only possible if you use a PIN lock.<font color="#D6933B"><b> Change lock here</b></font></string>
     <string name="settings.sec_change_lock_type_warning">If you change your lock method, Camouflage will be disabled</string>
     <string name="action_continue">Lanjutkan</string>
     <string name="settings.camo_icamera">iCamera</string>
@@ -349,7 +325,6 @@
     <string name="settings.camo_time">Time</string>
     <string name="settings.camo_stopwatch">StopWatch</string>
     <string name="fragment_mic">Microphone</string>
-    <string name="mic_recording">Recording</string>
     <string name="mic_rename_recording">Rename recording</string>
     <string name="recorder_toast_recording.saved">The audio recording was saved to your Tella files</string>
     <string name="onboard.intro_title">Welcome to Tella</string>
@@ -374,13 +349,11 @@
     <string name="onboard.default_btn_title_hide_tella">PERTAHANKAN tampilan bawaan tella</string>
     <string name="onboard.default_btn_subtitle_hide_tella">Tella tetap telihat di layar utama</string>
     <string name="onboard.title_advanced_complete">Advanced customization complete!</string>
-    <string name="onboard.expl_advanced_complete">Anda selalu bisa melanjutkan perubahan preferensi Anda di Pengaturan.</string>
     <string name="onboard.title_connected_server">Connected to server</string>
     <string name="onboard.expl_connected_server">Anda berhasil menyambungkan Tella ke peladen dan akan bisa membagikan data Anda.</string>
     <string name="onboard.expl_hide_tella_set">Kamuflase Anda telah diatur! Anda bisa mengubahnya di Pengaturan.</string>
     <string name="onboard.hide_behind_calculator_not_possible">The Calculator camouflage is only possible if you use a PIN lock.</string>
     <string name="onboard.calculator_button">Select calculator</string>
-    <string name="onboard.calculator_expl">Tella tersembunyi dibalik sebuah Kalkulator yang berfungsi. Buka Tella dengan memasukkan PIN di kalkulator tersebut diikuti dengan =</string>
     <string name="settings.general_recent_files_switch_title">Recent files</string>
     <string name="settings.general_recent_files_switch_expl">Tampilkan pratinjau dan pintasan ke berkas terbaru Anda di halaman utama Tella.</string>
     <string name="settings.general_favorite_forms_switch_title">Favorite forms</string>
@@ -389,35 +362,12 @@
     <string name="settings.sec_confirm_camouflage_desc">To re-open Tella, look for the %s app icon among your apps.</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">To re-open Tella, look for the Calculator app icon among your apps. Unlock Tella by entering your PIN in the Calculator followed by “=”.</string>
     <string name="settings.sec_confirm_exit_tella">Exit Tella</string>
-    <string name="Vault_Move_AppBar">Pindahkan \"%s\"</string>
     <string name="Vault_CreateFolder_SheetAction">Buat</string>
-    <string name="ServerSettings_ServerName_ToolTip">Berikan peladen Anda sebuah nama untuk mengenalinya jika Anda menambahkan peladen lainnya di kemudian hari. Namanya bisa berupa nama organisasi, nama proyek, dll.</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="other">files imported</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">Mengimpor dan mengenkripsi</string>
-    <string name="Rec_Exit_SheetTitle">Simpan rekaman?</string>
-    <string name="Rec_Exit_SheetText">Rekaman Anda belum disimpan. Apakah Anda ingin menyimpannya sebelum keluar?</string>
-    <string name="Vault_AudioRecordings_AppBar">Rekaman audio</string>
-    <string name="Vault_Encryting_SheetText">%d% selesai</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">Batalkan enkripsi dan hapus berkas?</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">Jika Anda membatalkan, berkas Anda akan hilang</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">LANJUTKAN ENKRIPSI</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">HAPUS BERKAS</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">Ubah metode kunci dan hapus kamuflase?</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">Kamuflase Kalkulator Anda saat ini hanya cocok dengan kunci PIN. Jika Anda mengubah metode kunci, Tella tidak lagi bisa berkamuflase dan akan terlihat di layar utama ponsel Anda.</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">REMOVE CAMOUFLAGE</string>
-    <string name="SettingsCamo_EnterLock_Password">Masukkan kata sandi Anda untuk mengubah metoda kamuflase</string>
-    <string name="settings.gen_select_about">Perihal &amp; Bantuan</string>
     <string name="settings.gen_select_language">Bahasa</string>
-    <string name="home_action.desc_quick.exit">Keluar</string>
-    <string name="settings.camo_camera4">Kamera</string>
-    <string name="settings.camo_camera3">CameraPro</string>
-    <string name="settings.camo_camera2">SuperCam</string>
-    <string name="settings.camo_camera1">EasyCam</string>
-    <string name="settings.camo_weather3">Cuaca sekarang</string>
-    <string name="settings.camo_weather2">Cuaca lokal</string>
-    <string name="settings.camo_weather1">Cuaca</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">Tella WEB</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Uwazi</string>
     <string name="collect.outbox_tab.title">Kotak keluar</string>
@@ -428,7 +378,6 @@
     <string name="Uwazi_Action_FillEntity">Buat sebuah entitas</string>
     <string name="Uwazi_Action_RemoveTemplate">Hapus Templat</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">Anda yakin ingin menghapus templat ini?</string>
-    <string name="UWAZI_Language_Header_Title">Bahasa Uwazi</string>
     <string name="Uwazi_Language_Screen_Description">Koleksi Uwazi ini tersedia dalam beberapa bahasa. Silakan pilih bahasa yang Anda inginkan untuk mengunduh templat.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">Tampilkan pintasan ke templat favorit Anda di layar utama Tella.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">Templat favorit</string>
@@ -438,10 +387,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">Anda tidak memiliki entitas draf</string>
     <string name="Uwazi_Action_Save_Draft">Simpan draf</string>
     <string name="Uwazi_Subtitle_RemoveDraft">Anda yaking ingin menghapus draf ini?</string>
-    <string name="Uwazi_Form_MediaHeader">Berkas dilampirkan</string>
     <string name="Uwazi_EntryInstance_SavedInfo">Entitas disimpan sebagai draf</string>
     <string name="Uwazi_Action_EditDraft">Sunting Draf</string>
-    <string name="Uwazi_Action_RemoveDraft">Hapus draf</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">Ringkasan</string>
     <string name="Uwazi_Action_ViewEntity">Lihat entitas</string>
     <string name="Uwazi_Action_DeleteEntity">Hapus entitas</string>
@@ -462,7 +409,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">Sembunyikan Berkas</string>
     <string name="Uwazi_MiltiFileWidget_Help">Pilih berkas sebanyak yang Anda inginkan</string>
     <string name="Uwazi_WidgetMedia_Select_Text">Pilih berkas audio atau video</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">Pilih foto</string>
     <string name="Uwazi_WidgetMedia_Description_Text">Lampirkan video atau audio</string>
     <string name="Uwazi_WidgetImage_Select_Text">Pilih gambar</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">Lampirkan sebuah gambar</string>
@@ -470,7 +416,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">Ambil foto dengan kamera</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">Pilih dari berkas Tella</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">Pilih dari perangkat Anda</string>
-    <string name="Uwazi_Widget_Sheet_Description">Pilih cara Anda menambahkan berkas</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">Baris ini diwajibkan.</string>
     <string name="Uwazi_Server_Title">Peladen :</string>
     <string name="Uwazi_Template_Title">Templat :</string>
@@ -481,12 +426,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">Pilih berkas PDF</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">Dokumen utama</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">Lampirkan berkas PDF sebanyak yang Anda mau</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">Pilih cara Anda untuk menambahkan berkas PDF</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">Berkas dukungan</string>
     <string name="Uwazi_Drafts_Header_Text">Berikut adalah entitas yang Anda belum kirim.</string>
     <string name="Uwazi_Outbox_Header_Text">Berikut adalah entitas yang siap dikirim atau telah dikirim sebagian.</string>
     <string name="Uwazi_Submitted_Header_Text">Berikut adalah entitas yang telah Anda kirimkan.</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">Pilih cara Anda menambahkan berkas</string>
     <string-array name="Uwazi_Language_Array">
         <item>Inggris</item>
         <item>عربي</item>
@@ -561,61 +504,14 @@
     <string name="settings.serv_add.server.selection_dialog.description">Jika Anda tidak yakin, harap tanyakan ke organisasi Anda.</string>
     <string name="Timeout_Warning_Title">Peringatan</string>
     <string name="Timeout_Warning_Description">Untuk melakukan tindakan ini, Tella akan tetap terbuka selama 3 menit.</string>
-    <string name="onboard_setup_text">Bagaimana Anda ingin menyiapkan Tella?</string>
-    <string name="onboard_full_setup">PENGATURAN MENYELURUH</string>
-    <string name="onboard_quick_setup">PENGATURAN CEPAT</string>
-    <string name="onboard_setup_explore_custom">Jelajahi dan sesuaikan aplikasi sepenuhnya.</string>
-    <string name="onboard_setup_start">Atur kunci dan mulai segera</string>
-    <string name="onboard_setup_customization">Memiliki kode/berkas penyesuaian?</string>
     <string name="settings.camo_clock">Jam</string>
     <string name="onboard.intro_organization_code">Saya memiliki kode dari organisasi saya</string>
-    <string name="onboard.customization_title">Penyesuaian</string>
-    <string name="onboard.customization_subtitle">Masukkan kode penyesuaian Anda</string>
-    <string name="onboard.customization_expl">Organisasi Anda bisa menyiapkan sebuah kode agar Anda bisa mengatur Tella sesuai pengaturan mereka</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">Terjadi galat menemukan informasi untuk verifikasi berkas. Silakan coba lagi</string>
-    <string name="upload_toast.fail.finding.file.to.upload">Terjadi galat dalam menemukan berkas untuk diunggah. Silakan coba lagi</string>
-    <string name="gallery_app.bar">Galeri</string>
-    <string name="home_gallery.button">Galeri</string>
-    <string name="onboarding_action_create.pattern">Buat pola</string>
-    <string name="permission_dialog.expl_mic">Untuk merekam audio, Tella memerlukan izin mengakses mikrofon Anda.</string>
-    <string name="home_action.expl_camera">Ketuk di manapun untuk membuka kamera</string>
-    <string name="gallery_toast_file.imported.from.device">Berkas telah ditambahkan ke galeri Anda</string>
     <string name="permission_dialog.expl_camera.mic">Untuk mengambil foto, video, dan berkas audio, Tella memerlukan akses ke kamera dan mikrofon Anda.</string>
-    <string name="permission_dialog.expl_camera">Untuk mengambil foto dan video, Tella memerlukan izin mengakses kamera Anda.</string>
-    <string name="gallery_subheading_show">Tampilkan</string>
-    <string name="gallery_list.item_show.all.files">Semua</string>
-    <string name="gallery_list.items_show.only.photos">Foto</string>
-    <string name="gallery_list.items_show.only.videos">Video</string>
-    <string name="gallery_list.items_show.only.audio">Rekaman audio</string>
-    <string name="onboard.camo_heading">Kamuflase</string>
-    <string name="settings.camo_calculator1">Matematika Mudah</string>
-    <string name="settings.docu_dialog.action_hide">Sembunyikan</string>
-    <string name="settings.docu_auto.upload.server.selection_select">Peladen</string>
-    <string name="upload_dialog.title_select.server">Pemilihan peladen</string>
-    <string name="settings.docu_connect.to.servers_enable_action">Hubungkan ke peladen</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">Kelola koneksi Anda ke peladen untuk mengirim data.</string>
-    <string name="settings.docu_disable.servers_dialog.title">Putuskan sambungan peladen</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">Apakah Anda ingin menghapus koneksi peladenmu secara menyeluruh, atau hanya menyembunyikannya? Menyembunyikannya akan menyimpan informasi peladen dalam memori sehingga Anda bisa menyambungkan kembali dan menyerahkan data ke peladen.</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">Jika Anda menghapus peladen ini, berkas Anda tidak lagi bisa diunggah secara otomatis.</string>
-    <string name="settings.docu_auto.upload_action">Unggah-otomatis</string>
-    <string name="settings.docu_auto.delete_action.expl">Tella akan menghapus secara otomatis berkas di dalam perangkat Anda setelah diunggah ke peladen</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">Anda tidak lagi dapat mengunggah berkas ke peladen ini.</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="other">%d files</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">%d%d MB diunggah</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="other">%d files uploaded</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="other">%d minutes left</item>
-    </plurals>
     <string name="settings.select_customization">Penyesuaian</string>
-    <string name="Uwazi_Send_Header_Title">Akhir dari entitas</string>
-    <string name="Uwazi_Send_Entity_Title">Akhir dari entitas</string>
     <string name="action_yes_in">YES, I’M IN!</string>
-    <string name="clean_insights.signed_for_days">You have signed up to share your data.</string>
-    <string name="Javarosa_Upgrade_Warning_Description">Kami meningkatkan beberapa perpustakaan Tella dan perlu mengunduh ulang semua formulir.</string>
     <string name="Javarosa_Upgrade_Toast">Harap tunggu sementara kami memperbarui Formulirnya</string>
     <string name="Settings_Reports_Choose_Credentials">Apakah Anda memiliki nama pengguna dan kata sandi?</string>
     <string name="Server_Connect_Icon">gambar menghubungkan peladen</string>
@@ -629,8 +525,6 @@
     <string name="Setting_Reports_Share_Information_Description">Sertakan informasi mengenai perangkat dan lokasi Anda saat mengirim laporan, untuk membuat berkas Anda bisa diverifikasi.</string>
     <string name="Setting_Reports_Background_Upload">Unggahan di latar belakang</string>
     <string name="Setting_Reports_Background_Upload_Description">Continue uploading reports while doing other tasks or if you exit Tella. WARNING: If enabled, Tella will remain unlocked until all reports are fully uploaded.</string>
-    <string name="Setting_Reports_Settings_Completed">Pengaturan tingkat lanjut selesai</string>
-    <string name="Setting_Reports_Settings_Completed_Description">Anda selalu bisa mengubah preferensi Laporan Anda di Pengaturan Tella.</string>
     <string name="Drafts_Reports_Empty_Message">Draf Anda saat ini kosong. Laporan yang belum Anda serahkan akan muncul di sini.</string>
     <string name="Outbox_Reports_Empty_Message">Kotak keluar Anda saat ini kosong. Laporan yang siap dikirim akan muncul di sini.</string>
     <string name="Submitted_Reports_Empty_Message">Anda telah mengirimkan laporan.</string>
@@ -648,7 +542,6 @@
     <string name="File_Uploaded_on">Diunggah pada</string>
     <string name="File_Uploaded">diunggah</string>
     <string name="Delete_Report_Confirmation">Anda yakin ingin menghapus laporan ini?</string>
-    <string name="Delete_Submitted_Report_Confirmation">Anda yakin ingin menghapus laporan terkirim ini dari riwayat Anda?</string>
     <string name="View_Report">Lihat</string>
     <string name="Delete_Report">Hapus</string>
     <string name="Paused_Report">Dijeda</string>
@@ -689,7 +582,6 @@
     <string name="action_open_bottom_sheet">buka lembar bawah</string>
     <string name="action_add">tambahkan</string>
     <string name="action_go_next">selanjutnya</string>
-    <string name="action_move">pindahkan</string>
     <string name="action_favorite">favorit</string>
     <string name="action_unfavorite">batalkan favorit</string>
     <string name="action_select">pilih</string>
@@ -729,15 +621,11 @@
     <string name="Settings_Ten_Attempts">10 percobaan</string>
     <string name="Settings_Twenty_Attempts">20 percobaan</string>
     <string name="Settings_Off">Mati</string>
-    <string name="Settings_On">Nyala</string>
     <string name="Settings_Disabled">Dinonaktifkan</string>
-    <string name="Settings_remaining_attempts_before_deletion">Pada layar tidak terkunci, tampilkan sisa percobaan dari kegagalan membuka kunci sebelum semua isi di dalam Tella dihapus.</string>
     <string name="Settings_failed_unlock_message_template">Your Tella data will be deleted after %1$d failed unlock attempts</string>
     <string name="Settings_feature_not_available_camouflage">Fitur ini tidak tersedia dengan kamuflase kalkulator. Ganti kamuflase Anda untuk mengaktifkan fitur ini.</string>
-    <string name="Auto_Upload_Report">Berkas yang kamu impor telah diunggah secara otomatis sebagai laporan.</string>
     <string name="Auto_Upload_Media_Report">Foto/video yang kamu ambil telah diunggah secara otomatis sebagai laporan.</string>
     <string name="Auto_Upload_Recording_Report">Rekaman yang kamu buiat telah diunggah secara otomatis sebagai laporan.</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">Berkas yang kamu impor telah diunggah sebagai laporan dan dihapus secara otomatis.</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">Foto/video yang kamu ambil telah diunggah sebagai laporan dan dihapus secara otomatis.</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">Rekaman yang kamu buat telah diunggah sebagai laporan dan dihapus secara otomatis.</string>
     <string name="Report_Available_in_Outbox">Laporanmu tersedia di Kotak Keluar</string>
@@ -778,13 +666,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">Ini adalah formulir kosong yang bisa Anda isi.</string>
     <string name="background_activities">Background activities</string>
     <string name="current_background_activities">These are the activities currently ongoing in the background.</string>
-    <string name="file_encryption_in_progress">File encryption in progress</string>
     <string name="no_background_activity">There are currently no ongoing activities in the background.</string>
     <string name="encryption_in_progress">File encryption in progress</string>
     <string name="encryption_exit_prompt">There are files being encrypted in the background. Do you want to exit and lose the files?</string>
     <string name="exit_discard_files">Exit and discard files</string>
-    <string name="exit_and_discard_files">Exit and discard files</string>
-    <string name="files_being_encrypted_message">There are files being encrypted in the background. Do you want to exit and lose the files?</string>
     <string name="Home_BottomNav_Resources">Resources</string>
     <string name="Resources_DownloadedTitle">Downloaded</string>
     <string name="Resources_DownloadedEmptyMessage">You have not downloaded any resources. Tap on the “download” icon next to each resource below to get started.</string>
@@ -797,15 +682,12 @@
     <string name="Resources_DialogTitle_StopDownload">Berhenti mengunduh dan keluar?</string>
     <string name="Resources_DialogMsg_StopDownload">Progres unduhan Anda akan hilang. Anda selalu dapat kembali nanti untuk melanjutkan mengunduh sumber dayanya lagi.</string>
     <string name="Resources_KeepDownloading">TETAP MENGUNDUH</string>
-    <string name="Resources_Exit">KELUAR</string>
     <string name="Error_DownloadFailed">Galat: Unduhan gagal</string>
     <string name="exit_and_discard_verification_info">Keluar dan buang informasi verifikasi</string>
     <string name="recording_in_progress_exit_warning">Tella masih merekam informasi tentang perangkat dan lokasi Anda. Jika Anda keluar, berkas Anda tidak akan bisa diverifikasi.</string>
     <string name="exit_and_discard_info">KELUAR DAN BUANG INFORMASI</string>
     <string name="back">KEMBALI</string>
     <string name="encrypting">Mengenkripsi</string>
-    <string name="Sensitive_Chnage_Title">⚠️ Perubahan sensitif pada rilis berikutnya</string>
-    <string name="Sensitive_Chnage_Description">Versi Tella berikutnya (akan dirilis pada 15 Juli 2024) akan mencakup berbagai perbaikan teknis besar. Perubahan ini membawa risiko kecil bahwa beberapa berkas akan hilang saat melakukan pembaruan ke versi baru. Jika Anda menyimpan berkas sensitif di Tella, kami sarankan Anda menyalinnya ke tempat yang aman di luar Tella sebelum pembaruan. Ketuk \'Pelajari Lebih Lanjut\' di bawah untuk informasi lebih lanjut tentang perubahan yang akan datang dan panduan tentang cara mengekspor semua berkas dari Tella.</string>
     <string name="Learn_More">PELAJARI LEBIH LANJUT</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="other">%1$d entities selected</item>
@@ -817,7 +699,6 @@
     <string name="Analytics_contribute_more_info2">kunjungi halaman ini.</string>
     <string name="Analytics_contribute_title">Apakah Anda ingin berkontribusi?</string>
     <string name="Analytics_contribute_description">Anda bisa keluar kapan saja dengan membuka Pengaturan.</string>
-    <string name="Analytics_contribute_info_link">Untuk informasi tentang bagaimana kami mengumpulkan data, kunjungi halaman ini.</string>
     <string name="Analytics_how_works_title">Bagaimana ia bekerja</string>
     <string name="Analytics_how_works_description">• Kami menggunakan DivviUp, sistem analitik yang menghargai privasi. • Kami mengumpulkan sesedikit mungkin. • Semua data bersifat anonim dan tidak akan pernah bisa dikaitkan dengan Anda.</string>
     <string name="Analytics_questions_title">Pertanyaan spesifik</string>
@@ -871,8 +752,6 @@
     <string name="NextCloud">Nextcloud</string>
     <string name="NextCloud_Create_New_Folder">Buat folder baru</string>
     <string name="NextCloud_Create_New_Folder_Description">Laporan Anda akan diunggah ke folder baru di dalam Nextcloud Anda. Pilih sebuah nama untuk folder ini.</string>
-    <string name="NextCloud_Folder_Name">Nama folder</string>
-    <string name="Error_Connecting_To_Server_Msg">Gagal menyambungkan ke peladen. Mohon coba lagi.</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -900,9 +779,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">Buka Nextcloud</string>
     <string name="google_drive_create_folder_description">Laporan Anda akan diunggah ke folder baru di dalam Google Drive Anda. Pilih sebuah nama untuk folder ini di sini.</string>
     <string name="folder_name">Nama folder</string>
@@ -916,7 +792,6 @@
     <string name="Collect_MediaWidget_Attach_File">Lampirkan berkas</string>
     <string name="form_successfully_submitted">%1$s successfully submitted</string>
     <string name="error_file_not_found">The file you are trying to import is no longer available. Please try again.</string>
-    <string name="select_file_picker">Select a file manager</string>
     <string name="gallery_toast_fail_import_no_file_manager">No file manager app found. Please install a file manager app (like Google Files, Fossify File Manager, or any other file manager) to import files.</string>
     <string name="onboard_lock_warning_title">Don\'t lose your files</string>
     <string name="onboard_lock_warning_message">Your lock is the only way to access your Tella files.</string>
@@ -931,8 +806,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">Delete entity?</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">Apakah Anda yakin ingin menghapus formulir ini dari perangkat Anda? Perhatikan bahwa karena sudah dikirimkan, data akan tetap ada di peladen organisasi Anda.</string>
     <string name="Uwazi_Entity_Deleted_Toast">\"%1$s\" has been deleted.</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">Create a new Google Drive folder</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella no longer supports shared drives. To continue submitting reports to Google Drive, please create a new personal folder.</string>
     <string name="google_drive_reconnect_sheet_title">Reconnect Google Drive</string>
     <string name="google_drive_reconnect_sheet_message">This folder is no longer accessible. To continue submitting reports, please create a new folder or reconnect your account.</string>
     <string name="onboard.nearby_sharing_expl">Share files with devices near you, without an Internet connection.</string>
@@ -944,21 +817,16 @@
     <string name="connect_manually">Connect manually</string>
     <string name="show_device_information">Show your device information</string>
     <string name="device_connection_instructions">The sender needs to input the following to connect to your device.</string>
-    <string name="connect_code">Connect code</string>
     <string name="pin">PIN</string>
     <string name="port">Port</string>
     <string name="verification">Verification</string>
-    <string name="verify_sequence_match">Make sure that this sequence matches what is shown on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_sender">To ensure that the connection is safe, make sure that the sequence of numbers above matches what is shown on the recipient’s device.</string>
     <string name="nearbySharing_verifyConnection_recipient">To ensure the connection is safe, make sure the sequence of characters above matches the sequence on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_warning">If the sequences do not match, the connection may not be secure and should be discarded.</string>
     <string name="confirm_and_connect">Confirm and connect</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">Get connected</string>
-    <string name="wifi_connection_instruction">Make sure both devices are connected to the same Wi-Fi network</string>
     <string name="tips_to_connect_title">Nearby Sharing help</string>
-    <string name="tips_to_connect_body">1. The Wi-Fi network does not need to be connected to the internet. 2. You can create your own Wi-Fi network using your phone’s hotspot feature. 3. Disable any VPN connections.</string>
-    <string name="current_wifi_network">Current Wifi network</string>
     <string name="same_wifi_text">Yes, we are on the same Wi-Fi network</string>
     <string name="NearBySharing">Nearby Sharing</string>
     <string name="share_files_description">Share files with nearby devices without needing an Internet connection.</string>
@@ -969,8 +837,6 @@
     <string name="how_it_works">Nearby Sharing</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">Enter the recipient’s device information to find it on the network</string>
-    <string name="make_sure_sequence_matches">Make sure that this sequence matches what is shown on the sender’s device.</string>
-    <string name="make_sure_sequence_matches_recipient">Make sure that this sequence matches what is shown on the recipient’s device.</string>
     <string name="discard_and_start_over">Discard and start over</string>
     <string name="waiting_for_the_sender_to_share_files">Waiting for the sender to share files</string>
     <string name="prepare_upload_message">The sender is trying to send you %1$d files</string>
@@ -981,13 +847,10 @@
     <string name="your_progress_will_be_lost">Your progress will be lost.</string>
     <string name="ip_address">IP address</string>
     <string name="sender_files_rejected">Sender\'s files rejected.</string>
-    <string name="the_receiver_accepted_the_files_transfer">"The receiver accepted the files transfer "</string>
     <string name="recipient_rejected_the_files">Recipient rejected the files.</string>
     <string name="receiving_and_encrypting_files">Receiving and encrypting files</string>
     <string name="sending_files">Sending files</string>
     <string name="send_files_title">Send files</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">Location permission is required to get WiFi SSID.</string>
-    <string name="failed_to_open_location_settings">Failed to open location settings.</string>
     <string name="try_again">Coba lagi</string>
     <string name="stop_sharing_files">Stop sharing files?</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">Nearby Sharing will be stopped. The recipient will not have access to files that were not fully transferred.</string>
@@ -1030,15 +893,10 @@
     <string name="prepare_upload_question">Would you like to accept them?</string>
     <string name="peer_to_peer_missing_file_hash">Some files are missing a checksum and can\'t be sent. Try again later or re-add the files.</string>
     <string name="nearby_sharing_sender_transfer_content_too_large">Transfer is too large. Remove some files or shrink file sizes and try again.</string>
-    <string name="peer_to_peer_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
-    <string name="peer_to_peer_invalid_pin">Invalid PIN.</string>
     <string name="peer_to_peer_invalid_request_format">Invalid request format.</string>
     <string name="peer_to_peer_active_session_exists">A session is already active on the other device. Try again later.</string>
     <string name="peer_to_peer_server_error_try_later">Server error. Try again later.</string>
     <string name="peer_to_peer_receiver_rejected_registration">The recipient rejected the connection.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Could not start the transfer. Check your files and try again.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Another transfer may be active. Try again later.</string>
-    <string name="peer_to_peer_upload_interrupted">The transfer could not be completed. Try again later.</string>
     <string name="transfer_interrupted_title">Transfer interrupted</string>
     <string name="no_file_selected">No file selected</string>
     <string name="nearby_sharing_connection_successful">Success! Connected to device</string>
@@ -1058,19 +916,13 @@
     <string name="collect_form_geopoint_first_load_message">Please wait until the map finishes loading before selecting a location.</string>
     <string name="verification.prompt_dialog.media.file.expl">In verification mode, GPS is required to record geolocation information. Turn on GPS so Tella can record the geolocation of your media file.</string>
     <string name="collect.form_geopoint_enable_gps_dialog.expl">Enable GPS to get your location on the map.</string>
-    <string name="camera_shutter_dnd_dialog_expl">To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” mode for the Tella app.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">For added security, you can silence the shutter sound on Tella’s camera. To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” for the Tella app.</string>
-    <string name="camera_shutter_dnd_enable_action">Enable</string>
-    <string name="camera_shutter_dnd_disable_action">Disable</string>
     <string name="Show_Project_Url_Sheet_Title">Show project URL in settings?</string>
     <string name="Show_Project_Url_Sheet_Description">For increased security, you can hide the project URL in the Tella settings.</string>
     <string name="Show_Project_Url_Sheet_Hide_Url">Hide URL</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Show URL</string>
-    <string name="action_go_to_settings">go to settings</string>
     <string name="Show_Project_Url_Sheet_Description_Warning">WARNING: This setting is permanent. To change it, you will have to delete this Connection and start over.</string>
     <string name="qr_code_sender_show_instruction">Step 1: Show this QR code for the recipient to scan</string>
     <string name="qr_code_recipient_show_instruction">Step 2: Show this QR code for the sender to scan</string>
-    <string name="scan_recipient_qr_code">Scan recipient QR code</string>
     <string name="continue_to_step_2">Continue to step 2</string>
     <string name="qr_code_scan_sender_instruction">Step 1: Scan the sender’s QR code</string>
     <string name="connection_failed">Connection failed</string>
