@@ -36,8 +36,9 @@ class VideoPageFragment : ViewerPageFragment() {
         setShowPreviousButton(false)
         setShowNextButton(false)
         setControllerVisibilityListener(StyledPlayerView.ControllerVisibilityListener { visibility ->
-            if (isResumed && player != null && !updatingChrome) {
-                viewerHost.setChromeVisible(visibility == View.VISIBLE)
+            val visible = visibility == View.VISIBLE
+            if (isResumed && player != null && !updatingChrome && visible != viewerHost.isChromeVisible) {
+                viewerHost.setChromeVisible(visible)
             }
         })
     }.also { playerView = it }

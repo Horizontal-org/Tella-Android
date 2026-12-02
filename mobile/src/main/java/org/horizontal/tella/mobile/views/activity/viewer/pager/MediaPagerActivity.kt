@@ -96,6 +96,7 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
 
         exportController = initContracts(sharedViewModel)
         applyEdgeToEdgeDarkBackground(binding.root)
+        applyToolbarUnderStatusBar()
         setupPager()
         setupToolbar()
         observePager()
@@ -109,6 +110,19 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
         setChromeVisible(chromeVisible)
         pagerViewModel.load(source, config, intent.getStringExtra(EXTRA_START_FILE_ID))
         updateOverlay()
+    }
+
+    private fun applyToolbarUnderStatusBar() {
+        val toolbarHeight = binding.toolbar.layoutParams.height
+        ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
+            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(bars.left, 0, bars.right, bars.bottom)
+            with(binding.toolbar) {
+                setPadding(paddingLeft, bars.top, paddingRight, paddingBottom)
+                layoutParams = layoutParams.apply { height = toolbarHeight + bars.top }
+            }
+            insets
+        }
     }
 
     private fun setupPager() {
