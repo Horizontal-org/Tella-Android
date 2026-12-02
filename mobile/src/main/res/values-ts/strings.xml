@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">Baxara</string>
     <string name="settings_text_empty.field">Ndhawu leyi yilava uyitsala.</string>
     <string name="home_toast_back.exit">Deketa botawu \"Thlela\" nakambe kuva uhuma ka aplikativho.</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">Ku ve na xihoxo loko rhumela a lixta la maservhidor. Thlela usungula</string>
     <string name="settings.docu_toast_fail.create.server">Ku ve ni xihoxo loko u endla kulunghisa ka servhidori. Thlela usungula</string>
     <string name="settings.docu_toast_fail.update.server">Ku ve ni xihoxo loko u atuwalizara kulunghisa ka servhidori. Thlela usungula</string>
     <string name="settings.docu_toast_fail.delete.server">Ku ve ni xihoxo loko utima kulunghisa ka servhidori. Thlela usungula</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">URL ya servhidor</string>
     <string name="collect.sent_tab.title">Yi rhumeliwile</string>
     <string name="home_expl_cancel.quick.delete">Deketa kun\'wana na kun\'wana kuva u kanselara</string>
-    <string name="recorder_app.bar">Gravhador</string>
     <string name="settings.docu_field_username">Vito la Mutirhisi</string>
     <string name="collect.draft_meta_date.updated">Yi atuwalizariwile: %1$s</string>
     <string name="settings.about_app.version">Vhersawu</string>
@@ -73,25 +71,20 @@
     <string name="action_share">Partilhara</string>
     <string name="collect_toast_fail.submission.unauthorized">A wu na mpfumelelo wa kurhumela formulariyo leyi. Loko u ehleketa lesvaku lesvi i xihoxo, hi kombela u vulavula ni nhlangano wa wena</string>
     <string name="gallery_toast_fail.importing.file">Ku ve ni xihoxo loko urhumela arkivho. Thlela usungula</string>
-    <string name="collect.end_heading">Magamu ya formulariyo</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">A wukonekitariwanga ni internet. Thlela usungula loko uni internet.</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">Sviphemu kumbe hinkwasvo ka formulariyo a svi rhumeliwanga. Xana u tiyisile leswaku u lava ku swi cukumeta?</string>
     <string name="action_discard">Cukumeta</string>
     <string name="collect.end_action_submit">Rumela</string>
     <string name="gallery_toast_fail.exporting.to.device">Ku ve ni xihoxo loko urhumela maarkivho. Thlela usungula</string>
-    <string name="permission_dialog.expl_device.storage">Lesvaku u humesa maarkivho, Tella yi lava mpfumelelo wa kutsala ka memoriya wa xitirhisiwa xa wena.</string>
     <string name="gallery_toast_fail.deleting.files">Ku ve ni xihoxo loko utima maarkivho. Thlela usungula</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="one">%1$d file saved to the device</item>
         <item quantity="other">%1$d files saved to the device</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">Tima arkivho?</string>
-    <string name="gallery_delete.files_dialog.expl">Arkivho leyi hlawuliweke yi ta timiwa hilaha ku nga heliki ka ndhawu ya wena ya svifaniso.</string>
     <string name="gallery_save.to.device_dialog.title">Gravhara ka ndhawu ya svifaniso ya xitirhisiwa?</string>
     <string name="gallery_save.to.device_dialog.expl">Lesvi svita endla leskvau arkivho ya wena yi kumeka handle ka Tella, ka ndhawu ya svifaniso ya xitirhisiwa xa wena ni hi maarkivho man\'wana.</string>
     <string name="gallery_dialog.expl_encrypting">Kupfalela</string>
     <string name="gallery_save.to.device_dialog.progress.expl">Ku susa kupfalela</string>
-    <string name="gallery_toast_fail.import">Ku ve na xihoxo loko upfula ndhawu ya svifaniso kuva uhumesa maarkivho. Thlela usungula</string>
     <string name="gallery_toast_fail.saving.file">Ku ve na xihoxo loko ugravhara arkivho. Thlela usungula</string>
     <string name="collect_toast_fail.attaching.file.to.form">Ku ve na xihoxo loko urhumela arkivho. Thlela usungula</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">Ku ve na xihoxo loko ubaxara formulariyo. Thlela usungula</string>
@@ -136,12 +129,10 @@
     <string name="collect.form_dialog.action_dont.add.group">U nga engeseli</string>
     <string name="collect.form_select.attachment_app.bar">Kheta arkivho</string>
     <string name="collect.form_geopoint_app.bar">Tsala ndhawu</string>
-    <string name="collect.form_geopoint_marker_content.desc">Ndhawu yi tsaliwile</string>
     <string name="collect.form_geopoint_meta_latitude">Latitude: %1$s</string>
     <string name="collect.form_geopoint_meta_longitude">Longitude: %1$s</string>
     <string name="collect.form_geopoint_meta_altitude">Altitude: %1$s m</string>
     <string name="collect.form_geopoint_meta_accuracy">Kukongoma: %1$s m</string>
-    <string name="collect.form_attachment_meta_file.name">Vito la arkivho: %s</string>
     <string name="collect.form_meta_file.size">Kukula ka arkivho: %s</string>
     <string name="collect.form_toast_fail.load.attachment">Ku ve ni xihoxo ka kunghenisa xirhumeliwa. Thlela usungula</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">Deketa tela kuringana 3 wa masegundu kuva ugravhara ndhawu.</string>
@@ -200,15 +191,10 @@
     <string name="collect_toast_fail.connection.too.weak">Konekinsawu la wena la internet alinantamu kuva lirhumela formulariyo. Thlela usungula</string>
     <string name="gallery_toast_file.encrypted">Arkivho lelipafaliweke</string>
     <string name="settings.docu_toast_disconnect.servers.delete">Maformulariyo hinkwayo ni maservhidor matimiwile</string>
-    <string name="collect.help_expl_not.connected.to.server">Kuva uamukela maformulariyo ni ku rhumela wutshokotshoko, ufanele kusungula kutithlanganisa ni servhidor. Kombela nhlangano wa wena mahungu ya servhidor kutani u lubghisa servhidor.</string>
-    <string name="collect.help_expl_odk">Loko u lava ku tumbuluxa maformulariyo ya wena, <a href="https://hzontal.org/contact/">vulavula na hina</a> kumbe u tirhisa <a href="https://opendatakit.org/help/help-for-hire/">mintirho ya hina leyinga ka Kit de Dados Abertos (ODK)</a></string>
-    <string name="collect.help_expl_no.internet">Hambiloko u nga konektariwanga ka Internet, u nga ha preyenxera maformulariyo. Wutshokotshoko byi ta rhumeliwa loko u nghena ka internet.</string>
     <string name="collect_toast_fail.data.too.large">Formulariyo ya wena a yi nge rhumeliwi hikuva svilo sva kurhumela i svi nyingi ngopfu. Nhenisa maarkivho mantsongo.</string>
     <string name="collect.end_heading_submitting">Kurhumela</string>
     <string name="collect.end_exit_dialog.expl">Kuhuma svi ta yimisa kurhumela kambe uta kota kurhumela maarkivho lawa masaleke nkarhi unwana.</string>
-    <string name="collect.end_subheading.expl_unchecked.items">Svilo lesvi kalaka kuhlawuliwa svita gravhariwa svaku svi rhumeliwa nkharhi unwana.</string>
     <string name="collect_toast_form.saved.for.later.submission">Formulariyo yi vekiwe kuva yi rhumeliwa hinkarhi unwana</string>
-    <string name="collect.blank_action_unpin">Susa le henhla</string>
     <string name="collect.blank_action_pin">Veka henhla</string>
     <string name="verification.prompt_dialog.expl">Kutiyisisa kule ligariwile kambe GPS yi dixligariwile. Ligara GPS lesvaku u ta kota kutsala ndhawu ya vumbhoni bya wena.</string>
     <string name="verification.prompt_action_ignore">Tshika</string>
@@ -266,8 +252,6 @@
     <string name="action_upload">Rhumela</string>
     <string name="collect.blank_action.desc_more.options">Tindlela tin\'wana</string>
     <string name="action_next">Yana mahlweni</string>
-    <string name="meter">%f m</string>
-    <string name="meter_per_second">%f m/s</string>
     <string name="tella">Tella</string>
     <string name="intro_document_protect">Madokhumento &amp; Kusirhelela</string>
     <string name="onboard_setup_lock">Urhandza kukhiya Tella njhani?</string>
@@ -287,7 +271,6 @@
     <string name="settings.servers.title_server.settings">Maservhidor</string>
     <string name="settings.servers.add_server.expl">Konektara servhidori kuva uhlengeleta ni ku rhumela mahungu ya nhlangano wa wena</string>
     <string name="settings.servers_auto.upload_action">Kutirhumela ka servhidori</string>
-    <string name="settings.servers_auto.upload_action.expl">Rhumela maarkivho ya wena ka servhidori ya Marelatoriyo hi kuhatlisa loko maendliwa (svifaniso, mavhidiyo, kumbe magravhasawu) kumbe loko ma nghenisiwile ka Tella.</string>
     <string name="settings.servers_auto.delete_action.expl">Loko yitirhisiwa, Tella yi ta tima arkivho leyi rhumeliweke hi kuolova loko kurhumeliwa kuhelile.</string>
     <string name="settings.servers_auto.upload.server.selection">Servhidori kuva litirhumela</string>
     <string name="settings.servers_add.server.forms">MAFORMULARIYO</string>
@@ -323,17 +306,10 @@
     <string name="settings.servers_remove.camouflage.method">SUSA KUFIHLA</string>
     <string name="settings.servers_hide_tella_title">Fihla Tella</string>
     <string name="settings.servers_hide_tella_desc">Kheta ndlela ya wena leyi u yi rhandzaka ya kufihla Tella</string>
-    <string name="settings.servers_setup_camouflage_title">Lunghisa Kufihla</string>
-    <string name="settings.servers_setup_camouflage_description">Ku ni tindlela timbirhi ta kufilha leti kumekaka. Ya kusungula ya hatlisa kambe a yi sirhelelekanga ngopfu; ya vumbirhi a yi olovi kambe yi sirhelelekile ngopfu.</string>
-    <string name="settings.servers_setup_change_camouflage_title">CINCA VITO NI XIFANISO</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">Tella yi ta humelela ka tela ni vito la aplikativho leli hambaneke ni xifaniso lexi hambaneke</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">fihla ndzhaku ka aplikativho la ntiyiso</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">Ndlela ya kusirheleleka kutlula hinkwato: Fihla Tella ndzhaku ka aplikativho la kalkuladora la ntiyiso</string>
     <string name="settings.servers_setup_change_name_icon_title">CINCA VITO NI XIFANISO</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b>Asvitiyanga ngopfu:</b> Tella yi ta humelela ka tela ni vito la aplikativho leli hambaneke ni xifaniso lexi hambaneke. Kuva upfula Tella ya ntiyiso deketa xifaniso leximpsha.</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">fihla kalkuladora ndzhaku ka aplikativho</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b>Ndlela ya kusirheleleka ngopfu:</b> Fihla Tella ndzhaku ka aplikativho la kalkuladora la ntiyiso. Nghenisa PIN ya wena ka kalkuladora kuva upfula Tella.</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">Kufihla hi kalkuladora svi nga koteka ntsena loko u tirhisa xikhiya xa PIN.<font color="#D6933B"><b> Cinciya xikiya laha</b></font></string>
     <string name="settings.sec_change_lock_type_warning">Loko u cinca ndlela ya kukhiya, Kufihla kuta nyima kutirha</string>
     <string name="action_continue">Yana mahwleni</string>
     <string name="settings.camo_icamera">iCamera</string>
@@ -351,7 +327,6 @@
     <string name="settings.camo_time">Nkarhi</string>
     <string name="settings.camo_stopwatch">Kronometro</string>
     <string name="fragment_mic">Microphone</string>
-    <string name="mic_recording">Gravhasawu</string>
     <string name="mic_rename_recording">Cinca vito la gravhasawu</string>
     <string name="recorder_toast_recording.saved">Gravhasawu li hlayisiwile ka maarkiivho ya wena ya Tella</string>
     <string name="onboard.intro_title">Hoyohoyo ka Tella</string>
@@ -376,13 +351,11 @@
     <string name="onboard.default_btn_title_hide_tella">HLAYISA matshamelo ya kusungula ya Tella</string>
     <string name="onboard.default_btn_subtitle_hide_tella">Tella yi tshama yi voneka ka tela ya kusungula</string>
     <string name="onboard.title_advanced_complete">Kuendla hi ndlela ya wena ka le mahlweni kuhelile</string>
-    <string name="onboard.expl_advanced_complete">U nga cinca kurhandza ka wena nkarhi wihi na wihi ka Kulungisa.</string>
     <string name="onboard.title_connected_server">Ukonekitariwe ka servhidori</string>
     <string name="onboard.expl_connected_server">Ukonekitari kahle Tella ka servhidori nasvona u ta kota ku partilhara mahungu ya wena.</string>
     <string name="onboard.expl_hide_tella_set">Kufihla ka wena ku lulamile! Nkama wini na wini unga ha lesvi ka Kulunghisa.</string>
     <string name="onboard.hide_behind_calculator_not_possible">Kufihla hi Kalkuladora kunga koteka ntsena loko u tirhisa khiya ya PIN.</string>
     <string name="onboard.calculator_button">Kheta kalkuladora</string>
-    <string name="onboard.calculator_expl">Tella yi ta tumbetiwa ndzhaku ka aplikativho ya Kalkuladora leyi tirhaka. Pfulela Tella hi ku nghenisa PIN ya wena ka kalkuladora u gama utsala =</string>
     <string name="settings.general_recent_files_switch_title">Maarkivho ya svosvinyana</string>
     <string name="settings.general_recent_files_switch_expl">Kombisa swikombiso swa le mahlweni ni ndlela ya kuhatlisa kuya ka markivho ya wena ya svosvinyana ka tela la kusungula la Tella.</string>
     <string name="settings.general_favorite_forms_switch_title">Maformulariyo lawa umarhandzaka</string>
@@ -391,36 +364,13 @@
     <string name="settings.sec_confirm_camouflage_desc">Kutlhela upfula Tella, lavisisa xifaniso xa aplikativho %s xikarhi ka maaplikativho ya wena.</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">Kutlhela upfula Tella, lavisisa xifaniso xa aplikativho xa Kalkuladora xikarhi ka maaplikativho ya wena. Pfulela Tella hi kunghenisa PIN ya wena eka Kalkuladora ugama utsala \"=\".</string>
     <string name="settings.sec_confirm_exit_tella">Huma ka Tella</string>
-    <string name="Vault_Move_AppBar">Rhurhisa \"%s\"</string>
     <string name="Vault_CreateFolder_SheetAction">Vumba</string>
-    <string name="ServerSettings_ServerName_ToolTip">Nyika servhidor ya wena vito lesvaku yi ta tiviwa loko u engetela maservhidori nkama un\'wana. kungava vito la nhlangano, vito la proxjeto, etc.</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="one">file imported</item>
         <item quantity="other">files imported</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">Kunghenisa ni kupfalela</string>
-    <string name="Rec_Exit_SheetTitle">Hlayisa gravhasawu?</string>
-    <string name="Rec_Exit_SheetText">Audiyo la wena a li gravhariwanga. Xana u lava ku gravhara na ungese huma?</string>
-    <string name="Vault_AudioRecordings_AppBar">Magravhasawu ya audiyo</string>
-    <string name="Vault_Encryting_SheetText">%d% ku hetiseka</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">Tshika kupfala u tima arkivho?</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">Loko u kanselara, arkhivo ya wena yi ta lahleka</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">SUNGULISA KUPFALA</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">TIMA ARKIVHO</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">U lava kucinca ndlela ya xikhiya naswona u susa kufihla?</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">Kufihla Kalkuladora la wena ka svosvi ku fambisana ntsena ni xikiya xa PIN. Loko u cinca ndlela ya xikiya xa wena, Tella a yi nge he fihliwi naswona yi ta vonaka eka tela ya foni ya wena.</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">SUSA KUFIHLA</string>
-    <string name="SettingsCamo_EnterLock_Password">Nghenisa kodiko kuva ucinca ndlela ya kufihla</string>
-    <string name="settings.gen_select_about">Mayelana ni Xipfuno</string>
     <string name="settings.gen_select_language">Lirimi</string>
-    <string name="home_action.desc_quick.exit">Huma</string>
-    <string name="settings.camo_camera4">Kamera</string>
-    <string name="settings.camo_camera3">CameraPro</string>
-    <string name="settings.camo_camera2">SuperCam</string>
-    <string name="settings.camo_camera1">EasyCam</string>
-    <string name="settings.camo_weather3">Maxelo svosvi</string>
-    <string name="settings.camo_weather2">Maxelo ya ndhawu leyi</string>
-    <string name="settings.camo_weather1">Maxelo</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">Web la Tella</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Uwazi</string>
     <string name="collect.outbox_tab.title">Kaxa de Sayida</string>
@@ -431,7 +381,6 @@
     <string name="Uwazi_Action_FillEntity">Endla xirho</string>
     <string name="Uwazi_Action_RemoveTemplate">Tima Xikombiso</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">Utiyisile lesvaku ulava lava kususa xikombiso lexi?</string>
-    <string name="UWAZI_Language_Header_Title">Lirimi la Uwazi</string>
     <string name="Uwazi_Language_Screen_Description">Kolesawu leli la Uwazi likumeka hi tindzimi to hambana-hambana. Hlawula lirimi leli u lavaka ku baxara svikombiso ka lona.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">Kombisa svipfuno sva svikombiso lesvi usvirhandzaka ka tela la Tella.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">Swikombiso lesvi usvirhandzaka</string>
@@ -441,10 +390,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">A wu na maraxkunyu ya svirho.</string>
     <string name="Uwazi_Action_Save_Draft">Grvahara raxkunyo</string>
     <string name="Uwazi_Subtitle_RemoveDraft">Xana u tiyisile leswaku u lava ku susa raxkunyo leli?</string>
-    <string name="Uwazi_Form_MediaHeader">Arkivho leli nghenisiweke</string>
     <string name="Uwazi_EntryInstance_SavedInfo">Xirho xi gravhariwe swanga raxkunyo</string>
     <string name="Uwazi_Action_EditDraft">Lunghisa raxkunyo</string>
-    <string name="Uwazi_Action_RemoveDraft">Susa raxkunyo</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">Hikugoma</string>
     <string name="Uwazi_Action_ViewEntity">Vona xirho</string>
     <string name="Uwazi_Action_DeleteEntity">Tima xirho</string>
@@ -465,7 +412,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">Fihla Maarkivho</string>
     <string name="Uwazi_MiltiFileWidget_Help">Khetha maarkivho ya manyingi hilaha u lavaka hakona</string>
     <string name="Uwazi_WidgetMedia_Select_Text">Khetha arkivho ya audiyo kumbe vhidiyo</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">Khetha mafoto</string>
     <string name="Uwazi_WidgetMedia_Description_Text">Nghenisa la arkivho la vhidiyo kumbe ya mpfumawulo</string>
     <string name="Uwazi_WidgetImage_Select_Text">Khetha arkivho la xifaniso</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">Nghenisa arkivho la xifaniso</string>
@@ -473,7 +419,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">Susa mufoto hi khamera</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">Khetha ka maarkivho ya Tella</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">Khetha ka xitirhisiwa xa wena</string>
-    <string name="Uwazi_Widget_Sheet_Description">Khetha ndlela leyi u lavaka ku engetela maarkivho</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">Ndhawu leyi yilava uyitsala.</string>
     <string name="Uwazi_Server_Title">Servhidor</string>
     <string name="Uwazi_Template_Title">Xikombiso :</string>
@@ -485,12 +430,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">Khetha maarkivho ya PDF</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">Madocumento ya lisima</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">Nghenisa maarkivho ya PDF ya kutala hilaha u lavaka hakona</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">Khetha ndlela leyi u lavaka ku engetela maarkivho ya PDF</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">Maarkivho ya kuseketela</string>
     <string name="Uwazi_Drafts_Header_Text">Kuni svirho lesvi u nga siki svirhumela. Deketa xirho ku ya mahlweni utirha kaxona.</string>
     <string name="Uwazi_Outbox_Header_Text">Kuni svirho lesvi lunghekele ku rhumeliwa kumbe leswi rhumeliweke na svinga helelanga.</string>
     <string name="Uwazi_Submitted_Header_Text">Kuni svirho svinyingi usvingheniseke.</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">Khetha ndlela leyi u lavaka ku engetela maarkivho</string>
     <string-array name="Uwazi_Language_Array">
         <item>English</item>
         <item>عربي</item>
@@ -570,64 +513,15 @@
     <string name="settings.serv_add.server.selection_dialog.description">Loko u nga tiyiseki, vutisa nhlangano wa wena.</string>
     <string name="Timeout_Warning_Title">Xibasopiso</string>
     <string name="Timeout_Warning_Description">Ku endla xiendlo lexi, Tella yi ta tshama yi pfulekile ku ringana timinete tinharhu.</string>
-    <string name="onboard_setup_text">Unga rhandza ku veka Tella njhani?</string>
-    <string name="onboard_full_setup">KULUNGHISA HINKWASVO</string>
-    <string name="onboard_quick_setup">KULUNGHISA HI KUHATLISA</string>
-    <string name="onboard_setup_explore_custom">Lavetela u tlhela u endla aplikativho hi ndlela ya wena hi kuhelela</string>
-    <string name="onboard_setup_start">Veka xikiya kutani usungula hi kuhatlisa</string>
-    <string name="onboard_setup_customization">U na kodiko/arkivho ya kuendla hi ndlela ya wena?</string>
     <string name="settings.camo_clock">Wache</string>
     <string name="onboard.intro_organization_code">Ni ni kodiko ya mina ya nhlangano wa mina</string>
-    <string name="onboard.customization_title">Ku endla hindlela ya wena</string>
-    <string name="onboard.customization_subtitle">Nghenisa kodiko ya wena leyi uyihlawuleke</string>
-    <string name="onboard.customization_expl">Nhlangano wa wena wu nga ha ku nyika kodiko kuva uveka Tella hi ku landza swilaveko swa vona.</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">Ku ve ni xihoxo loko kulaveteliwa mahungu ya kutiyisisa arkivho. Thlela usungula</string>
-    <string name="upload_toast.fail.finding.file.to.upload">Ku ve ni xihoxo loko kulaveteliwa arkivho kuva li rhumeliwa. Ringeta nakambe</string>
-    <string name="gallery_app.bar">Ndhawu ya svifaniso</string>
-    <string name="home_gallery.button">Ndhawu ya svifaniso</string>
-    <string name="onboarding_action_create.pattern">Endla Xifaniso</string>
-    <string name="permission_dialog.expl_mic">Lesvaku Tella yi gravhara audiyo, yi lava mpfumelelo wa kunghena ka mikrofoni wa wena.</string>
-    <string name="home_action.expl_camera">Deketa kun\'wana na kun\'wana kuva u pfula khamera</string>
-    <string name="gallery_toast_file.imported.from.device">Maarkivho ma engeteriwile eka ndhawu ya mafotoya wena</string>
     <string name="permission_dialog.expl_camera.mic">Leswaku u kota ku teka swifaniso, mavhidhiyo, na maarkivho ya mpfumawulo, Tella yi lava kukuma mpfumelelo wa kamera la wena na mikrofone.</string>
-    <string name="permission_dialog.expl_camera">Leswaku u teka swifaniso ni mavhidiyo, Tella yi lava mpfumelelo wa kunghena ka khamera ya wena.</string>
-    <string name="gallery_subheading_show">Kombisa</string>
-    <string name="gallery_list.item_show.all.files">Hinkwasvo</string>
-    <string name="gallery_list.items_show.only.photos">Mafoto</string>
-    <string name="gallery_list.items_show.only.videos">Mavhidiyo</string>
-    <string name="gallery_list.items_show.only.audio">Magravhasawu ya audiyo</string>
-    <string name="onboard.camo_heading">Kufihla</string>
-    <string name="settings.camo_calculator1">Matematika wa kulova</string>
-    <string name="settings.docu_dialog.action_hide">Fihla</string>
-    <string name="settings.docu_auto.upload.server.selection_select">Servhidor</string>
-    <string name="upload_dialog.title_select.server">Kuhlawula Servhidor</string>
-    <string name="settings.docu_connect.to.servers_enable_action">Konekitara ka maservhidori</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">Lungisa konekinsawu la wena ka maservhidori kuva u rhumela mahungu.</string>
-    <string name="settings.docu_disable.servers_dialog.title">Tshika kkukonekitara ka maservhidori</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">Xana u lava ku tima makoneksawuya wena ka servidori hi ku helela, kumbe ku mafihla ntsena? Kufihla svi ta hlayisa mahungu ya servihidori ka memoriya lesvaku u ta kota ku tlhela u konekitara hi ku olova ni ku rhumela mahungu ka maservihdori.</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">Loko u susa server leyi, maarkivho ya wena a ma ngahata tirhumela.</string>
-    <string name="settings.docu_auto.upload_action">Kutirhumekela</string>
-    <string name="settings.docu_auto.delete_action.expl">Tella yi ta susa maarkivhoi ka xitirhisiwa xa wena hi ku tiendlela loko ma rhumeriwa ka servhidor.</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">A wu nge he swi koti kurhumela mmaarkivho ka servhidori leyi.</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="one">One file</item>
         <item quantity="other">%d files</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">%d/%d wa MB marhumeliwile</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="one">%d file uploaded</item>
-        <item quantity="other">%d files uploaded</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="one">%d minute left</item>
-        <item quantity="other">%d minutes left</item>
-    </plurals>
     <string name="settings.select_customization">Ku endla hindlela ya wena</string>
-    <string name="Uwazi_Send_Header_Title">Magamu ya xirho</string>
-    <string name="Uwazi_Send_Entity_Title">Magamu ya xirho</string>
     <string name="action_yes_in">YES, I’M IN!</string>
-    <string name="clean_insights.signed_for_days">You have signed up to share your data.</string>
-    <string name="Javarosa_Upgrade_Warning_Description">Hi atualizara Biblioteka ya Tella nasvona hi ta lava kutlhela hi baxara maformulariyo hinkwawo.</string>
     <string name="Javarosa_Upgrade_Toast">Nyimela loko hi ri karhi hi pfuxeta maformulariyo.</string>
     <string name="Settings_Reports_Choose_Credentials">Xana u ni vito la mutirhisi ni kodiko?</string>
     <string name="Server_Connect_Icon">xifaniso xa kukonektara a servhidor</string>
@@ -641,8 +535,6 @@
     <string name="Setting_Reports_Share_Information_Description">Patsa mahungu hi ta xitirhisiwa xa wena ni ndhawu loko u rhumela relatoriyo, leswaku maarkivho ya wena makota kukambeliwa.</string>
     <string name="Setting_Reports_Background_Upload">Kurhumela hi lendzhaku</string>
     <string name="Setting_Reports_Background_Upload_Description">Yana mahlweni urhumela marelatoriyo loko u ri karhi u endla mintirho yin\'wana kumbe loko u huma eka Tella. XIBASOPISO: Loko yi pfaliwile, Tella yi ta tshama yi pfulekile ku fikela loko marelatorio hinkwawo marhumelewi hi kuhelela.</string>
-    <string name="Setting_Reports_Settings_Completed">Kulunghisa ka le mahlweni kuhelile</string>
-    <string name="Setting_Reports_Settings_Completed_Description">U nga cinca kurhandza ka ka marelatoriyo ka Kulungisa ka Tella.</string>
     <string name="Drafts_Reports_Empty_Message">Maraxkunyo ya wena a ma na nchumu svosvi. Marelatoriyo lawa unga siki marhumela mata humelela laha.</string>
     <string name="Outbox_Reports_Empty_Message">Kaxa de Sayida la wena a li na nchumu svosvi. Marelatoriyo lawa malunghekele ku rhumeliwa mata humelela laha.</string>
     <string name="Submitted_Reports_Empty_Message">A wu na marelatoriyo lawa marhumeliweke.</string>
@@ -660,7 +552,6 @@
     <string name="File_Uploaded_on">Kurhurheriwa ka</string>
     <string name="File_Uploaded">kurhumela</string>
     <string name="Delete_Report_Confirmation">Xana u tiyisile svaku u lava kutima relatoriyo leyi?</string>
-    <string name="Delete_Submitted_Report_Confirmation">Xana u tiyisile svaku u lava kutima relatoriyo leyi rhumiweke ka magravasawu ya wena?</string>
     <string name="View_Report">Vona</string>
     <string name="Delete_Report">Tima</string>
     <string name="Paused_Report">Nyimile</string>
@@ -701,7 +592,6 @@
     <string name="action_open_bottom_sheet">pfula folha la lehansi</string>
     <string name="action_add">yengesela</string>
     <string name="action_go_next">yana mahlweni</string>
-    <string name="action_move">svirhandzi</string>
     <string name="action_favorite">kombisa kusvirhandza</string>
     <string name="action_unfavorite">thiska kusvirhandza</string>
     <string name="action_select">hlawula</string>
@@ -741,15 +631,11 @@
     <string name="Settings_Ten_Attempts">10 wamakhambi ya ku ringisa</string>
     <string name="Settings_Twenty_Attempts">20 wamakhambi ya ku ringisa</string>
     <string name="Settings_Off">Tima</string>
-    <string name="Settings_On">Ligara</string>
     <string name="Settings_Disabled">Axitirhi</string>
-    <string name="Settings_remaining_attempts_before_deletion">Ka tela ya kupfula, kombisa mkhambi ya kufalhara na hinkwaswo ndzeni ka Tella svi ga se timiwa</string>
     <string name="Settings_failed_unlock_message_template">Wutshokotshoko la wena la Tella li ta susiwa ndzhaku ka %1$d makhambi ya kuringisa kupfula loku hoxeke</string>
     <string name="Settings_feature_not_available_camouflage">Nchumu lowu a wu kumeki ka kufihla hi kalkuladora. Cinca xa kufihla ha xona kuva utirhisa ndlela leyi.</string>
-    <string name="Auto_Upload_Report">(Ma)arkivho leli uliendleke lirhumeliwile tanihi relatoriyo.</string>
     <string name="Auto_Upload_Media_Report">Foto/Vidiyo leli uliendleke lirhumeliwile tanihi relatoriyo.</string>
     <string name="Auto_Upload_Recording_Report">Gravasawu leli uliendleke lirhumeliwile tanihi relatoriyo.</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">(Ma)arkivho leli uliendleke lirhumeliwile tanihi relatoriyo naswona (ma)li tekeli kutimiwa.</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">Foto/Vidiyo leli uliendleke lirhumeliwile tanihi relatoriyo naswona li tekeli kutimiwa.</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">Gravasawu leli uliendleke lirhumeliwile tanihi relatoriyo naswona li tekeli kutimiwa.</string>
     <string name="Report_Available_in_Outbox">Relatoriyo la wena lakumeka ka Kaxa de Sayida</string>
@@ -790,13 +676,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">Lawa i maformulariyo lawa ma kalaka manga na nchumu lawa u nga matataka.</string>
     <string name="background_activities">Mintirho leyi fambaka ndzhaku</string>
     <string name="current_background_activities">Leyi i mintirho leyi fambaka ndzhaku svosvi.</string>
-    <string name="file_encryption_in_progress">Arkivho li le kupfaliweni</string>
     <string name="no_background_activity">Svesvi akuna mintirho leyi fambaka ndzhaku svosvi.</string>
     <string name="encryption_in_progress">Arkivho li le kupfaliweni</string>
     <string name="encryption_exit_prompt">Ku ni maarkivho lawa ma pfaliwaka hi le ndzhaku. Xana u lava ku huma u lahlekeriwa hi maarkivho lawa?</string>
     <string name="exit_discard_files">Huma utshika maarkivho</string>
-    <string name="exit_and_discard_files">Huma utshika maarkivho</string>
-    <string name="files_being_encrypted_message">Ku ni maarkivho lawa ma pfaliwaka hi le ndzhaku. Xana u lava ku huma u lahlekeriwa hi maarkivho lawa?</string>
     <string name="Home_BottomNav_Resources">Svitirhisiwa</string>
     <string name="Resources_DownloadedTitle">Svibaxariwile</string>
     <string name="Resources_DownloadedEmptyMessage">A wusikopiyara switirhisiwa leswi nga kona. Deketa ka xifaniso xa “kubaxara” kusuhi ni xitirhisiwa xin\'wana ni xin\'wana laha hansi lesvaku usungula.</string>
@@ -809,15 +692,12 @@
     <string name="Resources_DialogTitle_StopDownload">Tshika kubaxara utlhela uhuma?</string>
     <string name="Resources_DialogMsg_StopDownload">Mfambu wa wena wa kubaxara uta lahleka. U nga ha tlhela u vuya ndzhaku kuva uta baxara svilo.</string>
     <string name="Resources_KeepDownloading">YANA MAHLWENI U BAXARA</string>
-    <string name="Resources_Exit">HUMA</string>
     <string name="Error_DownloadFailed">Xihoxo: Ku baxara ku tsandzekile</string>
     <string name="exit_and_discard_verification_info">Huma u tshika mahungu ya kutiyisisa</string>
     <string name="recording_in_progress_exit_warning">Tella ya ha tsala mahungu hi ta xitirhisiwa xa wena na ndhawu. Loko u huma, arkivho la wena a li nge ti kambeliwa.</string>
     <string name="exit_and_discard_info">HUMA U TSHIKA MAHUNGU</string>
     <string name="back">THLELA</string>
     <string name="encrypting">Kupfalela</string>
-    <string name="Sensitive_Chnage_Title">⚠️ Ku cinca loku ngani ni wuxokoxoko la lisima ngopfu ni xihundla ka versawu la nyiwani</string>
-    <string name="Sensitive_Chnage_Description">Versawu leli landzelaka la Tella (leli nga ta humesiwa hi 15 ka Julho 2024) li ta patsa ku ampsisiwa lokukulu ka tekinoloxjiya. Ku cinca loku ku tisa khombo lelitsongo la lesvaku maarkivho man\'wana ma lahleka loko u li karhi uatualizara kuya ya ka versawu la nyiwani. Loko uhlayisa maarkivho lawa manga ni wuxokoxoko la lisima ngopfu ni xihundla ka Tella, hi ku tsundzuxa lesvaku u tikopiyara u tiveka ndhawini leyi sirhelelekeke handle ka Tella na ungesi na atualizara. Deketa ‘Tiva Svin\'wana’ laha hansi kuva u kuma mahungu man\'wana hi ku cinca loku ku taka ni nkongomiso wa ndlela ya kuhumesa maarkivho hinkwawo ka Tella.</string>
     <string name="Learn_More">TIVA SVIN\'WANA</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="one">%1$d entity selected</item>
@@ -830,7 +710,6 @@
     <string name="Analytics_contribute_more_info2">nghena ka paxjina leli.</string>
     <string name="Analytics_contribute_title">U nga rhandza ku hoxa xandla?</string>
     <string name="Analytics_contribute_description">U nga hlawula ku huma nkarhi wun\'wana ni wun\'wana hi ku ya ka Madefininsawu.</string>
-    <string name="Analytics_contribute_info_link">Lesvaku u kuma rungula leli engetelekeke hi ndlela leyi hi hlengeletaka wutshokotshoko, nghena ka paxjina leli.</string>
     <string name="Analytics_how_works_title">Ndlela leyi tirhaka ha yona</string>
     <string name="Analytics_how_works_description">• Hi tirhisa DivviUp, sixtema leli xiximaka xihundla xa munhu ka vuhlayiseki bya wutshokotshoko. • Hi hlengeleta wutshokotshoko lebyitsongo ngopfu hilaha swi kotekaka hakona. • Hinkwalu rungula i ra xihundla naswona a swi nge pfuki swi hlanganisiwile na wena.</string>
     <string name="Analytics_questions_title">Svivutiso lesvi kongomeke</string>
@@ -884,8 +763,6 @@
     <string name="NextCloud">Nextcloud</string>
     <string name="NextCloud_Create_New_Folder">Endla paxta lelimpshwa</string>
     <string name="NextCloud_Create_New_Folder_Description">Marelatoriyo ya wena ma ta rhumeliwa ka paxta lelimpshwa ka Nextcloud ya wena. Khetha vito la paxta leli laha.</string>
-    <string name="NextCloud_Folder_Name">Vito la paxta</string>
-    <string name="Error_Connecting_To_Server_Msg">Kuveni xihoxo akukonekitareni ka servhidori. Thlela u ringeta.</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -913,9 +790,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">Yana ka Nextcloud</string>
     <string name="google_drive_create_folder_description">Marelatoriyo ya wena ma tarhumeliwa ka paxta lelimpshwa ka Google Drive ya wena. Khetha vito la paxta leli laha.</string>
     <string name="folder_name">Vito la paxta</string>
@@ -929,7 +803,6 @@
     <string name="Collect_MediaWidget_Attach_File">Nghenisa arkivho</string>
     <string name="form_successfully_submitted">%1$s successfully submitted</string>
     <string name="error_file_not_found">The file you are trying to import is no longer available. Please try again.</string>
-    <string name="select_file_picker">Select a file manager</string>
     <string name="gallery_toast_fail_import_no_file_manager">No file manager app found. Please install a file manager app (like Google Files, Fossify File Manager, or any other file manager) to import files.</string>
     <string name="onboard_lock_warning_title">Don\'t lose your files</string>
     <string name="onboard_lock_warning_message">Your lock is the only way to access your Tella files.</string>
@@ -944,8 +817,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">Delete entity?</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">Xana u tiyisile lesvaku u lava ku tima formulariyo leyi ka xitirhisiwa xa wena? Tiva leswaku hikuva se yi rhumeliwile, mahungu ma ta tshama ka servhidori ya nhlangano wa wena.</string>
     <string name="Uwazi_Entity_Deleted_Toast">\"%1$s\" has been deleted.</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">Create a new Google Drive folder</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella no longer supports shared drives. To continue submitting reports to Google Drive, please create a new personal folder.</string>
     <string name="google_drive_reconnect_sheet_title">Reconnect Google Drive</string>
     <string name="google_drive_reconnect_sheet_message">This folder is no longer accessible. To continue submitting reports, please create a new folder or reconnect your account.</string>
     <string name="onboard.nearby_sharing_expl">Share files with devices near you, without an Internet connection.</string>
@@ -957,21 +828,16 @@
     <string name="connect_manually">Connect manually</string>
     <string name="show_device_information">Show your device information</string>
     <string name="device_connection_instructions">The sender needs to input the following to connect to your device.</string>
-    <string name="connect_code">Connect code</string>
     <string name="pin">PIN</string>
     <string name="port">Port</string>
     <string name="verification">Verification</string>
-    <string name="verify_sequence_match">Make sure that this sequence matches what is shown on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_sender">To ensure that the connection is safe, make sure that the sequence of numbers above matches what is shown on the recipient’s device.</string>
     <string name="nearbySharing_verifyConnection_recipient">To ensure the connection is safe, make sure the sequence of characters above matches the sequence on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_warning">If the sequences do not match, the connection may not be secure and should be discarded.</string>
     <string name="confirm_and_connect">Confirm and connect</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">Get connected</string>
-    <string name="wifi_connection_instruction">Make sure both devices are connected to the same Wi-Fi network</string>
     <string name="tips_to_connect_title">Nearby Sharing help</string>
-    <string name="tips_to_connect_body">1. The Wi-Fi network does not need to be connected to the internet. 2. You can create your own Wi-Fi network using your phone’s hotspot feature. 3. Disable any VPN connections.</string>
-    <string name="current_wifi_network">Current Wifi network</string>
     <string name="same_wifi_text">Yes, we are on the same Wi-Fi network</string>
     <string name="NearBySharing">Nearby Sharing</string>
     <string name="share_files_description">Share files with nearby devices without needing an Internet connection.</string>
@@ -982,8 +848,6 @@
     <string name="how_it_works">Nearby Sharing</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">Enter the recipient’s device information to find it on the network</string>
-    <string name="make_sure_sequence_matches">Make sure that this sequence matches what is shown on the sender’s device.</string>
-    <string name="make_sure_sequence_matches_recipient">Make sure that this sequence matches what is shown on the recipient’s device.</string>
     <string name="discard_and_start_over">Discard and start over</string>
     <string name="waiting_for_the_sender_to_share_files">Waiting for the sender to share files</string>
     <string name="prepare_upload_message">The sender is trying to send you %1$d files</string>
@@ -994,13 +858,10 @@
     <string name="your_progress_will_be_lost">Your progress will be lost.</string>
     <string name="ip_address">IP address</string>
     <string name="sender_files_rejected">Sender\'s files rejected.</string>
-    <string name="the_receiver_accepted_the_files_transfer">"The receiver accepted the files transfer "</string>
     <string name="recipient_rejected_the_files">Recipient rejected the files.</string>
     <string name="receiving_and_encrypting_files">Receiving and encrypting files</string>
     <string name="sending_files">Sending files</string>
     <string name="send_files_title">Send files</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">Location permission is required to get WiFi SSID.</string>
-    <string name="failed_to_open_location_settings">Failed to open location settings.</string>
     <string name="try_again">Thlela usungula</string>
     <string name="stop_sharing_files">Stop sharing files?</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">Nearby Sharing will be stopped. The recipient will not have access to files that were not fully transferred.</string>
@@ -1046,15 +907,10 @@
     <string name="prepare_upload_question">Would you like to accept them?</string>
     <string name="peer_to_peer_missing_file_hash">Some files are missing a checksum and can\'t be sent. Try again later or re-add the files.</string>
     <string name="nearby_sharing_sender_transfer_content_too_large">Transfer is too large. Remove some files or shrink file sizes and try again.</string>
-    <string name="peer_to_peer_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
-    <string name="peer_to_peer_invalid_pin">Invalid PIN.</string>
     <string name="peer_to_peer_invalid_request_format">Invalid request format.</string>
     <string name="peer_to_peer_active_session_exists">A session is already active on the other device. Try again later.</string>
     <string name="peer_to_peer_server_error_try_later">Server error. Try again later.</string>
     <string name="peer_to_peer_receiver_rejected_registration">The recipient rejected the connection.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Could not start the transfer. Check your files and try again.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Another transfer may be active. Try again later.</string>
-    <string name="peer_to_peer_upload_interrupted">The transfer could not be completed. Try again later.</string>
     <string name="transfer_interrupted_title">Transfer interrupted</string>
     <string name="no_file_selected">No file selected</string>
     <string name="nearby_sharing_connection_successful">Success! Connected to device</string>
@@ -1074,19 +930,13 @@
     <string name="collect_form_geopoint_first_load_message">Please wait until the map finishes loading before selecting a location.</string>
     <string name="verification.prompt_dialog.media.file.expl">In verification mode, GPS is required to record geolocation information. Turn on GPS so Tella can record the geolocation of your media file.</string>
     <string name="collect.form_geopoint_enable_gps_dialog.expl">Enable GPS to get your location on the map.</string>
-    <string name="camera_shutter_dnd_dialog_expl">To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” mode for the Tella app.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">For added security, you can silence the shutter sound on Tella’s camera. To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” for the Tella app.</string>
-    <string name="camera_shutter_dnd_enable_action">Enable</string>
-    <string name="camera_shutter_dnd_disable_action">Dixligara</string>
     <string name="Show_Project_Url_Sheet_Title">Show project URL in settings?</string>
     <string name="Show_Project_Url_Sheet_Description">For increased security, you can hide the project URL in the Tella settings.</string>
     <string name="Show_Project_Url_Sheet_Hide_Url">Hide URL</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Show URL</string>
-    <string name="action_go_to_settings">go to settings</string>
     <string name="Show_Project_Url_Sheet_Description_Warning">WARNING: This setting is permanent. To change it, you will have to delete this Connection and start over.</string>
     <string name="qr_code_sender_show_instruction">Step 1: Show this QR code for the recipient to scan</string>
     <string name="qr_code_recipient_show_instruction">Step 2: Show this QR code for the sender to scan</string>
-    <string name="scan_recipient_qr_code">Scan recipient QR code</string>
     <string name="continue_to_step_2">Continue to step 2</string>
     <string name="qr_code_scan_sender_instruction">Step 1: Scan the sender’s QR code</string>
     <string name="connection_failed">Connection failed</string>
