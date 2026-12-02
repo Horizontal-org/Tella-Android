@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">У вас ще немає файлів у Tella. Натисніть кнопку «+» нижче, щоб імпортувати свій перший файл, або перейдіть до Камери чи Мікрофона, щоб створити його. Ви також можете створювати папки для впорядкування файлів.</string>
     <string name="Vault_Move_SheetDesc">Перемістити в іншу папку</string>
     <string name="Vault_Rename_SheetAction">Перейменувати</string>
-    <string name="Vault_Save_SheetAction">Зберегти</string>
     <string name="Vault_Delete_SheetAction">Видалити</string>
     <string name="Vault_Share_SheetAction">Поділитися</string>
     <string name="Vault_Upload_SheetAction">Завантажити</string>
@@ -44,15 +43,12 @@
     <string name="Vault_SortDateAsc_SheetAction">Спочатку нові</string>
     <string name="Vault_SortDateDesc_SheetAction">Спочатку старі</string>
     <string name="Vault_ManageFiles_SheetTitle">Керування файлами</string>
-    <string name="Vault_DeleteFile_SheetDesc">Після імпорту файлу в Tella оригінал буде видалено з вашого пристрою. Єдина копія залишиться лише в Tella.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">Зробити фото/відео</string>
     <string name="Vault_RecordAudio_SheetAction">Записати аудіо</string>
     <string name="Vault_Import_SheetAction">Імпортувати з пристрою</string>
     <string name="Vault_ImportDelete_SheetAction">Імпортувати та видалити оригінал</string>
-    <string name="Vault_CreateFolder_SheetTitle">Створити нову папку</string>
     <string name="Vault_MoveHere">перемістити сюди</string>
     <string name="Vault_ViewerOther_SheetDesc">Цей формат файлу неможливо відкрити в Tella. Бажаєте зберегти файл на пристрій, щоб відкрити його через іншу програму? Це може зробити вміст файлу доступним для інших.</string>
-    <string name="Vault_Export_SheetAction">Експортувати</string>
     <plurals name="Vault_Items">
         <item quantity="one">елемент</item>
         <item quantity="few">елементи</item>
@@ -77,5 +73,4 @@
     <string name="Vault_SaveToDevice_SheetTitle">Зберегти \"%1$s\" на пристрій?</string>
     <string name="Vault_SaveToDevice_SheetAction">ЗБЕРЕГТИ НА ПРИСТРІЙ</string>
     <string name="Vault_Folder_Empty_Msg">Ця папка порожня! Натисніть кнопку + нижче, щоб імпортувати файл або створити папку.</string>
-    <string name="Vault_SaveVerification_SheetAction">Інформація для перевірки</string>
 </resources>

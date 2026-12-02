@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">Tella 中还没有任何文件。点击下方的 + 按钮，导入您的第一个文件，或前往相机或麦克风创建文件，也可创建文件夹来整理您的文件。</string>
     <string name="Vault_Move_SheetDesc">移动到另一个文件夹</string>
     <string name="Vault_Rename_SheetAction">重命名</string>
-    <string name="Vault_Save_SheetAction">保存</string>
     <string name="Vault_Delete_SheetAction">删除</string>
     <string name="Vault_Share_SheetAction">分享</string>
     <string name="Vault_Upload_SheetAction">上传</string>
@@ -38,15 +37,12 @@
     <string name="Vault_SortDateAsc_SheetAction">从新到旧</string>
     <string name="Vault_SortDateDesc_SheetAction">从旧到新</string>
     <string name="Vault_ManageFiles_SheetTitle">管理文件</string>
-    <string name="Vault_DeleteFile_SheetDesc">文件导入 Tella 后，原始文件将从设备删除，仅在 Tella 中剩下唯一的副本。</string>
     <string name="Vault_TakePhotoVideo_SheetAction">拍摄照片/视频</string>
     <string name="Vault_RecordAudio_SheetAction">录制音频</string>
     <string name="Vault_Import_SheetAction">从设备导入</string>
     <string name="Vault_ImportDelete_SheetAction">导入并删除原始文件</string>
-    <string name="Vault_CreateFolder_SheetTitle">新建文件夹</string>
     <string name="Vault_MoveHere">移到这里</string>
     <string name="Vault_ViewerOther_SheetDesc">此文件格式无法在 Tella 中打开。是否将文件保存到设备，以便通过其他应用打开？这可能暴露文件内容。</string>
-    <string name="Vault_Export_SheetAction">导出</string>
     <plurals name="Vault_Items">
         <item quantity="other">个条目</item>
     </plurals>
@@ -65,5 +61,4 @@
     <string name="Vault_SaveToDevice_SheetTitle">将“%1$s”保存到设备？</string>
     <string name="Vault_SaveToDevice_SheetAction">保存到设备</string>
     <string name="Vault_Folder_Empty_Msg">此文件夹为空！点击下方的 + 按钮以导入文件或创建文件夹。</string>
-    <string name="Vault_SaveVerification_SheetAction">验证信息</string>
 </resources>

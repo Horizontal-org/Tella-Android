@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">Tap the \"+\" button below to import your first file, or go to the Camera or Recorder to create one. You can also create folders to keep your files organized.</string>
     <string name="Vault_Move_SheetDesc">Kaga laika nhtan (folder) de htawt sit u</string>
     <string name="Vault_Rename_SheetAction">Mying bai shamying u</string>
-    <string name="Vault_Save_SheetAction">Matsing bang da u</string>
     <string name="Vault_Delete_SheetAction">Shaprai hkau u</string>
     <string name="Vault_Share_SheetAction">Garan u</string>
     <string name="Vault_Upload_SheetAction">Lamang shagun jaw u</string>
@@ -38,15 +37,12 @@
     <string name="Vault_SortDateAsc_SheetAction">Ningnan dik htum kaw nna dingsa dik htum de</string>
     <string name="Vault_SortDateDesc_SheetAction">Dingsa dik htum kaw nna ningnan dik htum de</string>
     <string name="Vault_ManageFiles_SheetTitle">Lamang nhtan (file) ni hpe hparan lajang u</string>
-    <string name="Vault_DeleteFile_SheetDesc">Lamang nhtan (file) hpe Tella hta htawt la ngut ai hpang, madung lamang nhtan hpe na a jak kaw na shaprai kau na re. Ngam nga ai kanan hkrai sha Tella hta ngam taw ai kanan rai na re.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">Dat sumla/sumla hkrung dem u</string>
     <string name="Vault_RecordAudio_SheetAction">Nsen rim u</string>
     <string name="Vault_Import_SheetAction">Jak kaw na htawt la u</string>
     <string name="Vault_ImportDelete_SheetAction">Madung lamang nhtan hpe htawt la nna, shaprai kau u</string>
-    <string name="Vault_CreateFolder_SheetTitle">Laika nhtan (folder) ningnan langai hpe shalat shapraw u</string>
     <string name="Vault_MoveHere">Ndai kaw htawt sit u</string>
     <string name="Vault_ViewerOther_SheetDesc">This file format cannot be opened in Tella. Would you like to save the file to your device to open it through a different app? This may expose the content of the file.</string>
-    <string name="Vault_Export_SheetAction">Export</string>
     <plurals name="Vault_Items">
         <item quantity="one">item</item>
         <item quantity="other">items</item>
@@ -67,5 +63,4 @@
     <string name="Vault_SaveToDevice_SheetTitle">Save \"%1$s\" to device?</string>
     <string name="Vault_SaveToDevice_SheetAction">SAVE TO DEVICE</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">Jep shagrin ai lam hte seng ai shiga lami lamang ni</string>
 </resources>

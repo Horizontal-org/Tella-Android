@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">У вас пока нет файлов на вашем Tella. Нажмите кнопку «+» ниже, чтобы импортировать свой первый файл, или перейдите к камере или микрофону, чтобы создать его. Вы также можете создавать папки, чтобы ваши файлы были организованы.</string>
     <string name="Vault_Move_SheetDesc">Переместить в другую папку</string>
     <string name="Vault_Rename_SheetAction">Переименовать</string>
-    <string name="Vault_Save_SheetAction">Сохранить</string>
     <string name="Vault_Delete_SheetAction">Удалить</string>
     <string name="Vault_Share_SheetAction">Поделиться</string>
     <string name="Vault_Upload_SheetAction">Загрузить</string>
@@ -38,15 +37,12 @@
     <string name="Vault_SortDateAsc_SheetAction">От новейшего к старейшему</string>
     <string name="Vault_SortDateDesc_SheetAction">От старейшего к новейшему</string>
     <string name="Vault_ManageFiles_SheetTitle">Управление файлами</string>
-    <string name="Vault_DeleteFile_SheetDesc">После импорта файла в Tella оригинальный файл будет удален с вашего устройства. Останется только копия в Tella.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">Сделать фото/видео</string>
     <string name="Vault_RecordAudio_SheetAction">Запись аудио</string>
     <string name="Vault_Import_SheetAction">Импорт с устройства</string>
     <string name="Vault_ImportDelete_SheetAction">Импортировать и удалить исходный файл</string>
-    <string name="Vault_CreateFolder_SheetTitle">Создать новую папку</string>
     <string name="Vault_MoveHere">Перенести сюда</string>
     <string name="Vault_ViewerOther_SheetDesc">Этот формат файла не может быть открыт внутри Tella. Вы хотите экспортировать файл на свое устройство, чтобы открыть его через другое приложение? Это может привести к раскрытию содержимого файла.</string>
-    <string name="Vault_Export_SheetAction">Экспорт</string>
     <plurals name="Vault_Items">
         <item quantity="one">item</item>
     </plurals>
@@ -65,5 +61,4 @@
     <string name="Vault_SaveToDevice_SheetTitle">Save \"%1$s\" to device?</string>
     <string name="Vault_SaveToDevice_SheetAction">SAVE TO DEVICE</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">Метаданные</string>
 </resources>

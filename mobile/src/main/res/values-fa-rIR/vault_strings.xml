@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">هنوز هیچ فایلی در Tella ندارد. برای وارد کردن اولین فایل، روی دکمه «+» کلیک کنید، یا فایل موردنظر را با «دوربین» یا «میکروفون» ایجاد نمایید. همچنین، با ایجاد پوشه می‌توانید فایل‌ها را مرتب نگه دارید.</string>
     <string name="Vault_Move_SheetDesc">انتقال به پوشه دیگر</string>
     <string name="Vault_Rename_SheetAction">تغییر نام</string>
-    <string name="Vault_Save_SheetAction">ذخیره</string>
     <string name="Vault_Delete_SheetAction">حذف</string>
     <string name="Vault_Share_SheetAction">اشتراک‌گذاری</string>
     <string name="Vault_Upload_SheetAction">بارگذاری</string>
@@ -38,15 +37,12 @@
     <string name="Vault_SortDateAsc_SheetAction">از تازه‌ترین به قدیمی‌ترین</string>
     <string name="Vault_SortDateDesc_SheetAction">از قدیمی‌ترین به تازه‌ترین</string>
     <string name="Vault_ManageFiles_SheetTitle">مدیریت فایل‌ها</string>
-    <string name="Vault_DeleteFile_SheetDesc">پس از وارد کردن فایل به Tella، فایل اصلی از دستگاه شما حذف می‌شود. فقط رونوشت موجود در Tella باقی می‌ماند.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">گرفتن عکس/ویدئو</string>
     <string name="Vault_RecordAudio_SheetAction">ضبط صدا</string>
     <string name="Vault_Import_SheetAction">وارد کردن از دستگاه</string>
     <string name="Vault_ImportDelete_SheetAction">وارد کردن و حذف فایل اصلی</string>
-    <string name="Vault_CreateFolder_SheetTitle">ایجاد پوشه جدید</string>
     <string name="Vault_MoveHere">به اینجا منتقل کن</string>
     <string name="Vault_ViewerOther_SheetDesc">این قالب فایل را نمی‌توان در Tella باز کرد. آیا می‌خواهید فایل را به دستگاه خود منتقل کنید و آنجا با برنامه دیگری باز کنید؟ این کار ممکن است باعث افشای محتوای فایل شود.</string>
-    <string name="Vault_Export_SheetAction">انتقال</string>
     <plurals name="Vault_Items">
         <item quantity="one">item</item>
         <item quantity="other">items</item>
@@ -67,5 +63,4 @@
     <string name="Vault_SaveToDevice_SheetTitle">Save \"%1$s\" to device?</string>
     <string name="Vault_SaveToDevice_SheetAction">SAVE TO DEVICE</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">اطلاعات راستی‌آزمایی</string>
 </resources>

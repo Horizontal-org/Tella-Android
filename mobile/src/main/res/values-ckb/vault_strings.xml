@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">هێشتا هیچ فایلێکت لەسەر تێلا نییە. بۆ هاوردەکردنی یەکەم فایل، کرتە بکە لەسەر دوگمەی \"+\" لە خوارەوە، یان بۆ دروستکردنی فایلێک بڕۆ بۆ کامێرا یان مایکرۆفۆن. هەروەها دەتوانیت بۆ ڕێکخستن و ڕێکوپێکی فایلەکانت فۆڵدەر دروست بکەیت.</string>
     <string name="Vault_Move_SheetDesc">جووڵان بۆ فۆڵدەرێکی دیکە</string>
     <string name="Vault_Rename_SheetAction">ناوگۆڕین</string>
-    <string name="Vault_Save_SheetAction">پاشەکەوتکردن</string>
     <string name="Vault_Delete_SheetAction">سڕینەوە</string>
     <string name="Vault_Share_SheetAction">هاوبەشکردن</string>
     <string name="Vault_Upload_SheetAction">بارکردن</string>
@@ -38,15 +37,12 @@
     <string name="Vault_SortDateAsc_SheetAction">نوێترین تا کۆنترین</string>
     <string name="Vault_SortDateDesc_SheetAction">کۆنترین تا نوێترین</string>
     <string name="Vault_ManageFiles_SheetTitle">بەڕێوەبردنی فایلەکان</string>
-    <string name="Vault_DeleteFile_SheetDesc">دوای هاوردەکردنی فایلەکە بۆ تێلا، فایلە ڕەسەنەکە لە ئامێرەکەت دەسڕدرێتەوە. تاکە کۆپی کە دەمێنێتەوە، کۆپییەکەی ناو تێلا دەبێت.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">گرتنی وێنە/ڤیدیۆ</string>
     <string name="Vault_RecordAudio_SheetAction">تۆمارکردنی دەنگ</string>
     <string name="Vault_Import_SheetAction">هاوردەکردن لە ئامێرەوە</string>
     <string name="Vault_ImportDelete_SheetAction">هاوردەکردن و سڕینەوەی فایلە ڕەسەنەکە</string>
-    <string name="Vault_CreateFolder_SheetTitle">دروستکردنی فۆڵدەرێکی نوێ</string>
     <string name="Vault_MoveHere">جووڵان بۆ ئێرە</string>
     <string name="Vault_ViewerOther_SheetDesc">فۆرماتی ئەم فایلە لەناو تێلادا ناکرێتەوە. دەتەوێت فایلەکە هەناردە بکەیتە سەر ئامێرەکەت بۆ ئەوەی لە ڕێگەی ئەپێکی جیاوازەوە بیکەیتەوە؟ ئەمە لەوانەیە ناوەڕۆکی فایلەکە ئاشکرا بکات.</string>
-    <string name="Vault_Export_SheetAction">هەناردن</string>
     <plurals name="Vault_Items">
         <item quantity="one">item</item>
         <item quantity="other">items</item>
@@ -67,5 +63,4 @@
     <string name="Vault_SaveToDevice_SheetTitle">Save \"%1$s\" to device?</string>
     <string name="Vault_SaveToDevice_SheetAction">SAVE TO DEVICE</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">زانیارییەکانی سەلماندن</string>
 </resources>

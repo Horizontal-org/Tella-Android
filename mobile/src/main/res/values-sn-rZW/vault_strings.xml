@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">A ussati wa no chikwama pa Tella hako. Keta ba batani \'\'+\"\' bassi apo kuti uvhisse chikwama chako cho kutanga kana kuenda pa camera ka kuti mucrofoni kuti uvake chikwama unokwanissa kuvaka mukwama kuti swikwama swako swigaremo.</string>
     <string name="Vault_Move_SheetDesc">Kuendhessa ku mukwama umueni</string>
     <string name="Vault_Rename_SheetAction">Kunhoressa</string>
-    <string name="Vault_Save_SheetAction">Kuvhiga</string>
     <string name="Vault_Delete_SheetAction">Kulassa/Bvisa</string>
     <string name="Vault_Share_SheetAction">Kutumira</string>
     <string name="Vault_Upload_SheetAction">Kuthwala</string>
@@ -38,15 +37,12 @@
     <string name="Vault_SortDateAsc_SheetAction">Rispwa kuenda lo kare</string>
     <string name="Vault_SortDateDesc_SheetAction">Lo khare kuenda rispwa</string>
     <string name="Vault_ManageFiles_SheetTitle">Kuonerera swikwama</string>
-    <string name="Vault_DeleteFile_SheetDesc">Mushure mekutora faira kuisa muTella, faira rekutanga richabviswa mumudziyo wako. Kopi imwe chete ichasara ichava iri muTella.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">Kuvhissa mupikicha bi bassikopo</string>
     <string name="Vault_RecordAudio_SheetAction">Kutepa mazwi</string>
     <string name="Vault_Import_SheetAction">Kuvhissa ko pa foni</string>
     <string name="Vault_ImportDelete_SheetAction">Kuvhissa no kulassa chikwama cho kutanga</string>
-    <string name="Vault_CreateFolder_SheetTitle">Kuvhaka mugwama umueni</string>
     <string name="Vault_MoveHere">Kuvhissa apa</string>
     <string name="Vault_ViewerOther_SheetDesc">Mafomati efaira iri haagoni kuvhurwa mukati meTella. Unoda kutumira faira iri kunze kumudziyo wako kuti uivhure neapp yakasiyana here? Izvi zvinogona kufumura zviri mukati mefaira.</string>
-    <string name="Vault_Export_SheetAction">Kuendessa</string>
     <plurals name="Vault_Items">
         <item quantity="one">item</item>
         <item quantity="other">items</item>
@@ -67,5 +63,4 @@
     <string name="Vault_SaveToDevice_SheetTitle">Save \"%1$s\" to device?</string>
     <string name="Vault_SaveToDevice_SheetAction">SAVE TO DEVICE</string>
     <string name="Vault_Folder_Empty_Msg">This folder is empty! Tap the + button below to import a file or create a folder.</string>
-    <string name="Vault_SaveVerification_SheetAction">Mashoko ho khonessessa</string>
 </resources>

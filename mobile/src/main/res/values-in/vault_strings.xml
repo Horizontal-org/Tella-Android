@@ -14,7 +14,6 @@
     <string name="Vault_Empty_Msg">Anda belum memiliki berkas di Tella Anda. Klik tombol \"+\" di bawah untuk mengimpor berkas pertama Anda, atau buka Kamera atau Mikrofon untuk membuatnya. Anda juga bisa membuat folder untuk membuat berkas Anda teratur.</string>
     <string name="Vault_Move_SheetDesc">Pindahkan ke folder lain</string>
     <string name="Vault_Rename_SheetAction">Ubah nama</string>
-    <string name="Vault_Save_SheetAction">Simpan</string>
     <string name="Vault_Delete_SheetAction">Hapus</string>
     <string name="Vault_Share_SheetAction">Bagikan</string>
     <string name="Vault_Upload_SheetAction">Unggah</string>
@@ -32,15 +31,12 @@
     <string name="Vault_SortDateAsc_SheetAction">Baru ke lama</string>
     <string name="Vault_SortDateDesc_SheetAction">Lama ke baru</string>
     <string name="Vault_ManageFiles_SheetTitle">Kelola berkas</string>
-    <string name="Vault_DeleteFile_SheetDesc">Setelah mengimpor berkas ke Tella, berkas aslinya akan dihapus dari perangkat Anda. Salinan yang tersisa hanya yang berada di Tella.</string>
     <string name="Vault_TakePhotoVideo_SheetAction">Ambil foto/video</string>
     <string name="Vault_RecordAudio_SheetAction">Rekam audio</string>
     <string name="Vault_Import_SheetAction">Impor dari perangkat</string>
     <string name="Vault_ImportDelete_SheetAction">Impor dan hapus berkas asli</string>
-    <string name="Vault_CreateFolder_SheetTitle">Buat folder baru</string>
     <string name="Vault_MoveHere">pindahkan ke sini</string>
     <string name="Vault_ViewerOther_SheetDesc">Format berkas ini tidak bisa dibuka di dalam Tella. Apakah Anda ingin mengekspornya ke perangkat Anda agar bisa dibuka di aplikasi lain? Hal ini bisa mengekspos isi dari berkas tersebut.</string>
-    <string name="Vault_Export_SheetAction">Mengekspor</string>
     <plurals name="Vault_Items">
         <item quantity="other">items</item>
     </plurals>
@@ -65,5 +61,4 @@
     <plurals name="Vault_deleteFile_SheetDesc">
         <item quantity="other">The selected file will be permanently delated from Tella.</item>
     </plurals>
-    <string name="Vault_SaveVerification_SheetAction">Informasi verifikasi</string>
 </resources>
