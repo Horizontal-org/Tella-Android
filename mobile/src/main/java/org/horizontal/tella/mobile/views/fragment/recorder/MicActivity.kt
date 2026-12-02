@@ -35,7 +35,7 @@ import org.horizontal.tella.mobile.util.StringUtils
 import org.horizontal.tella.mobile.views.activity.MetadataActivity
 import org.horizontal.tella.mobile.views.activity.MainActivity
 import org.horizontal.tella.mobile.views.activity.camera.CameraActivity.Companion.VAULT_CURRENT_ROOT_PARENT
-import org.horizontal.tella.mobile.views.activity.viewer.toolBar
+import androidx.appcompat.widget.Toolbar
 import org.horizontal.tella.mobile.views.fragment.main_connexions.base.BUNDLE_REPORT_VAULT_FILE
 import org.horizontal.tella.mobile.views.fragment.peertopeer.senderflow.PREPARE_UPLOAD_ENTRY
 import org.horizontal.tella.mobile.views.fragment.vault.home.VAULT_FILTER
@@ -101,7 +101,7 @@ class MicActivity : MetadataActivity(),
         freeSpace = findViewById(R.id.free_space)
         redDot = findViewById(R.id.red_dot)
         recordingName = findViewById(R.id.rec_name)
-        toolBar = findViewById(R.id.toolbar)
+        val toolBar = findViewById<Toolbar>(R.id.toolbar)
 
         val isRootContext = currentRootParent.isNullOrEmpty() || currentRootParent == VaultDataSource.ROOT_UID
 

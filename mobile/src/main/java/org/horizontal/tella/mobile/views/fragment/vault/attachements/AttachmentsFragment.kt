@@ -27,10 +27,6 @@ import com.hzontal.tella_locking_ui.common.extensions.toggleVisibility
 import com.hzontal.tella_vault.VaultFile
 import com.hzontal.tella_vault.filter.FilterType
 import com.hzontal.tella_vault.filter.Sort
-import com.hzontal.utils.MediaFile.isAudioFileType
-import com.hzontal.utils.MediaFile.isImageFileType
-import com.hzontal.utils.MediaFile.isPDFFile
-import com.hzontal.utils.MediaFile.isVideoFileType
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.launch
 import org.horizontal.tella.mobile.MyApplication
@@ -53,15 +49,9 @@ import org.horizontal.tella.mobile.util.setMargins
 import org.horizontal.tella.mobile.views.activity.MainActivity
 import org.horizontal.tella.mobile.views.activity.camera.CameraActivity
 import org.horizontal.tella.mobile.views.activity.camera.CameraActivity.Companion.VAULT_CURRENT_ROOT_PARENT
-import org.horizontal.tella.mobile.views.activity.viewer.AudioPlayActivity
-import org.horizontal.tella.mobile.views.activity.viewer.AudioPlayActivity.Companion.PLAY_MEDIA_FILE_ID_KEY
-import org.horizontal.tella.mobile.views.activity.viewer.PDFReaderActivity
-import org.horizontal.tella.mobile.views.activity.viewer.PDFReaderActivity.Companion.VIEW_PDF
-import org.horizontal.tella.mobile.views.activity.viewer.PhotoViewerActivity
-import org.horizontal.tella.mobile.views.activity.viewer.PhotoViewerActivity.Companion.CURRENT_EDIT_PARENT
-import org.horizontal.tella.mobile.views.activity.viewer.PhotoViewerActivity.Companion.VIEW_PHOTO
-import org.horizontal.tella.mobile.views.activity.viewer.VideoViewerActivity
-import org.horizontal.tella.mobile.views.activity.viewer.VideoViewerActivity.Companion.VIEW_VIDEO
+import org.horizontal.tella.mobile.views.activity.viewer.pager.MediaPagerActivity
+import org.horizontal.tella.mobile.views.activity.viewer.pager.ViewerConfig
+import org.horizontal.tella.mobile.views.activity.viewer.pager.ViewerSource
 import org.horizontal.tella.mobile.views.activity.viewer.VaultActionsHelper
 import org.horizontal.tella.mobile.views.base_ui.BaseBindingFragment
 import org.horizontal.tella.mobile.views.fragment.recorder.MicActivity
@@ -254,8 +244,9 @@ class AttachmentsFragment :
 
     private fun initSorting() {
         sort = Sort()
-        sort.type = Sort.Type.NAME
-        sort.direction = Sort.Direction.ASC
+        sort.type = Sort.Type.DATE
+        sort.direction = Sort.Direction.DESC
+        binding.filterNameTv.text = getString(R.string.Vault_SortDateAsc_SheetAction)
     }
 
     private fun initViewType() {
@@ -555,48 +546,14 @@ class AttachmentsFragment :
     }
 
     private fun handleFile(vaultFile: VaultFile) {
-        vaultFile.mimeType?.let {
-            when {
-                isImageFileType(it) -> openActivity<PhotoViewerActivity>(VIEW_PHOTO, vaultFile)
-                isAudioFileType(it) -> openActivity<AudioPlayActivity>(vaultFile.id)
-                isVideoFileType(it) -> openActivity<VideoViewerActivity>(VIEW_VIDEO, vaultFile)
-                isPDFFile(vaultFile.name, it) -> openActivity<PDFReaderActivity>(
-                    VIEW_PDF, vaultFile
-                )
-
-                else -> showBottomSheet(vaultFile)
-            }
-        }
-    }
-
-    private inline fun <reified T : Activity> openActivity(fileId: String) {
-        val intent = Intent(baseActivity, T::class.java).apply {
-            putExtra(PLAY_MEDIA_FILE_ID_KEY, fileId)
-        }
-        startActivity(intent)
-    }
-
-    private inline fun <reified T : Activity> openActivity(
-        VIEW_TYPE: String, vaultFile: VaultFile, currentParent: String? = null
-    ) {
-        val intent = Intent(baseActivity, T::class.java).apply {
-            putExtra(VIEW_TYPE, vaultFile)
-            putExtra(CURRENT_EDIT_PARENT, currentRootID)
-        }
-        startActivity(intent)
-    }
-
-    private fun showBottomSheet(vaultFile: VaultFile) {
-        BottomSheetUtils.showStandardSheet(
-            baseActivity.supportFragmentManager,
-            baseActivity.getString(R.string.Vault_SaveToDevice_SheetTitle, vaultFile.name),
-            baseActivity.getString(R.string.Vault_ViewerOther_SheetDesc),
-            baseActivity.getString(R.string.Vault_SaveToDevice_SheetAction),
-            baseActivity.getString(R.string.action_cancel),
-            onConfirmClick = {
-                this.vaultFile = vaultFile
-                performFileSearch(false, vaultFile)
-            })
+        startActivity(
+            MediaPagerActivity.intent(
+                baseActivity,
+                ViewerSource.VaultFolder(currentRootID, filterType, sort.type, sort.direction),
+                ViewerConfig(editParentId = currentRootID),
+                vaultFile.id
+            )
+        )
     }
 
 
@@ -1143,7 +1100,19 @@ class AttachmentsFragment :
             getString(R.string.Vault_SortNameDesc_SheetAction),
             getString(R.string.Vault_SortDateDesc_SheetAction),
             getString(R.string.Vault_SortDateAsc_SheetAction),
-            sort = createVaultSortActions()
+            sort = createVaultSortActions(),
+            selectedItem = when (sort.type) {
+                Sort.Type.DATE -> if (sort.direction == Sort.Direction.DESC) {
+                    R.id.radioBtnDESC
+                } else {
+                    R.id.radioBtnASC
+                }
+                Sort.Type.NAME -> if (sort.direction == Sort.Direction.ASC) {
+                    R.id.radioBtnNameAZ
+                } else {
+                    R.id.radioBtnNameZA
+                }
+            }
         )
     }
 

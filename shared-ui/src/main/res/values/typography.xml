@@ -42,6 +42,16 @@
         <item name="android:textSize">12sp</item>
     </style>
 
+    <style name="TextAppearance.Tella.Body2.Bold">
+        <item name="android:fontFamily">@font/open_sans_bold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="TextAppearance.Tella.Body2.SemiBold">
+        <item name="android:fontFamily">@font/open_sans_semibold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
     <style name="TextAppearance.Tella.Body2.Italic">
         <item name="android:fontFamily">@font/open_sans_italic</item>
     </style>
@@ -74,6 +84,18 @@
         <item name="android:textSize">16sp</item>
     </style>
 
+    <style name="TextAppearance.Tella.CameraTab">
+        <item name="android:fontFamily">@font/open_sans_semibold</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="TextAppearance.Tella.AppBarM">
+        <item name="android:fontFamily">@font/open_sans_semibold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:letterSpacing">0.0278</item>
+        <item name="android:textColor">@color/wa_white</item>
+    </style>
+
     <!-- endregion -->
 
     <!-- region Widget styles -->
@@ -83,6 +105,11 @@
     <style name="Typography.Heading1">
         <item name="android:textAppearance">@style/TextAppearance.Tella.Heading1</item>
         <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="Typography.AppBarM">
+        <item name="android:textAppearance">@style/TextAppearance.Tella.AppBarM</item>
+        <item name="android:letterSpacing">0.0278</item>
     </style>
 
     <style name="Typography.Heading2">
@@ -111,6 +138,14 @@
 
     <style name="Typography.Body2">
         <item name="android:textAppearance">@style/TextAppearance.Tella.Body2</item>
+    </style>
+
+    <style name="Typography.Body2.Bold">
+        <item name="android:textAppearance">@style/TextAppearance.Tella.Body2.Bold</item>
+    </style>
+
+    <style name="Typography.Body2.SemiBold">
+        <item name="android:textAppearance">@style/TextAppearance.Tella.Body2.SemiBold</item>
     </style>
 
     <style name="Typography.Body2.Italic">
@@ -142,6 +177,10 @@
 
     <style name="Typography.Link1">
         <item name="android:textAppearance">@style/TextAppearance.Tella.Link1</item>
+    </style>
+
+    <style name="Typography.CameraTab">
+        <item name="android:textAppearance">@style/TextAppearance.Tella.CameraTab</item>
     </style>
 
     <!-- endregion -->

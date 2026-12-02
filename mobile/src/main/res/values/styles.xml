@@ -81,6 +81,16 @@
         <!-- <item name="colorAccent">@color/wa_white</item> -->
     </style>
 
+    <style name="MediaPagerTheme" parent="PhotoViewerTheme.NoActionBar">
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@color/wa_black</item>
+    </style>
+
+    <style name="MediaPagerWindowOverlay" parent="">
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@color/wa_black</item>
+    </style>
+
     <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
         <item name="android:fontFamily">@font/open_sans</item>
     </style>

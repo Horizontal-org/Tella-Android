@@ -54,6 +54,7 @@ class VideoViewerActivity : BaseLockActivity(), StyledPlayerView.ControllerVisib
     private var progressDialog: ProgressDialog? = null
     private var isInfoShown = false
     private val viewModel: SharedMediaFileViewModel by viewModels()
+    private lateinit var exportController: ViewerExportController
 
     companion object {
         const val VIEW_VIDEO = "vv"
@@ -69,7 +70,7 @@ class VideoViewerActivity : BaseLockActivity(), StyledPlayerView.ControllerVisib
         overridePendingTransition(R.anim.slide_in_start, R.anim.fade_out)
         setContentView(binding.root)
         actionsDisabled = intent.hasExtra(NO_ACTIONS)
-        initContracts()
+        exportController = initContracts(viewModel)
         setupToolbar()
         shouldAutoPlay = true
         clearResumePosition()
@@ -345,7 +346,8 @@ class VideoViewerActivity : BaseLockActivity(), StyledPlayerView.ControllerVisib
                             isInfoShown = true
                             onVisibilityChanged(View.VISIBLE)
                         },
-                        toolbar = toolbar
+                        toolbar = toolbar,
+                        exportController = exportController
                     )
                 }
                 false
@@ -392,7 +394,7 @@ class VideoViewerActivity : BaseLockActivity(), StyledPlayerView.ControllerVisib
         super.onBackPressed()
         if (isInfoShown) {
             toolbar.menu.findItem(R.id.menu_item_more).isVisible = true
-            if (withMetadata){
+            if (vaultFile?.metadata != null) {
                 toolbar.menu.findItem(R.id.menu_item_metadata).isVisible = true
             }
             toolbar.title = vaultFile?.name

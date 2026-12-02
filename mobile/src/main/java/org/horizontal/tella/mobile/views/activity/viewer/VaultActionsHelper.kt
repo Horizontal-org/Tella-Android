@@ -1,11 +1,8 @@
 package org.horizontal.tella.mobile.views.activity.viewer
 
-import android.Manifest
 import android.content.Context
 import android.content.Intent
-import android.os.Handler
 import android.view.View
-import androidx.activity.result.ActivityResultLauncher
 import androidx.appcompat.widget.Toolbar
 import androidx.fragment.app.FragmentManager
 import com.hzontal.tella_vault.Metadata
@@ -13,24 +10,15 @@ import com.hzontal.tella_vault.VaultFile
 import org.horizontal.tella.mobile.R
 import org.horizontal.tella.mobile.media.MediaFileHandler
 import org.horizontal.tella.mobile.views.activity.MetadataViewerActivity
-import org.horizontal.tella.mobile.views.activity.viewer.PermissionsActionsHelper.hasStoragePermissions
-import org.horizontal.tella.mobile.views.activity.viewer.PermissionsActionsHelper.requestStoragePermissions
 import org.horizontal.tella.mobile.views.base_ui.BaseActivity
 import org.horizontal.tella.mobile.views.fragment.vault.attachements.helpers.AttachmentsSheetHelper
 import org.horizontal.tella.mobile.views.fragment.vault.edit.VaultEditFragment
 import org.horizontal.tella.mobile.views.fragment.vault.info.VaultInfoFragment
+import org.hzontal.shared_ui.appbar.ToolbarComponent
 import org.hzontal.shared_ui.bottomsheet.BottomSheetUtils
 import org.hzontal.shared_ui.bottomsheet.VaultSheetUtils
 import org.hzontal.shared_ui.bottomsheet.VaultSheetUtils.showVaultActionsSheet
 import org.hzontal.shared_ui.utils.DialogUtils
-import permissions.dispatcher.NeedsPermission
-
-var withMetadata = false
-lateinit var filePicker: ActivityResultLauncher<Intent>
-lateinit var requestPermission: ActivityResultLauncher<Intent>
-lateinit var chosenVaultFile: VaultFile
-lateinit var sharedViewModel: SharedMediaFileViewModel
-lateinit var toolBar: Toolbar
 
 /**
  * Helper object for handling Vault actions
@@ -53,12 +41,10 @@ object VaultActionsHelper {
         viewModel: SharedMediaFileViewModel,
         unitFunction: () -> Unit,
         toolbar: Toolbar,
+        exportController: ViewerExportController,
         parentId: String? = null
     ) {
 
-        chosenVaultFile = vaultFile
-        sharedViewModel = viewModel
-        toolBar = toolbar
 
         // Create an instance of the VaultSheetUtils.IVaultActions interface to handle Vault actions
         val vaultActions = object : VaultSheetUtils.IVaultActions {
@@ -76,7 +62,7 @@ object VaultActionsHelper {
              */
             override fun share() {
                 this@showVaultActionsDialog.maybeChangeTemporaryTimeout {
-                    shareMediaFile()
+                    shareMediaFile(vaultFile)
                 }
             }
 
@@ -95,9 +81,9 @@ object VaultActionsHelper {
                     getString(R.string.Vault_RenameFile_SheetTitle),
                     getString(R.string.action_cancel),
                     getString(R.string.action_ok), this@showVaultActionsDialog,
-                    chosenVaultFile.name
+                    vaultFile.name
                 ) { name: String? ->
-                    name?.let { viewModel.run { renameVaultFile(chosenVaultFile.id, it) } }
+                    name?.let { viewModel.run { renameVaultFile(vaultFile.id, it) } }
                 }
 
             }
@@ -115,7 +101,7 @@ object VaultActionsHelper {
                     object : BottomSheetUtils.ActionConfirmed {
                         override fun accept(isConfirmed: Boolean) {
                             if (isConfirmed) {
-                                exportMediaFile()
+                                exportController.export(vaultFile)
                             }
                         }
                     }
@@ -127,10 +113,11 @@ object VaultActionsHelper {
              */
             override fun info() {
                 unitFunction()
-                toolBar.title = getString(R.string.Vault_FileInfo)
-                toolBar.menu.findItem(R.id.menu_item_more).isVisible = false
-                toolBar.menu.findItem(R.id.menu_item_metadata).isVisible = false
-                toolBar.menu.findItem(R.id.menu_item_edit)?.isVisible = false
+                val infoTitle = getString(R.string.Vault_FileInfo)
+                if (toolbar is ToolbarComponent) toolbar.setStartTextTitle(infoTitle) else toolbar.title = infoTitle
+                toolbar.menu.findItem(R.id.menu_item_more).isVisible = false
+                toolbar.menu.findItem(R.id.menu_item_metadata).isVisible = false
+                toolbar.menu.findItem(R.id.menu_item_edit)?.isVisible = false
                 invalidateOptionsMenu()
                 addFragment(
                     vaultFile.let { VaultInfoFragment.newInstance(it, false) },
@@ -143,7 +130,7 @@ object VaultActionsHelper {
              */
             override fun edit() {
                 unitFunction()
-                toolBar.visibility = View.GONE
+                toolbar.visibility = View.GONE
                 addFragment(
                     vaultFile.let { VaultEditFragment.newInstance(it, false) },
                     R.id.container
@@ -163,7 +150,7 @@ object VaultActionsHelper {
                     object : BottomSheetUtils.ActionConfirmed {
                         override fun accept(isConfirmed: Boolean) {
                             if (isConfirmed) {
-                                vaultFile.let { sharedViewModel.confirmDeleteMediaFile(it) }
+                                vaultFile.let { viewModel.confirmDeleteMediaFile(it) }
                             }
                         }
                     }
@@ -171,14 +158,14 @@ object VaultActionsHelper {
             }
 
             override fun showVerificationInformation() {
-                openVerificationInformation(this@showVaultActionsDialog, chosenVaultFile, parentId)
+                openVerificationInformation(this@showVaultActionsDialog, vaultFile, parentId)
             }
 
         }
         // Show the Vault actions dialog with available actions for the given VaultFile
         showVaultActionsSheet(
             supportFragmentManager,
-            chosenVaultFile.name,
+            vaultFile.name,
             getString(R.string.Vault_Upload_SheetAction),
             getString(R.string.Vault_Share_SheetAction),
             getString(R.string.Vault_Move_SheetDesc),
@@ -191,7 +178,7 @@ object VaultActionsHelper {
             isMultipleFiles = false,
             isUploadVisible = false,
             isMoveVisible = false,
-            isVerificationInfoVisible = chosenVaultFile.metadata != null,
+            isVerificationInfoVisible = vaultFile.metadata != null,
             verificationInfoLabel = getString(R.string.verification_info_app_bar),
             action = vaultActions
         )
@@ -243,84 +230,11 @@ object VaultActionsHelper {
         )
     }
 
-    fun BaseActivity.shareMediaFile() {
-        if (chosenVaultFile.metadata != null) {
-            AttachmentsSheetHelper.showShareFileWithMetadataDialog(chosenVaultFile, this)
+    private fun BaseActivity.shareMediaFile(vaultFile: VaultFile) {
+        if (vaultFile.metadata != null) {
+            AttachmentsSheetHelper.showShareFileWithMetadataDialog(vaultFile, this)
         } else {
-            startShareActivity(false)
+            MediaFileHandler.startShareActivity(this, vaultFile, false)
         }
     }
-
-    private fun BaseActivity.startShareActivity(
-        includeMetadata: Boolean
-    ) {
-        if (chosenVaultFile == null) {
-            return
-        }
-        MediaFileHandler.startShareActivity(this, chosenVaultFile, includeMetadata)
-    }
-
-
-    internal fun BaseActivity.showExportWithMetadataDialog() {
-        Handler().post {
-            AttachmentsSheetHelper.showIncludeVerificationDialog(
-                supportFragmentManager,
-                this
-            ) { includeMetadata ->
-                withMetadata = includeMetadata
-                this@showExportWithMetadataDialog.maybeChangeTemporaryTimeout {
-                    performFileSearch(
-                        chosenVaultFile, withMetadata,
-                        sharedViewModel, filePicker, requestPermission
-                    )
-                }
-            }
-        }
-    }
-
-    @NeedsPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE)
-    fun BaseActivity.exportMediaFile() {
-        if (chosenVaultFile.metadata != null) {
-            // File has metadata → ask the user what they want to export
-            showExportWithMetadataDialog()
-        } else {
-            // No metadata → always export only media
-            withMetadata = false
-            maybeChangeTemporaryTimeout {
-                performFileSearch(
-                    chosenVaultFile,
-                    withMetadata,
-                    sharedViewModel,
-                    filePicker,
-                    requestPermission
-                )
-            }
-        }
-    }
-
-
-    // File search logic here
-    fun BaseActivity.performFileSearch(
-        vaultFile: VaultFile?,
-        withMetadata: Boolean,
-        viewModel: SharedMediaFileViewModel,
-        filePickerLauncher: ActivityResultLauncher<Intent>,
-        requestPermissionLauncher: ActivityResultLauncher<Intent>
-    ) {
-        if (hasStoragePermissions(this)) {
-            val intent = Intent(Intent.ACTION_OPEN_DOCUMENT_TREE).apply {
-                addFlags(
-                    Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION or
-                            Intent.FLAG_GRANT_WRITE_URI_PERMISSION or
-                            Intent.FLAG_GRANT_READ_URI_PERMISSION
-                )
-            }
-            filePickerLauncher.launch(intent)
-        } else {
-            // This will only be triggered on < Android 10
-            requestStoragePermissions(requestPermissionLauncher)
-        }
-    }
-
-
 }

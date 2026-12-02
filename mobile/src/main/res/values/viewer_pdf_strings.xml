@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="viewer_pdf_preview_too_large">This PDF is too large to preview. The maximum size is 32 MB.</string>
+    <string name="viewer_pdf_open_legacy">Tap to open this PDF.</string>
+</resources>
