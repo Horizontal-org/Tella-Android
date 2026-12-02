@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">Намалюйце шаблон разблакоўкі</string>
     <string name="UnlockPattern_DrawToUnlock">Draw pattern to unlock Tella</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">Цяпер гэта ваш узор каб разблакаваць Тэлу</string>
-    <string name="LockPatternSet_Pattern_Recorded">Узор запісана</string>
     <string name="UnlockPattern_PatternTooShort">Падключэнне да сервераў%dкропкі,калі ласка, перамалюйце</string>
-    <string name="LockPatternSet_RecordingPattern">Адпусціце палец, калі скончыце</string>
     <string name="LockPatternSet_Action_Redraw">Перамаляваць</string>
     <string name="LockPatternConfirm_Message_WrongPattern">Няправільны ўзор. Калі ласка, паспрабуйце яшчэ раз</string>
     <string name="LockPatternSet_Message_PatternStarted">Узору пачата</string>

@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">شێوازێکی کردنەوە قفڵ بکێشەوە</string>
     <string name="UnlockPattern_DrawToUnlock">شێوازێک بکێشەوە بۆ کردنەوەی قفڵی تێلا</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">شێوازی نوێی کردنەوەی قفڵەکەت</string>
-    <string name="LockPatternSet_Pattern_Recorded">شێوازی تۆمارکراوە</string>
     <string name="UnlockPattern_PatternTooShort">بە بەستنەوەی لانیکەم شەش خاڵ شێوازەکەت بکێشەوە</string>
-    <string name="LockPatternSet_RecordingPattern">کاتێک تەواو بوو پەنجەت ئازاد بکە</string>
     <string name="LockPatternSet_Action_Redraw">پاککردنەوە</string>
     <string name="LockPatternConfirm_Message_WrongPattern">شێوازەکەت هەڵەیە، تکایە دووبارە هەوڵ بدەرەوە</string>
     <string name="LockPatternSet_Message_PatternStarted">شێواز دەستی پێکرد</string>

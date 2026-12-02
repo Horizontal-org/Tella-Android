@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">الگوی باز کردن قفل را رسم کنید</string>
     <string name="UnlockPattern_DrawToUnlock">برای باز کردن قفل Tella، الگو را رسم کنید</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">الگوی جدید باز کردن قفل</string>
-    <string name="LockPatternSet_Pattern_Recorded">الگو ثبت شد</string>
     <string name="UnlockPattern_PatternTooShort">الگو را با وصل کردن حداقل شش نقطه به هم رسم کنید</string>
-    <string name="LockPatternSet_RecordingPattern">در پایان کار، انگشت را از صفحه جدا کنید</string>
     <string name="LockPatternSet_Action_Redraw">پاک‌سازی</string>
     <string name="LockPatternConfirm_Message_WrongPattern">الگوی وارد شده نادرست است، دوباره امتحان کنید</string>
     <string name="LockPatternSet_Message_PatternStarted">الگو آغاز شد</string>

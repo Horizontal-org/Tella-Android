@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">একটি আনলক প্যাটার্ন আঁকুন</string>
     <string name="UnlockPattern_DrawToUnlock">Tella আনলক করতে প্যাটার্ন আঁকুন</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">আপনার নতুন আনলক প্যাটার্ন</string>
-    <string name="LockPatternSet_Pattern_Recorded">প্যাটার্ন রেকর্ড করা হয়েছে</string>
     <string name="UnlockPattern_PatternTooShort">অন্তত ছয়টি বিন্দু সংযোগ করে আপনার প্যাটার্ন আঁকুন</string>
-    <string name="LockPatternSet_RecordingPattern">হয়ে গেলে আঙুল ছেড়ে দিন</string>
     <string name="LockPatternSet_Action_Redraw">পরিষ্কার</string>
     <string name="LockPatternConfirm_Message_WrongPattern">ভুল প্যাটার্ন, অনুগ্রহ করে আবার চেষ্টা করুন</string>
     <string name="LockPatternSet_Message_PatternStarted">প্যাটার্ন শুরু হয়েছে</string>

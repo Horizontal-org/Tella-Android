@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">Dibujar un patrón de desbloqueo</string>
     <string name="UnlockPattern_DrawToUnlock">Dibuja el patrón para desbloquear a Tella</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">Tu nuevo patrón de desbloqueo</string>
-    <string name="LockPatternSet_Pattern_Recorded">Patrón registrado</string>
     <string name="UnlockPattern_PatternTooShort">Dibuja tu patrón conectando al menos seis puntos</string>
-    <string name="LockPatternSet_RecordingPattern">Suelta el dedo cuando termines</string>
     <string name="LockPatternSet_Action_Redraw">Borrar</string>
     <string name="LockPatternConfirm_Message_WrongPattern">Patrón incorrecto, por favor inténtalo de nuevo</string>
     <string name="LockPatternSet_Message_PatternStarted">Patrón iniciado</string>

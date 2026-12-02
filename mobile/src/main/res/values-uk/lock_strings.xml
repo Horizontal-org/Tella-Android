@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">Намалюйте графічний ключ</string>
     <string name="UnlockPattern_DrawToUnlock">Намалюйте ключ, щоб розблокувати Tella</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">Ваш новий графічний ключ</string>
-    <string name="LockPatternSet_Pattern_Recorded">Ключ записано</string>
     <string name="UnlockPattern_PatternTooShort">Намалюйте ключ, з’єднавши щонайменше шість точок</string>
-    <string name="LockPatternSet_RecordingPattern">Відпустіть палець, коли завершите</string>
     <string name="LockPatternSet_Action_Redraw">Очистити</string>
     <string name="LockPatternConfirm_Message_WrongPattern">Неправильний ключ, спробуйте ще раз</string>
     <string name="LockPatternSet_Message_PatternStarted">Створення ключа розпочато</string>

@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">Drowa codi hako ho kuvhula</string>
     <string name="UnlockPattern_DrawToUnlock">Codi ho ku drowa ho kuvhula Tella</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">Codi hako ispwa hokuvhula bdiona</string>
-    <string name="LockPatternSet_Pattern_Recorded">Codi hako wavhigwa</string>
     <string name="UnlockPattern_PatternTooShort">Drowa codi hako inoguma mativi machanunarimwe</string>
-    <string name="LockPatternSet_RecordingPattern">Vissa chikunwe ukapedja</string>
     <string name="LockPatternSet_Action_Redraw">Ndiswona</string>
     <string name="LockPatternConfirm_Message_WrongPattern">Codi hakashata mbindaswe</string>
     <string name="LockPatternSet_Message_PatternStarted">Codi ha tagwa</string>

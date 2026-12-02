@@ -8,9 +8,7 @@
     <string name="LockPatternSet_Draw_Pattern">Dezenyara xifaniso xa kupfula</string>
     <string name="UnlockPattern_DrawToUnlock">Dezenyara xifaniso kuva upfula Tella</string>
     <string name="LockPatternConfirm_Pattern_Confirmed">Xifaniso xa wena leximpsha xa kupfula</string>
-    <string name="LockPatternSet_Pattern_Recorded">Xifaniso xi vekisiwile</string>
     <string name="UnlockPattern_PatternTooShort">Dezenyara xifaniso xa wena hi ku ligara 6 wa tiponto kumbe ku tlula</string>
-    <string name="LockPatternSet_RecordingPattern">Susa litiho loko uhetile</string>
     <string name="LockPatternSet_Action_Redraw">Tima</string>
     <string name="LockPatternConfirm_Message_WrongPattern">Xifaniso lexi hoxeke, tlhela usungula</string>
     <string name="LockPatternSet_Message_PatternStarted">Xifaniso xi sunguliwile</string>
