@@ -137,10 +137,10 @@ class AttachmentsFragment :
             } catch (e: SecurityException) {
                 // Some providers don't support persistable permission; continue with one-time export
             }
-            // Only export if we still have a file (fragment may have been recreated)
+            // Only export if we still have a file or selection (fragment may have been recreated)
             val fileToExport = vaultFile
-            if (fileToExport != null) {
-                val isMultiple = attachmentsAdapter.selectedMediaFiles.isNotEmpty()
+            val isMultiple = attachmentsAdapter.selectedMediaFiles.isNotEmpty()
+            if (isMultiple || fileToExport != null) {
                 exportVaultFiles(isMultipleFiles = isMultiple, vaultFile = fileToExport, path = uri)
             }
         }

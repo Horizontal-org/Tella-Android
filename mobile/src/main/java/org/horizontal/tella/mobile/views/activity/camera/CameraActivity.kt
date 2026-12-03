@@ -11,7 +11,6 @@ import android.hardware.camera2.CameraCharacteristics
 import android.hardware.camera2.CaptureRequest
 import android.hardware.camera2.CaptureResult
 import android.hardware.camera2.TotalCaptureResult
-import android.hardware.SensorManager
 import android.media.MediaActionSound
 import android.os.Build
 import android.os.Bundle
@@ -19,7 +18,6 @@ import android.transition.ChangeBounds
 import android.transition.TransitionManager
 import android.util.DisplayMetrics
 import android.util.Size
-import android.view.OrientationEventListener
 import android.view.Surface
 import android.view.View
 import android.view.WindowManager
@@ -116,7 +114,6 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
     private var intentMode: IntentMode? = null
     private var videoRecording = false
     private var progressDialog: ProgressDialog? = null
-    private var mOrientationEventListener: OrientationEventListener? = null
     private var capturedMediaFile: VaultFile? = null
     private var lastMediaFile: VaultFile? = null
     private var videoQualityDialog: AlertDialog? = null
@@ -271,10 +268,6 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
             onLastMediaFileError(throwable)
         }
 
-        viewModel.rotationUpdate.observe(this) { rotation ->
-            rotateViews(rotation)
-        }
-
         uploadViewModel.mediaFilesUploadScheduled.observe(this) {
             onMediaFilesUploadScheduled()
         }
@@ -291,7 +284,6 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
 
     override fun onResume() {
         super.onResume()
-        mOrientationEventListener?.enable()
         previewController.syncZoomSlider()
         viewModel.getLastMediaFile()
         if (ContextCompat.checkSelfPermission(
@@ -306,7 +298,6 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
     override fun onPause() {
         previewController.resetFocus()
         super.onPause()
-        mOrientationEventListener?.disable()
     }
 
     override fun onStop() {
@@ -353,6 +344,10 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
 
     private fun handleBackPressed() {
         if (hideCameraOptions()) return
+        exitCamera()
+    }
+
+    private fun exitCamera() {
         if (maybeStopVideoRecording()) return
         if (!Preferences.isAnonymousMode() && isAddingInProgress) {
             BottomSheetUtils.showConfirmSheet(
@@ -442,27 +437,8 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
     }
 
     private fun closeCamera() {
-        onBackPressedDispatcher.onBackPressed()
-    }
-
-    private fun rotateViews(rotation: Int) {
-        gridButton.rotateView(rotation)
-        switchButton.rotateView(rotation)
-        flashButton.rotateView(rotation)
-        durationView.rotateView(rotation)
-        captureButton.rotateView(rotation)
-        binding.menuGridButton.rotateView(rotation)
-        binding.menuFlashButton.rotateView(rotation)
-        listOf(
-            binding.flashPanelTitle,
-            binding.flashBackButton
-        ).forEach { it.animate().rotation(rotation.toFloat()).start() }
-        if (mode != CameraMode.PHOTO) {
-            resolutionButton.rotateView(rotation)
-        }
-        if (intentMode != IntentMode.COLLECT) {
-            previewView.animate().rotation(rotation.toFloat()).start()
-        }
+        hideCameraOptions()
+        exitCamera()
     }
 
     private fun onLastMediaFileSuccess(vaultFile: VaultFile) {
@@ -621,7 +597,6 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         }
         setupCameraGridButton()
         previewController.attach()
-        setOrientationListener()
         if (hasCameraPermissions(this)) {
             resumeCameraPreview()
         }
@@ -749,17 +724,6 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
             progressDialog!!.dismiss()
             progressDialog = null
         }
-    }
-
-    private fun setOrientationListener() {
-        mOrientationEventListener =
-            object : OrientationEventListener(this, SensorManager.SENSOR_DELAY_NORMAL) {
-                override fun onOrientationChanged(orientation: Int) {
-                    if (orientation != ORIENTATION_UNKNOWN) {
-                        viewModel.handleRotation(orientation)
-                    }
-                }
-            }
     }
 
     private fun setPhotoActive() {
@@ -979,16 +943,11 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
 
     private fun updateFlashOptionsSelection() {
         listOf(
-            Triple(binding.flashOffOption, binding.flashOffLabel, ImageCapture.FLASH_MODE_OFF),
-            Triple(binding.flashOnOption, binding.flashOnLabel, ImageCapture.FLASH_MODE_ON),
-            Triple(binding.flashAutoOption, binding.flashAutoLabel, ImageCapture.FLASH_MODE_AUTO)
-        ).forEach { (option, label, mode) ->
-            val isSelected = flashMode == mode
-            option.isSelected = isSelected
-            label.setTextAppearance(
-                if (isSelected) R.style.Typography_ButtonDetailBold
-                else R.style.Typography_ButtonDetailRegular
-            )
+            binding.flashOffOption to ImageCapture.FLASH_MODE_OFF,
+            binding.flashOnOption to ImageCapture.FLASH_MODE_ON,
+            binding.flashAutoOption to ImageCapture.FLASH_MODE_AUTO
+        ).forEach { (option, mode) ->
+            option.isSelected = flashMode == mode
         }
         binding.flashAutoOption.visibility =
             if (flashSupportsAuto) View.VISIBLE else View.GONE
@@ -1046,9 +1005,9 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
             } else {
                 when (photoAspectRatio) {
                     PhotoAspectRatio.THREE_FOUR -> threeFourSize to threeFourTop
-                    PhotoAspectRatio.NINE_SIXTEEN -> photoAspectRatio.sizeForWidth(rootWidth).let {
-                        it to binding.cameraModeBar.top - it.height
-                    }
+                    PhotoAspectRatio.NINE_SIXTEEN -> photoAspectRatio
+                        .fitInside(rootWidth, binding.cameraModeBar.top)
+                        .let { it to binding.cameraModeBar.top - it.height }
                     PhotoAspectRatio.ONE_ONE -> photoAspectRatio
                         .fitInside(threeFourSize.width, threeFourSize.height)
                         .let { it to threeFourTop + (threeFourSize.height - it.height) / 2 }
@@ -1127,6 +1086,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
 
     private fun takePhoto() {
         pendingCaptureAfterLocationCheck = PendingCapture.NONE
+        captureButton.animatePhotoCapture()
         playCameraSound(MediaActionSound.SHUTTER_CLICK)
         captureImage()
         divviupUtils.runPhotoTakenEvent()
@@ -1403,6 +1363,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
             ContextCompat.getMainExecutor(context),
             object : ImageCapture.OnImageSavedCallback {
                 override fun onImageSaved(outputFileResults: ImageCapture.OutputFileResults) {
+                    previewController.resetFocus()
                     outputFileResults.savedUri?.let { uri ->
                         contentResolver.openInputStream(uri)?.use { iStream ->
                             viewModel.addJpegPhoto(iStream.readBytes(), currentRootParent)
@@ -1411,6 +1372,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
                 }
 
                 override fun onError(exception: ImageCaptureException) {
+                    previewController.resetFocus()
                     Timber.e("Photo capture failed: ${exception.message}")
                     CrashReporterProvider.get().recordException(exception)
                 }
@@ -1441,6 +1403,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
             recording = pendingRecording.start(ContextCompat.getMainExecutor(context)) { event ->
                 when (event) {
                     is VideoRecordEvent.Finalize -> {
+                        previewController.resetFocus()
                         if (!event.hasError()) {
                             file?.takeIf { it.exists() && it.length() > 0L }
                                 ?.let { showConfirmVideoView(it) }

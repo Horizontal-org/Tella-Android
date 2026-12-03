@@ -8,6 +8,7 @@ import android.view.View
 import android.widget.SeekBar
 import androidx.camera.core.Camera
 import androidx.camera.core.FocusMeteringAction
+import androidx.camera.core.MeteringPoint
 import androidx.camera.view.PreviewView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.Lifecycle
@@ -31,7 +32,7 @@ class CameraPreviewController(
     private val mainExecutor = ContextCompat.getMainExecutor(previewView.context)
     private var focusRequestId = 0L
     private var isTapFocusActive = false
-    private val resetFocusRunnable = Runnable { resetFocus() }
+    private val hideFocusIndicatorRunnable = Runnable { clearFocusIndicator() }
 
     fun attach() {
         setupZoomSlider()
@@ -140,9 +141,7 @@ class CameraPreviewController(
         ) return
 
         val point = previewView.meteringPointFactory.createPoint(focusX, focusY)
-        val action = FocusMeteringAction.Builder(point, FocusMeteringAction.FLAG_AF)
-            .setAutoCancelDuration(TAP_FOCUS_DURATION_MS, TimeUnit.MILLISECONDS)
-            .build()
+        val action = createTapFocusAction(point)
         if (!camera.cameraInfo.isFocusMeteringSupported(action)) return
 
         clearFocusIndicator()
@@ -152,34 +151,40 @@ class CameraPreviewController(
             x = previewView.left + focusX - width / 2f
             y = previewView.top + focusY - height / 2f
             visibility = View.VISIBLE
-            postDelayed(resetFocusRunnable, TAP_FOCUS_DURATION_MS)
+            postDelayed(hideFocusIndicatorRunnable, FOCUS_INDICATOR_DURATION_MS)
         }
         val focusFuture = camera.cameraControl.startFocusAndMetering(action)
         focusFuture.addListener({
             if (requestId != focusRequestId) return@addListener
             try {
                 if (!focusFuture.get().isFocusSuccessful) {
-                    resetFocus()
+                    clearFocusIndicator()
                 }
             } catch (_: CancellationException) {
-                resetFocus()
+                clearFocusIndicator()
             } catch (e: ExecutionException) {
-                resetFocus()
+                clearFocusIndicator()
                 Timber.d(e, "Unable to focus camera")
             } catch (_: InterruptedException) {
                 Thread.currentThread().interrupt()
-                resetFocus()
+                clearFocusIndicator()
             }
         }, mainExecutor)
     }
 
     private fun clearFocusIndicator() {
         focusRequestId++
-        focusIndicator.removeCallbacks(resetFocusRunnable)
+        focusIndicator.removeCallbacks(hideFocusIndicatorRunnable)
         focusIndicator.visibility = View.INVISIBLE
     }
 
     private companion object {
-        const val TAP_FOCUS_DURATION_MS = 3_000L
+        const val FOCUS_INDICATOR_DURATION_MS = 3_000L
+        const val TAP_METERING_AUTO_CANCEL_SECONDS = 30L
+
+        fun createTapFocusAction(point: MeteringPoint): FocusMeteringAction =
+            FocusMeteringAction.Builder(point)
+                .setAutoCancelDuration(TAP_METERING_AUTO_CANCEL_SECONDS, TimeUnit.SECONDS)
+                .build()
     }
 }

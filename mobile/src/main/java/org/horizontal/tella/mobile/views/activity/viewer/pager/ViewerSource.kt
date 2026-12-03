@@ -26,16 +26,15 @@ sealed interface ViewerSource : Serializable {
 data class ViewerConfig(
     val actionsEnabled: Boolean = true,
     val includeFolders: Boolean = true,
-    val editParentId: String? = null
-) : Serializable
+    val editParentId: String? = null) : Serializable
 
-enum class ViewerPageKind(val supportsLandscape: Boolean) {
-    PHOTO(true),
-    VIDEO(true),
-    AUDIO(false),
-    PDF(false),
-    FOLDER(false),
-    UNSUPPORTED(false);
+enum class ViewerPageKind {
+    PHOTO,
+    VIDEO,
+    AUDIO,
+    PDF,
+    FOLDER,
+    UNSUPPORTED;
 
     companion object {
         fun of(file: VaultFile): ViewerPageKind {

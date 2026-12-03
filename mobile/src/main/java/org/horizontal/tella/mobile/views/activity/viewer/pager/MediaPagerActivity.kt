@@ -2,7 +2,6 @@ package org.horizontal.tella.mobile.views.activity.viewer.pager
 
 import android.content.Context
 import android.content.Intent
-import android.content.pm.ActivityInfo
 import android.graphics.Color
 import android.graphics.drawable.ColorDrawable
 import android.os.Bundle
@@ -74,7 +73,6 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
     private val hasOverlay: Boolean get() = supportFragmentManager.backStackEntryCount > 0
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        isManualOrientation = true
         window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
         val unlocked = MyApplication.getMainKeyHolder().exists()
         // Do not recreate viewer/edit fragments from saved state before unlocking.
@@ -273,11 +271,6 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
         binding.toolbar.menu.findItem(R.id.menu_item_more)?.isVisible = config.actionsEnabled
         binding.toolbar.menu.findItem(R.id.menu_item_metadata)?.isVisible = file.metadata != null
         binding.toolbar.menu.findItem(R.id.menu_item_edit)?.isVisible = kind == ViewerPageKind.PHOTO
-        requestedOrientation = if (kind.supportsLandscape) {
-            ActivityInfo.SCREEN_ORIENTATION_FULL_USER
-        } else {
-            ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
-        }
     }
 
     private fun currentFile(): VaultFile? = pagerViewModel.fileAt(binding.viewPager.currentItem)
@@ -375,10 +368,5 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
             binding.root.isVisible = MyApplication.getMainKeyHolder().exists()
         }
         super.onStart()
-    }
-
-    override fun finish() {
-        requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
-        super.finish()
     }
 }
