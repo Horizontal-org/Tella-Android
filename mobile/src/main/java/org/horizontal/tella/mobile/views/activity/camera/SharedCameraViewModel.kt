@@ -28,7 +28,6 @@ import javax.inject.Inject
 class SharedCameraViewModel @Inject constructor() : ViewModel() {
 
     private val disposables = CompositeDisposable()
-    private var currentRotation = 0
 
     // LiveData for UI updates
     private val _addingInProgress = SingleLiveEvent<Boolean>()
@@ -42,9 +41,6 @@ class SharedCameraViewModel @Inject constructor() : ViewModel() {
 
     private val _duplicateNameError = MutableLiveData<Boolean>()
     val duplicateNameError: LiveData<Boolean> = _duplicateNameError
-
-    private val _rotationUpdate = SingleLiveEvent<Int>()
-    val rotationUpdate: LiveData<Int> = _rotationUpdate
 
     private val _lastMediaFileSuccess = SingleLiveEvent<VaultFile>()
     val lastMediaFileSuccess: LiveData<VaultFile> = _lastMediaFileSuccess
@@ -155,32 +151,4 @@ class SharedCameraViewModel @Inject constructor() : ViewModel() {
                     { throwable -> _lastMediaFileError.postValue(throwable) })
         )
     }
-
-    fun handleRotation(orientation: Int) {
-        var degrees = 270
-
-        if (orientation < 45 || orientation > 315) {
-            degrees = 0
-        } else if (orientation < 135) {
-            degrees = 90
-        } else if (orientation < 225) {
-            degrees = 180
-        }
-
-        var rotation = (360 - degrees) % 360
-
-        if (rotation == 270) {
-            rotation = -90
-        }
-
-        if (currentRotation == rotation || rotation == 180 /*IGNORING THIS ANGLE*/) {
-            return
-        }
-
-        currentRotation = rotation
-
-        _rotationUpdate.postValue(rotation)
-    }
-
-
 }

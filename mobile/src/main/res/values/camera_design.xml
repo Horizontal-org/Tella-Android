@@ -13,39 +13,9 @@
     <color name="camera_recording_timer_red">#AB1013</color>
     <color name="camera_recording_stop_red">#FF4045</color>
 
-    <string name="camera_flash_title">Flash</string>
-    <string name="camera_grid_title">Grid</string>
-    <string name="camera_aspect_ratio_title">Aspect</string>
-    <string name="camera_aspect_ratio_settings">Choose photo aspect ratio</string>
-    <string name="camera_aspect_ratio_selected">Photo aspect ratio %1$s selected</string>
     <string name="camera_aspect_ratio_3_4" translatable="false">3:4</string>
     <string name="camera_aspect_ratio_9_16" translatable="false">9:16</string>
     <string name="camera_aspect_ratio_1_1" translatable="false">1:1</string>
-    <string name="camera_aspect_ratio_full">Full</string>
-    <string name="camera_flash_off">Off</string>
-    <string name="camera_flash_on">On</string>
-    <string name="camera_flash_auto">Auto</string>
-    <string name="camera_more_options">More camera options</string>
-    <string name="camera_flash_settings">Choose flash mode</string>
-    <string name="camera_back_to_more_options">Back to camera options</string>
-    <string name="camera_dismiss_options">Close camera options</string>
-    <string name="camera_flash_off_description">Flash off</string>
-    <string name="camera_flash_on_description">Flash on</string>
-    <string name="camera_flash_auto_description">Automatic flash</string>
-    <string name="camera_grid_on_feedback">GRID ON</string>
-    <string name="camera_grid_off_feedback">GRID OFF</string>
-    <string name="camera_flash_off_feedback">FLASH OFF</string>
-    <string name="camera_flash_on_feedback">FLASH ON</string>
-    <string name="camera_flash_auto_feedback">FLASH AUTO</string>
-    <string name="camera_error_unavailable">Unable to start the camera. Try opening it again.</string>
-    <string name="camera_error_capture">Unable to take the photo. Please try again.</string>
-    <string name="camera_error_recording">Unable to save the recording. Please try again.</string>
-    <string name="camera_error_control">Unable to apply this camera setting. Please try again.</string>
-    <string name="camera_stop_recording">Stop recording</string>
-    <string name="camera_recording">Recording</string>
-    <string name="camera_starting_recording">Starting recording</string>
-    <string name="camera_stopping_recording">Saving recording</string>
-    <string name="camera_take_photo_while_recording">Take photo while recording</string>
 
     <style name="CameraDesignToolbarButton">
         <item name="android:layout_width">48dp</item>
@@ -161,8 +131,11 @@
     </style>
 
     <style name="CameraDesignMode">
-        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">52dp</item>
+        <item name="android:minWidth">80dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
         <item name="android:background">@drawable/camera_mode_pill</item>
         <item name="android:gravity">center</item>
         <item name="android:orientation">horizontal</item>
@@ -171,7 +144,9 @@
     </style>
 
     <style name="CameraDesignModeText" parent="@style/Typography.Body2.SemiBold">
-        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:duplicateParentState">true</item>
         <item name="android:gravity">center</item>
