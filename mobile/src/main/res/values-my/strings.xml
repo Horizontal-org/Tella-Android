@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">ဒေါင်းလုဒ်လုပ်ပါ</string>
     <string name="settings_text_empty.field">ဤအကွက်သည် ဗလာမဖြစ်ရပါ။</string>
     <string name="home_toast_back.exit">အက်ပ်မှထွက်ရန် \"နောက်သို့\" ခလုတ်ကို ထပ်မံနှိပ်ပါ</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">ဆာဗာများစာရင်းကို ဖွင့်ရာတွင် အမှားအယွင်း ရှိခဲ့သည်။ ကျေးဇူးပြု၍ ထပ်မံစမ်းကြည့်ပါ</string>
     <string name="settings.docu_toast_fail.create.server">ဆာဗာဆက်တင်များကို ဖန်တီးရာတွင် အမှားအယွင်း ရှိခဲ့သည်။ ကျေးဇူးပြု၍ ထပ်မံစမ်းကြည့်ပါ</string>
     <string name="settings.docu_toast_fail.update.server">ဆာဗာဆက်တင်များကို အပ်ဒိတ်လုပ်ရာတွင် အမှားအယွင်းရှိခဲ့သည်။ ကျေးဇူးပြု၍ ထပ်စမ်းကြည့်ပါ</string>
     <string name="settings.docu_toast_fail.delete.server">ဆာဗာဆက်တင်များကို ဖျက်ရာတွင် အမှားအယွင်း ရှိနေသည်။ ကျေးဇူးပြု၍ ထပ်မံစမ်းကြည့်ပါ</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">ဆာဗာ URL</string>
     <string name="collect.sent_tab.title">ပေးပို့သည်</string>
     <string name="home_expl_cancel.quick.delete">ပယ်ဖျက်ရန် မည်သည့်နေရာကိုမဆို နှိပ်ပါ</string>
-    <string name="recorder_app.bar">အသံဖမ်းစက်</string>
     <string name="settings.docu_field_username">အသုံးပြုသူအမည်</string>
     <string name="collect.draft_meta_date.updated">အပ်ဒိတ်လုပ်ထားသည် - %1$s</string>
     <string name="settings.about_app.version">ဗားရှင်း</string>
@@ -73,24 +71,19 @@
     <string name="action_share">မျှဝေမည်</string>
     <string name="collect_toast_fail.submission.unauthorized">ဤဖောင်ကို တင်ပြရန် သင့်တွင် ခွင့်ပြုချက် မရှိပါ။ ၎င်းသည် မှားယွင်းသည်ဟု ယူဆပါက သင့်အဖွဲ့အစည်းကို ဆက်သွယ်ပါ</string>
     <string name="gallery_toast_fail.importing.file">ဖိုင်ကို ထည့်သွင်းရာတွင် အမှားအယွင်းရှိနေသည်။ ကျေးဇူးပြု၍ ထပ်မံစမ်းကြည့်ပါ</string>
-    <string name="collect.end_heading">ပုံစံ၏အဆုံး</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">အင်တာနက် ချိတ်ဆက်မှုမရှိပါ။ ချိတ်ဆက်ပြီးနောက် ထပ်စမ်းကြည့်ပါ</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">အစိတ်အပိုင်းများ သို့မဟုတ် ဖောင်အားလုံးကို မပို့ခဲ့ပါ။ ၎င်းကို စွန့်ပစ်လိုသည်မှာ သေချာပါသလား။</string>
     <string name="action_discard">စွန့်လွှတ်ပယ်ဖျက်မည်</string>
     <string name="collect.end_action_submit">ပေးပို့သည်။</string>
     <string name="gallery_toast_fail.exporting.to.device">ဖိုင်များကို ထုတ်ယူရာတွင် အမှားအယွင်းရှိနေသည်။ ကျေးဇူးပြု၍ ထပ်စမ်းကြည့်ပါ</string>
-    <string name="permission_dialog.expl_device.storage">ဖိုင်များကို ထုတ်ယူရန်အတွက် Tella သည် စက်၏ သိုလှောင်မှုတွင် ရေးသားရန် ခွင့်ပြုချက် လိုအပ်ပါသည်။</string>
     <string name="gallery_toast_fail.deleting.files">ဖိုင်များကို ဖျက်ရာတွင် အမှားအယွင်း ရှိနေသည်။ ကျေးဇူးပြု၍ ထပ်စမ်းကြည့်ပါ။</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="other">%1$d files saved to the device</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">ဖိုင်ကို ဖျက်မလား။</string>
-    <string name="gallery_delete.files_dialog.expl">ရွေးချယ်ထားသော ဖိုင်များကို သင့်ဓာတ်ပုံပြခန်းမှ အပြီးတိုင် ဖျက်လိုက်ပါမည်။</string>
     <string name="gallery_save.to.device_dialog.title">စက်ထဲရှိ ပြခန်းထဲ၌ သိမ်းမလား။</string>
     <string name="gallery_save.to.device_dialog.expl">၎င်းသည် သင့်ဖိုင်ကို Tella ပြင်ပ၊ သင့်စက်၏ပြခန်းနှင့် အခြားအက်ပ်များမှ ဝင်ရောက်ကြည့်ရှုနိုင်စေမည် ဖြစ်သည်။</string>
     <string name="gallery_dialog.expl_encrypting">ကုဒ်ဝှက်နေသည်</string>
     <string name="gallery_save.to.device_dialog.progress.expl">လျှို့ဝှက်ကုဒ် ဖြေနေသည်</string>
-    <string name="gallery_toast_fail.import">ဖိုင်များကိုထည့်သွင်းရန် ပြခန်းကို ဖွင့်ရာတွင် အမှားအယွင်း ရှိနေသည်။ ကျေးဇူးပြု၍ ထပ်စမ်းကြည့်ပါ</string>
     <string name="gallery_toast_fail.saving.file">ဖိုင်ကိုသိမ်းဆည်းရာတွင် အမှားအယွင်းတစ်ခုရှိခဲ့သည်။ ကျေးဇူးပြု၍ ထပ်စမ်းကြည့်ပါ</string>
     <string name="collect_toast_fail.attaching.file.to.form">ဖိုင်ကို ပူးတွဲတင်ရာတွင် အမှားအယွင်းရှိနေသည်။ ကျေးဇူးပြု၍ ထပ်စမ်းကြည့်ပါ</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">ဖောင်ကို ဒေါင်းလုဒ်လုပ်ရာတွင် အမှားအယွင်းရှိနေသည်။ ကျေးဇူးပြု၍ ထပ်စမ်းကြည့်ပါ</string>
@@ -135,12 +128,10 @@
     <string name="collect.form_dialog.action_dont.add.group">မထည့်ပါနဲ့</string>
     <string name="collect.form_select.attachment_app.bar">ဖိုင်ကို ရွေးပါ</string>
     <string name="collect.form_geopoint_app.bar">မှတ်တမ်းအနေအထား</string>
-    <string name="collect.form_geopoint_marker_content.desc">မှတ်တမ်းတင်ထားသော အနေအထား</string>
     <string name="collect.form_geopoint_meta_latitude">လတ္တီတွဒ် - %1$s</string>
     <string name="collect.form_geopoint_meta_longitude">လောင်ဂျီတွဒ် - %1$s</string>
     <string name="collect.form_geopoint_meta_altitude">အမြင့် - %1$s m</string>
     <string name="collect.form_geopoint_meta_accuracy">တိကျမှန်ကန်မှု - %1$s m</string>
-    <string name="collect.form_attachment_meta_file.name">ဖိုင်အမည် - %s</string>
     <string name="collect.form_meta_file.size">ဖိုင်အရွယ်အစား - %s</string>
     <string name="collect.form_toast_fail.load.attachment">ပူးတွဲပါဖိုင်ကို တင်ရာတွင် အမှားအယွင်းရှိနေသည်။ ကျေးဇူးပြု၍ ထပ်စမ်းကြည့်ပါ</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">တည်နေရာကို မှတ်တမ်းတင်ရန် မည်သည့်နေရာကိုမဆို ၃ စက္ကန့်ကြာ ထိထားပါ။</string>
@@ -198,15 +189,10 @@
     <string name="collect_toast_fail.connection.too.weak">ဖောင်ကို ပေးပို့ရန် သင်၏အင်တာနက်ချိတ်ဆက်မှုသည် အလွန်အားနည်းနေပါသည်။ ကျေးဇူးပြု၍ ထပ်စမ်းကြည့်ပါ</string>
     <string name="gallery_toast_file.encrypted">ဖိုင်ကို လျှို့ဝှက်ထားသည်</string>
     <string name="settings.docu_toast_disconnect.servers.delete">ဖောင်များနှင့် ဆာဗာများအားလုံးကို ဖျက်လိုက်ပါပြီ</string>
-    <string name="collect.help_expl_not.connected.to.server">ဖောင်များလက်ခံရရှိရန်နှင့် ဒေတာပေးပို့ရန်၊ သင်သည် ဆာဗာတစ်ခုသို့ ဦးစွာချိတ်ဆက်ရပါမည်။ ဆာဗာအချက်အလက်အတွက် သင့်အဖွဲ့အစည်းကို မေးမြန်းပြီး ဆာဗာကို စနစ်ထည့်သွင်းပါ။</string>
-    <string name="collect.help_expl_odk">သင့်ကိုယ်ပိုင်ပုံစံများကို ဖန်တီးလိုပါက <a href="https://hzontal.org/contact/"> ကျွန်ုပ်တို့ထံ ဆက်သွယ်ပါ </a> သို့မဟုတ် အသုံးပြုပါ <a href="https://opendatakit.org/help/help-for-hire/"> Open Data Kit (ODK) ကို အခြေခံပြီး မည်သည့် ဝန်ဆောင်မှုကိုမဆို</a></string>
-    <string name="collect.help_expl_no.internet">အကယ်၍ သင်သည် အင်တာနက်နှင့် မချိတ်ဆက်ပါက၊ သင်သည် ဖောင်များကို ဖြည့်စွက်နိုင်သေးသည်။ သင်အွန်လိုင်းရောက်သည်နှင့် ဒေတာကို ပေးပို့ပါမည်။</string>
     <string name="collect_toast_fail.data.too.large">ပူးတွဲထားဖိုင်များသည် ကြီးလွန်းသောကြောင့် သင့်ဖောင်ကို မတင်သွင်းနိုင်ပါ။ ကျေးဇူးပြု၍ သေးငယ်သောဖိုင်များကို ပူးတွဲပါ</string>
     <string name="collect.end_heading_submitting">ပေးပို့နေသည်။</string>
     <string name="collect.end_exit_dialog.expl">ယခုထွက်ပါက၊ တင်သွင်းမှုကို ရပ်သွားမည်ဖြစ်ပြီး ကျန်ဖိုင်များကို နောက်ပိုင်းတွင် တင်သွင်းနိုင်မည် ဖြစ်သည်။</string>
-    <string name="collect.end_subheading.expl_unchecked.items">အမှတ်ခြစ်မထားသော အရာများကို နောက်ပိုင်းတွင် ပေးပို့ရန်အတွက် သိမ်းဆည်းပါမည်။</string>
     <string name="collect_toast_form.saved.for.later.submission">နောက်ပိုင်းတင်ပြမှုအတွက် ဖောင်ကို သိမ်းဆည်းထားသည်</string>
-    <string name="collect.blank_action_unpin">ထိပ်ဆုံးမှ ဖြုတ်မည်</string>
     <string name="collect.blank_action_pin">ထိပ်ဆုံးတွင် ရှိစေမည်</string>
     <string name="verification.prompt_dialog.expl">အတည်ပြုမုဒ်ကို ဖွင့်ထားသော်လည်း GPS ပိတ်နေပါသည်။ သင်၏အထောက်အထားတည်နေရာကို မှတ်တမ်းတင်ရန်အတွက် GPS ကို ဖွင့်ပါ။</string>
     <string name="verification.prompt_action_ignore">လျစ်လျူရှုပါ</string>
@@ -264,8 +250,6 @@
     <string name="action_upload">တင်မည်</string>
     <string name="collect.blank_action.desc_more.options">နောက်ထပ် ရွေးချယ်စရာများ</string>
     <string name="action_next">နောက်တစ်ခု</string>
-    <string name="meter">%f မီတာ</string>
-    <string name="meter_per_second">%f မီတာ/စက္ကန့်</string>
     <string name="tella">Tella</string>
     <string name="intro_document_protect">စာရွက်စာတမ်းနဲ့ ကာကွယ်မှု</string>
     <string name="onboard_setup_lock">Tella ကို ဘယ်လို လော့ခ်ချချင်လဲ။</string>
@@ -285,7 +269,6 @@
     <string name="settings.servers.title_server.settings">ဆာဗာများ</string>
     <string name="settings.servers.add_server.expl">သင့်အဖွဲ့အစည်းထံ ဒေတာစုဆောင်းပေးပို့ရန် ဆာဗာများသို့ ချိတ်ဆက်ပါ</string>
     <string name="settings.servers_auto.upload_action">ဆာဗာသို့ အလိုအလျောက် အပ်လုဒ်လုပ်ပါ</string>
-    <string name="settings.servers_auto.upload_action.expl">(ဓာတ်ပုံများ၊ ဗီဒီယိုများ သို့မဟုတ် အသံဖမ်းယူမှုများ) ရိုက်ကူးပြီးခြင်း သို့မဟုတ် Tella ထဲသို့ ထည့်သွင်းပြီးသည်နှင့် သင့်ဖိုင်များကို သင်၏ Reports ဆာဗာသို့ အပ်လုဒ်လုပ်ပါ။</string>
     <string name="settings.servers_auto.delete_action.expl">ခလုတ်ဖွင့်ပြီးပါက အပ်လုဒ်တင်ပြီးသည်နှင့် Tella သည် အပ်လုဒ်လုပ်ထားသော ဖိုင်များကို အလိုအလျောက် ဖျက်ပါလိမ့်မည်။</string>
     <string name="settings.servers_auto.upload.server.selection">အလိုအလျောက် အပ်လုဒ်လုပ်ရန်အတွက် ဆာဗာ</string>
     <string name="settings.servers_add.server.forms">ပုံစံများ</string>
@@ -321,17 +304,10 @@
     <string name="settings.servers_remove.camouflage.method">ဖုံးကွယ်ခြင်းကို ဖယ်ရှားမည်</string>
     <string name="settings.servers_hide_tella_title">Tella ကို ဝှက်မည်</string>
     <string name="settings.servers_hide_tella_desc">Tella ကို ဝှက်ထားရန် သင်နှစ်သက်သောနည်းလမ်းကို ရွေးချယ်ပါ</string>
-    <string name="settings.servers_setup_camouflage_title">ဖုံးကွယ်မှုကို တပ်ဆင်ပါ</string>
-    <string name="settings.servers_setup_camouflage_description">အခြားအက်ပ် အသွင်ယူ ပုံစံနှစ်မျိုးအနက်မှ ရွေးချယ်နိုင်ပါသည်။ ပထမတစ်မျိုးမှာ မြန်ဆန်သော်လည်း လုံခြုံမှုအားနည်းပြီး ဒုတိယတစ်မျိုးမှာ အသုံးပြုရမလွယ်ကူသော်လည်း လုံခြုံမှု ပိုအားကောင်းပါသည်။</string>
-    <string name="settings.servers_setup_change_camouflage_title">အမည်နှင့် အိုင်ကွန်ကို ပြောင်းမည်</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">Tella သည် မတူညီသောအက်ပ်အမည်၊ သင်္ကေတဖြင့် ပင်မစခရင်တွင် ပေါ်လာလိမ့်မည်</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">အက်ပ်အစစ်တစ်ခုရဲ့ နောက်တွင် ဖွက်ထားပါ</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">အလုံခြုံဆုံးရွေးချယ်မှု - အမှန်တကယ်လုပ်ဆောင်နေသော အက်ပ်နောက်ကွယ်ရှိ Camouflage Tella</string>
     <string name="settings.servers_setup_change_name_icon_title">အမည်နှင့် အိုင်ကွန်ကို ပြောင်းမည်</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b> လုံခြုံရေး အားနည်းသည်-</b> Tella သည် အခြားအက်ပ်အမည်နှင့် သင်္ကေတဖြင့် ပင်မစခရင်တွင် ရှိနေပါမည်။ သင်္ကေတအသစ်ပေါ် နှိပ်လျှင် အမှန်တကယ် Tella ကို ဖွင့်ပါမည်။</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">ဂဏန်းတွက်စက် အက်ပ်နောက်ကွယ်တွင် ဝှက်ပါ</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b> ပိုမိုလုံခြုံစေရန်-</b> Tella ကို အမှန်တကယ်အသုံးပြုနိုင်သော ဂဏန်းတွက်စက် အက်ပ်နောက်ကွယ်တွင် ဝှက်ထားပါ။ Tella ကို လော့ခ်ဖွင့်ရန် ဂဏန်းတွက်စက်တွင် သင့်ပင်နံပါတ်ကို ရိုက်ထည့်ပါ။</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">The Calculator camouflage is only possible if you use a PIN lock.<font color="#D6933B"><b> Change lock here</b></font></string>
     <string name="settings.sec_change_lock_type_warning">သင်၏လော့ခ်ချနည်းကို သင်ပြောင်းပါက၊ ဖုံးကွယ်ခြင်းကို ပိတ်ပါမည်</string>
     <string name="action_continue">ရှေ့သို့ ဆက်မည်</string>
     <string name="settings.camo_icamera">iCamera</string>
@@ -349,7 +325,6 @@
     <string name="settings.camo_time">အချိန်</string>
     <string name="settings.camo_stopwatch">StopWatch</string>
     <string name="fragment_mic">မိုက်ခရိုဖုန်း</string>
-    <string name="mic_recording">အသံသွင်းခြင်း</string>
     <string name="mic_rename_recording">အသံဖိုင်ကို အမည်ပြောင်းမည်</string>
     <string name="recorder_toast_recording.saved">သွင်းထားသောအသံဖိုင်ကို သင်၏ Tella ဖိုင်များတွင် သိမ်းဆည်းထားသည်</string>
     <string name="onboard.intro_title">Tella မှ ကြိုဆိုပါတယ်</string>
@@ -374,13 +349,11 @@
     <string name="onboard.default_btn_title_hide_tella">Tella ကို မူရင်းပုံစံအတိုင်း ထားပါ</string>
     <string name="onboard.default_btn_subtitle_hide_tella">Tellaကို ပင်မစခရင်တွင် တွေ့မြင်နိုင်ပါသည်</string>
     <string name="onboard.title_advanced_complete">အဆင့်မြင့် စိတ်ကြိုက်ပြင်ဆင်ခြင်း ပြီးဆုံးပါပြီ။</string>
-    <string name="onboard.expl_advanced_complete">ဆက်တင်များတွင် သင့်စိတ်ကြိုက်ရွေးချယ်မှုများကို အချိန်မရွေး ပြောင်းလဲနိုင်သည်။</string>
     <string name="onboard.title_connected_server">ဆာဗာသို့ ချိတ်ဆက်ထားသည်</string>
     <string name="onboard.expl_connected_server">သင်သည် Tella ကို ဆာဗာနှင့် ချိတ်ဆက်ထားပြီးသောကြောင့် သင့်ဒေတာကို မျှဝေနိုင်ပါမည်။</string>
     <string name="onboard.expl_hide_tella_set">သင့်ဖုံးကွယ်မှုကို သတ်မှတ်ပြီးပါပြီ။ ၎င်းကို ဆက်တင်များတွင် အချိန်မရွေး ပြောင်းလဲနိုင်ပါသည်။</string>
     <string name="onboard.hide_behind_calculator_not_possible">PIN လော့ခ်ချခြင်းကို သင်အသုံးပြုမှသာ ဂဏန်းပေါင်းစက်ကို ဖုံးကွယ်နိုင်မည်ဖြစ်သည်။</string>
     <string name="onboard.calculator_button">ဂဏန်းပေါင်းစက်ကို ရွေးပါ</string>
-    <string name="onboard.calculator_expl">အမှန်တကယ်အသုံးပြုနိုင်သော ဂဏန်းတွက်စက် အက်ပ်တစ်ခုနောက်တွင် Tella ကို ဝှက်ထားပါမည်။ ဂဏန်းတွက်စက်တွင် သင့်ပင်နံပါတ်ကို ရိုက်ထည့်ပြီးနောက် = ထည့်၍ Tella ကို လော့ခ်ဖွင့်ပါ။</string>
     <string name="settings.general_recent_files_switch_title">မကြာမီက ဖိုင်များ</string>
     <string name="settings.general_recent_files_switch_expl">Tella ၏ ပင်မစခရင်တွင် သင်၏မကြာသေးမီက ဖိုင်များကို အစမ်းကြည့်ရှုရန်နှင့် အမြန်ဝင်ရောက်နိုင်ရန် ပြသထားသည်။</string>
     <string name="settings.general_favorite_forms_switch_title">အနှစ်သက်ဆုံး ဖောင်ပုံစံများ</string>
@@ -389,35 +362,12 @@
     <string name="settings.sec_confirm_camouflage_desc">Tella ကို ပြန်ဖွင့်ရန် သင့်အက်ပ်များကြားရှိ %s အက်ပ်သင်္ကေတကို ရှာပါ။</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">Tella ကို ပြန်ဖွင့်ရန် သင့်အက်ပ်များကြားရှိ Calculator အက်ပ်သင်္ကေတကို ရှာပါ။ Calculator တွင် သင့် PIN ကို “=” ထည့်ခြင်းဖြင့် Tella ကို လော့ခ်ဖွင့်ပါ။</string>
     <string name="settings.sec_confirm_exit_tella">Tella မှ ထွက်မည်</string>
-    <string name="Vault_Move_AppBar">\"%s\" ကို ရွှေ့မည်</string>
     <string name="Vault_CreateFolder_SheetAction">ဖန်တီးမည်</string>
-    <string name="ServerSettings_ServerName_ToolTip">နောင်တွင် ဆာဗာများ ထပ်ထည့်ပါက မှတ်မိစေရန် သင့်ဆာဗာကို အမည်ပေးပါ။ ၎င်းသည် အဖွဲ့အစည်းအမည်၊ ပရောဂျက်အမည် စသည်ဖြင့် ဖြစ်နိုင်သည်။</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="other">files imported</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">ထည့်သွင်းခြင်းနှင့် ကုဒ်ဝှက်ခြင်း</string>
-    <string name="Rec_Exit_SheetTitle">အသံသွင်းထားသောဖိုင်ကို သိမ်းမလား။</string>
-    <string name="Rec_Exit_SheetText">သင်၏ အသံသွင်းထားမှုကို မသိမ်းထားပါ။ မထွက်ခင် သိမ်းလိုပါသလား။</string>
-    <string name="Vault_AudioRecordings_AppBar">အသံမှတ်တမ်းများ</string>
-    <string name="Vault_Encryting_SheetText">%d % ပြီးပြည့်စုံပါပြီ</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">ကုဒ်ဝှက်ခြင်းကို ပယ်ဖျက်ပြီး ဖိုင်ကို ဖျက်လိုပါသလား။</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">သင်ပယ်ဖျက်ပါက သင့်ဖိုင် ပျောက်ဆုံးသွားပါမည်</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">ကုဒ်ဝှက်ခြင်းကို ဆက်လုပ်မည်</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">ဖိုင်ကို ဖျက်မည်</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">လော့ခ်ချနည်းကို ပြောင်းပြီး ဖုံးကွယ်မှုကို ဖယ်ရှားလိုပါသလား။</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">သင့်လက်ရှိ ဂဏန်းပေါင်းစက် ဖုံးကွယ်မှုသည် PIN လော့ခ်ချခြင်းနှင့်သာ တွဲဖက်အသုံးပြုနိုင်ပါသည်။ သင့်လော့ခ်ချနည်းကို သင်ပြောင်းလဲပါက Tella ကို ဖုံးကွယ်ထားတော့မည် မဟုတ်ဘဲ သင့်ဖုန်း၏ ပင်မစခရင်တွင် မြင်တွေ့ရပါမည်။</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">ဖုံးကွယ်ခြင်းကို ဖယ်ရှားမည်</string>
-    <string name="SettingsCamo_EnterLock_Password">သင်၏ ဖုံးကွယ်ခြင်းနည်းလမ်းကို ပြောင်းလဲရန် သင့်စကားဝှက်ကို ထည့်သွင်းပါ</string>
-    <string name="settings.gen_select_about">အကြောင်းအရာနှင့် အကူအညီ</string>
     <string name="settings.gen_select_language">ဘာသာစကား</string>
-    <string name="home_action.desc_quick.exit">ထွက်မည်</string>
-    <string name="settings.camo_camera4">ကင်မရာ</string>
-    <string name="settings.camo_camera3">ပရိုကင်မရာ</string>
-    <string name="settings.camo_camera2">စူပါကင်မရာ</string>
-    <string name="settings.camo_camera1">အလွယ်ကင်မရာ</string>
-    <string name="settings.camo_weather3">လက်ရှိမိုးလေဝသ</string>
-    <string name="settings.camo_weather2">ဒေသတွင်း မိုးလေဝသ</string>
-    <string name="settings.camo_weather1">မိုးလေဝသ</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">Tella ဝက်ဘ်</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Uwazi</string>
     <string name="collect.outbox_tab.title">Outbox</string>
@@ -428,7 +378,6 @@
     <string name="Uwazi_Action_FillEntity">Entity တစ်ခု ဖန်တီးမည်</string>
     <string name="Uwazi_Action_RemoveTemplate">အသင့်သုံးပုံစံလွှာကို ဖျက်မည်</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">ဤအသင့်သုံး ပုံစံလွှာကို ဖယ်ရှားလိုသည်မှာ သေချာပါသလား။</string>
-    <string name="UWAZI_Language_Header_Title">Uwazi ဘာသာစကား</string>
     <string name="Uwazi_Language_Screen_Description">ဤ Uwazi စုစည်းမှုကို ဘာသာစကားများစွာဖြင့် ရယူအသုံးပြုနိုင်ပါသည်။ သင်ဒေါင်းလုဒ်လုပ် ရယူလိုသည့် အသင့်သုံးပုံစံလွှာအတွက် ဘာသာစကား ရွေးချယ်ပေးပါ။</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">Tella ၏ ပင်မစခရင်တွင် သင်အနှစ်သက်ဆုံး အသင့်သုံးပုံစံလွှာများဆီသို့ ရှော့ကတ်များကို ပြသထားသည်။</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">အနှစ်သက်ဆုံး အသင့်သုံးပုံစံလွှာများ</string>
@@ -438,10 +387,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">မူကြမ်းရေးထားသော Entity တစ်ခုမျှ မရှိပါ။</string>
     <string name="Uwazi_Action_Save_Draft">မူကြမ်းကို သိမ်းမည်</string>
     <string name="Uwazi_Subtitle_RemoveDraft">ဤမူကြမ်းကို ဖယ်ရှားလိုသည်မှာ သေချာပါသလား။</string>
-    <string name="Uwazi_Form_MediaHeader">တွဲထားသော ဖိုင်</string>
     <string name="Uwazi_EntryInstance_SavedInfo">Entity ကို မူကြမ်းအဖြစ် သိမ်းထားသည်။</string>
     <string name="Uwazi_Action_EditDraft">မူကြမ်းကို တည်းဖြတ်မည်</string>
-    <string name="Uwazi_Action_RemoveDraft">မူကြမ်းကို ဖယ်ရှားမည်</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">အကျဉ်းချုပ်</string>
     <string name="Uwazi_Action_ViewEntity">Entity ကို ကြည့်မည်</string>
     <string name="Uwazi_Action_DeleteEntity">Entity ကို ဖျက်မည်</string>
@@ -462,7 +409,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">ဖိုင်များကို ဝှက်မည်</string>
     <string name="Uwazi_MiltiFileWidget_Help">သင့်စိတ်ကြိုက် ဖိုင်အရေအတွက်ကို ရွေးချယ်ပါ</string>
     <string name="Uwazi_WidgetMedia_Select_Text">အသံဖိုင် သို့မဟုတ် ဗီဒီယိုဖိုင်ကို ရွေးချယ်မည်</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">ဓာတ်ပုံများ ရွေးချယ်မည်</string>
     <string name="Uwazi_WidgetMedia_Description_Text">ဗီဒီယို သို့မဟုတ် အသံဖိုင်ကို တွဲထည့်မည်</string>
     <string name="Uwazi_WidgetImage_Select_Text">ရုပ်ပုံဖိုင်တစ်ခု ရွေးပါ</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">ရုပ်ပုံဖိုင်တစ်ခု တွဲထည့်မည်</string>
@@ -470,7 +416,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">ကင်မရာဖြင့် ဓာတ်ပုံ ရိုက်မည်</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">Tella ဖိုင်များမှ ရွေးချယ်မည်</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">သင့်စက်မှ ရွေးချယ်မည်</string>
-    <string name="Uwazi_Widget_Sheet_Description">သင်ထည့်သွင်းလိုသည့် ပုံစံအတိုင်း ဖိုင်များကို ရွေးပါ</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">ဤအကွက်ကို မဖြစ်မနေ ဖြည့်စွက်ရမည်။</string>
     <string name="Uwazi_Server_Title">ဆာဗာ-</string>
     <string name="Uwazi_Template_Title">အသင့်သုံး နမူနာပုံစံလွှာ-</string>
@@ -481,12 +426,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">PDF ဖိုင်များကို ရွေးချယ်ပါ</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">အဓိက စာရွက်စာတမ်းများ</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">သင့်စိတ်ကြိုက် PDF ဖိုင်အရေအတွက်ကို တွဲထည့်ပါ</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">PDF ဖိုင်များကို သင်ထည့်သွင်းလိုသည့် ပုံစံအတိုင်း ရွေးပါ</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">အထောက်အကူပြု ဖိုင်များ</string>
     <string name="Uwazi_Drafts_Header_Text">ဤအရာများသည် သင်တင်သွင်းထားခြင်း မရှိသော Entity များဖြစ်သည်။ ဆက်လက်လုပ်ဆောင်ရန် Entity ပေါ်တွင် နှိပ်ပါ။</string>
     <string name="Uwazi_Outbox_Header_Text">အောက်ပါတို့သည် ပေးပိုရန် အသင့်ဖြစ်သော သို့မဟုတ် တစ်စိတ်တစ်ပိုင်း ပို့ပြီးသော Entity များ ဖြစ်သည်။</string>
     <string name="Uwazi_Submitted_Header_Text">ဤအရာများသည် သင်တင်သွင်းထားသော Entity များ ဖြစ်သည်။</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">သင်ထည့်သွင်းလိုသည့် ပုံစံအတိုင်း ဖိုင်များကို ရွေးပါ</string>
     <string-array name="Uwazi_Language_Array">
         <item>English</item>
         <item>عربي</item>
@@ -561,61 +504,14 @@
     <string name="settings.serv_add.server.selection_dialog.description">သင်မသေချာပါက သင့်အဖွဲ့အစည်းကို မေးမြန်းပါ။</string>
     <string name="Timeout_Warning_Title">သတိပေးချက်</string>
     <string name="Timeout_Warning_Description">ဤလုပ်ဆောင်ချက်ကို ဆောင်ရွက်ရန် Tella ကို 3 မိနစ်ကြာ လော့ခ်ဖွင့်ထားပါမည်။</string>
-    <string name="onboard_setup_text">Tella ကို ဘယ်လို သတ်မှတ်လိုပါသလဲ။</string>
-    <string name="onboard_full_setup">အပြည့်အစုံ သတ်မှတ်မှု</string>
-    <string name="onboard_quick_setup">အမြန် သတ်မှတ်မှု</string>
-    <string name="onboard_setup_explore_custom">အက်ပ်အကြောင်း လေ့လာစူးစမ်းပြီး သင့်စိတ်ကြိုက် ပြင်ဆင်လိုက်ပါ</string>
-    <string name="onboard_setup_start">လေ့ာခ် သတ်မှတ်ပြီး ချက်ချင်းစတင်လိုက်ပါ</string>
-    <string name="onboard_setup_customization">စိတ်ကြိုက်ပြင်ဆင်မှု ကုဒ်/ဖိုင် ရှိပါသလား။</string>
     <string name="settings.camo_clock">နာရီ</string>
     <string name="onboard.intro_organization_code">ကျွန်ုပ်တွင် အဖွဲ့အစည်းထံမှ ရရှိထားသော ကုဒ် ရှိပါသည်</string>
-    <string name="onboard.customization_title">စိတ်ကြိုက်ပြင်ဆင်ခြင်း</string>
-    <string name="onboard.customization_subtitle">သင်၏ စိတ်ကြိုက်ပြင်ဆင်မှု ကုဒ်ကို ထည့်ပါ</string>
-    <string name="onboard.customization_expl">သင့်အဖွဲ့အစည်းသည် Tella ကို ၎င်းတို့၏ဆက်တင်များနှင့်အညီ သတ်မှတ်ပေးရန် သင့်အား ကုဒ်တစ်ခု ပေးနိုင်ပါသည်။</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">ဖိုင်နှင့်ဆက်စပ်သော အတည်ပြုရန် အချက်အလက်များကို ရှာမတွေ့ပါ။ ကျေးဇူးပြု၍ ထပ်မံကြိုးစားပါ</string>
-    <string name="upload_toast.fail.finding.file.to.upload">အပ်လုဒ်တင်မည့် ဖိုင်ကို ရှာမတွေ့ပါ။ ကျေးဇူးပြု၍ ထပ်မံကြိုးစားပါ</string>
-    <string name="gallery_app.bar">ဓာတ်ပုံပြခန်း</string>
-    <string name="home_gallery.button">ဓာတ်ပုံပြခန်း</string>
-    <string name="onboarding_action_create.pattern">လော့ခ်ဖွင့် Pattern ဖန်တီးမည်</string>
-    <string name="permission_dialog.expl_mic">အသံဖမ်းယူရန်အတွက် Tella သည် သင့်မိုက်ကရိုဖုန်း အသုံးပြုခွင့် လိုအပ်ပါသည်။</string>
-    <string name="home_action.expl_camera">ကင်မရာဖွင့်ရန် မည်သည့်နေရာမဆို နှိပ်ပါ</string>
-    <string name="gallery_toast_file.imported.from.device">ဖိုင်ကို သင့်ဓာတ်ပုံပြခန်းသို့ ထည့်လိုက်ပါပြီ</string>
     <string name="permission_dialog.expl_camera.mic">ဓာတ်ပုံ၊ ဗီဒီယိုနှင့် အသံဖိုင်များ ရိုက်ကူးမှတ်တမ်းရယူရန်အတွက် Tella သည် သင်၏ ကင်မရာနှင့် မိုက်ကရိုဖုန်း အသုံးပြုခွင့် လိုအပ်ပါသည်။</string>
-    <string name="permission_dialog.expl_camera">ဓာတ်ပုံများနှင့် ဗွီဒီယိုများ ရိုက်ကူးရန်အတွက် Tella သည် သင့်ကင်မရာ အသုံးပြုခွင့် လိုအပ်ပါသည်။</string>
-    <string name="gallery_subheading_show">ပြသမည်</string>
-    <string name="gallery_list.item_show.all.files">အားလုံး</string>
-    <string name="gallery_list.items_show.only.photos">ဓာတ်ပုံများ</string>
-    <string name="gallery_list.items_show.only.videos">ဗီဒီယိုများ</string>
-    <string name="gallery_list.items_show.only.audio">အသံမှတ်တမ်းများ</string>
-    <string name="onboard.camo_heading">အခြားအက်ပ် အသွင်ယူခြင်း</string>
-    <string name="settings.camo_calculator1">အလွယ်တကူ တွက်ချက်နည်း</string>
-    <string name="settings.docu_dialog.action_hide">ဝှက်ရန်</string>
-    <string name="settings.docu_auto.upload.server.selection_select">ဆာဗာ</string>
-    <string name="upload_dialog.title_select.server">ဆာဗာ ရွေးချယ်မှု</string>
-    <string name="settings.docu_connect.to.servers_enable_action">ဆာဗာများနှင့် ချိတ်ဆက်မည်</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">ဒေတာပေးပို့ရန်အတွက် ဆာဗာများထံ ချိတ်ဆက်ထားမှုကို စီမံပါ။</string>
-    <string name="settings.docu_disable.servers_dialog.title">ဆာဗာများနှင့် ချိတ်ဆက်မှုဖြုတ်မည်</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">သင်၏ ဆာဗာချိတ်ဆက်မှု အားလုံးကို ဖျက်ပစ်လိုပါသလား သို့မဟုတ် ဝှက်ရုံတင်ဝှက်လိုပါသလား။ ဝှက်ထားပါက ဆာဗာတွင်းရှိ အချက်အလက်များကို မှတ်ဉာဏ်ထဲတွင် သိမ်းဆည်းထားမည်ဖြစ်၍ အလွယ်တကူ ပြန်လည်ချိတ်ဆက်ပြီး ဆာဗာများထံ ဒေတာများ ပေးပို့နိုင်ပါမည်။</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">ဤဆာဗာကို ဖျက်လိုက်လျှင် သင့်ဖိုင်များကို အလိုအလျောက် အပ်လုဒ်တင်တော့မည် မဟုတ်ပါ။</string>
-    <string name="settings.docu_auto.upload_action">အလိုအလျောက် အပ်လုဒ်တင်မည်</string>
-    <string name="settings.docu_auto.delete_action.expl">ဤဆာဗာသို့ ဖိုင်များ အပ်လုဒ်တင်ပြီးသည်နှင့် Tellaက သင့်စက်ရှိ ဖိုင်များကို အလိုအလျောက် ဖျက်ပါမည်။</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">ဤဆာဗာသို့ ဖိုင်များ ထပ်၍ အပ်လုဒ်တင်နိုင်မည် မဟုတ်ပါ။</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="other">%d files</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">%d/%d MB အပ်လုဒ်တင်ထားသည်</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="other">%d files uploaded</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="other">%d minutes left</item>
-    </plurals>
     <string name="settings.select_customization">စိတ်ကြိုက်ပြင်ဆင်ခြင်း</string>
-    <string name="Uwazi_Send_Header_Title">Entity ၏ အဆုံးသတ်</string>
-    <string name="Uwazi_Send_Entity_Title">Entity ၏ အဆုံးသတ်</string>
     <string name="action_yes_in">YES, I’M IN!</string>
-    <string name="clean_insights.signed_for_days">You have signed up to share your data.</string>
-    <string name="Javarosa_Upgrade_Warning_Description">Tella၏ စုစည်းသိမ်းဆည်းရာအချို့ကို အဆင့်မြှင့်ထားပါသဖြင့် ဖောင်ပုံစံအားလုံးကို ပြန်လည်ဒေါင်းလုဒ်လုပ်ရန် လိုအပ်ပါသည်။</string>
     <string name="Javarosa_Upgrade_Toast">ဖောင်ပုံစံများကို ပြင်ဆင်နေစဉ် စောင့်ပေးပါ။</string>
     <string name="Settings_Reports_Choose_Credentials">သင့်တွင် သုံးစွဲသူအမည်နှင့် စကားဝှက် ရှိပါသလား။</string>
     <string name="Server_Connect_Icon">ဆာဗာ ချိတ်ဆက်မှု ရုပ်ပုံ</string>
@@ -629,8 +525,6 @@
     <string name="Setting_Reports_Share_Information_Description">သင့်ဖိုင်များကို အတည်ပြု၍ ရနိုင်စေရန် အစီရင်ခံချက်များ ပေးပို့ရာတွင် သင့်စက်နှင့် တည်နေရာ အချက်အလက်များ ထည့်သွင်းပေးပါ။</string>
     <string name="Setting_Reports_Background_Upload">နောက်ခံတွင် အပ်လုဒ်တင်မည်</string>
     <string name="Setting_Reports_Background_Upload_Description">Continue uploading reports while doing other tasks or if you exit Tella. WARNING: If enabled, Tella will remain unlocked until all reports are fully uploaded.</string>
-    <string name="Setting_Reports_Settings_Completed">အဆင့်မြင့် ဆက်တင်များ သတ်မှတ်ပြီးပါပြီ</string>
-    <string name="Setting_Reports_Settings_Completed_Description">အစီရင်ခံချက်ဆိုင်ရာ စိတ်ကြိုက်ရွေးချယ်မှုများကို Tella ဆက်တင်များတွင် အချိန်မရွေး ပြောင်းလဲနိုင်ပါသည်။</string>
     <string name="Drafts_Reports_Empty_Message">လက်ရှိတွင် သင်၏ မူကြမ်းများ မှာ အလွတ်ဖြစ်နေပါသည်။ ဤနေရာတွင် မတင်သွင်းရသေးသော အစီရင်ခံချက်များ ပေါ်လာပါမည်။</string>
     <string name="Outbox_Reports_Empty_Message">လက်ရှိတွင် သင်၏ Outbox မှာ အလွတ်ဖြစ်နေပါသည်။ ဤနေရာတွင် ပေးပို့ရန် အသင့်ဖြစ်သော အစီရင်ခံချက်များ ပေါ်လာပါမည်။</string>
     <string name="Submitted_Reports_Empty_Message">သင်အနေဖြင့် အစီရင်ခံချက်တစ်ခုမျှ တင်ထားခြင်းမရှိပါ။</string>
@@ -648,7 +542,6 @@
     <string name="File_Uploaded_on">အပ်လုဒ်တင်ထားသော နေရာ</string>
     <string name="File_Uploaded">အပ်လုဒ်တင်ပြီး</string>
     <string name="Delete_Report_Confirmation">ဤအစီရင်ခံချက်ကို ဖျက်လိုသည်မှာ သေချာပါသလား။</string>
-    <string name="Delete_Submitted_Report_Confirmation">ဤပေးပို့ထားသော အစီရင်ခံချက်ကို သင်၏မှတ်တမ်းများမှ ဖျက်လိုသည်မှာ သေချာပါသလား။</string>
     <string name="View_Report">ကြည့်မည်</string>
     <string name="Delete_Report">ဖျက်ရန်</string>
     <string name="Paused_Report">ခေတ္တရပ်ထားသည်</string>
@@ -689,7 +582,6 @@
     <string name="action_open_bottom_sheet">အောက်ခြေစာရွက်ကို ဖွင့်မည်</string>
     <string name="action_add">ထည့်မည်</string>
     <string name="action_go_next">နောက်တစ်ဆင့်သို့ သွားမည်</string>
-    <string name="action_move">ရွှေ့မည်</string>
     <string name="action_favorite">အနှစ်သက်ဆုံး</string>
     <string name="action_unfavorite">အနှစ်သက်ဆုံးမှ ပယ်မည်</string>
     <string name="action_select">ရွေးချယ်မည်</string>
@@ -729,15 +621,11 @@
     <string name="Settings_Ten_Attempts">ကြိုးပမ်းခွင့် 10 ကြိမ်</string>
     <string name="Settings_Twenty_Attempts">ကြိုးပမ်းခွင့် အကြိမ် 20</string>
     <string name="Settings_Off">ပိတ်မည်</string>
-    <string name="Settings_On">ဖွင့်မည်</string>
     <string name="Settings_Disabled">ပိတ်ထားသည်</string>
-    <string name="Settings_remaining_attempts_before_deletion">Tella အကောင့်တွင်းရှိ ဒေတာအားလုံးကို မဖျက်မီ အကောင့်ဝင်ရောက်ရန် ကျန်ရှိသည့် ကြိုးပမ်းခွင့် အကြိမ်ရေကို လော့ခ်ဖွင့်ထားသည့် မျက်နှာပြင်တွင် ပြသပါ</string>
     <string name="Settings_failed_unlock_message_template">Your Tella data will be deleted after %1$d failed unlock attempts</string>
     <string name="Settings_feature_not_available_camouflage">ဂဏန်းပေါင်းစက်အက်ပ် အသွင်ယူထားလျှင် ဤလုပ်ဆောင်ချက်ကို အသုံးပြု၍ မရနိုင်ပါ။ ဤလုပ်ဆောင်ချက်ကို အသုံးပြုရန် အခြားအက်ပ် အသွင်ယူပုံစံသို့ ပြောင်းလဲပါ။</string>
-    <string name="Auto_Upload_Report">သင်ထည့်သွင်းထားသော ဖိုင်(များ)ကို အစီရင်ခံချက်အဖြစ် အလိုအလျောက် အပ်လုဒ်တင်လိုက်ပါပြီ။</string>
     <string name="Auto_Upload_Media_Report">သင်ရိုက်ကူးထားသော ဓာတ်ပုံ(များ)/ဗီဒီယိုကို အစီရင်ခံချက်အဖြစ် အလိုအလျောက် အပ်လုဒ်တင်လိုက်ပါပြီ။</string>
     <string name="Auto_Upload_Recording_Report">သင်ရိုက်ကူးထားသော မှတ်တမ်းကို အစီရင်ခံချက်အဖြစ် အလိုအလျောက် အပ်လုဒ်တင်လိုက်ပါပြီ။</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">သင်ထည့်သွင်းထားသော ဖိုင်(များ)ကို အစီရင်ခံချက်အဖြစ် အပ်လုဒ်တင်ပြီးနောက် အလိုအလျောက် ဖျက်လိုက်ပါပြီ။</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">\"သင်ရိုက်ထားသော ဓာတ်ပုံ/ဗီဒီယိုကို အစီရင်ခံချက်အဖြစ် အပ်လုဒ်တင်ပြီးနောက် အလိုအလျောက် ဖျက်လိုက်ပါပြီ။</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">သင်ရိုက်ကူးထားသော မှတ်တမ်းကို အစီရင်ခံချက်အဖြစ် အပ်လုဒ်တင်ပြီးနောက် အလိုအလျောက် ဖျက်လိုက်ပါပြီ။</string>
     <string name="Report_Available_in_Outbox">သင်၏ အစီရင်ခံချက်ကို Outbox တွင် ကြည့်ရှုနိုင်ပါသည်</string>
@@ -778,13 +666,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">ဤအရာများသည် သင်ဖြည့်စွက်အသုံးပြုနိုင်သော ဖောင်ပုံစံအလွတ်များ ဖြစ်သည်။</string>
     <string name="background_activities">Background activities</string>
     <string name="current_background_activities">These are the activities currently ongoing in the background.</string>
-    <string name="file_encryption_in_progress">File encryption in progress</string>
     <string name="no_background_activity">There are currently no ongoing activities in the background.</string>
     <string name="encryption_in_progress">File encryption in progress</string>
     <string name="encryption_exit_prompt">There are files being encrypted in the background. Do you want to exit and lose the files?</string>
     <string name="exit_discard_files">Exit and discard files</string>
-    <string name="exit_and_discard_files">Exit and discard files</string>
-    <string name="files_being_encrypted_message">There are files being encrypted in the background. Do you want to exit and lose the files?</string>
     <string name="Home_BottomNav_Resources">Resources</string>
     <string name="Resources_DownloadedTitle">Downloaded</string>
     <string name="Resources_DownloadedEmptyMessage">You have not downloaded any resources. Tap on the “download” icon next to each resource below to get started.</string>
@@ -797,15 +682,12 @@
     <string name="Resources_DialogTitle_StopDownload">Stop download and exit?</string>
     <string name="Resources_DialogMsg_StopDownload">Your download progress will be lost. You can always come back later to download the resource again.</string>
     <string name="Resources_KeepDownloading">KEEP DOWNLOADING</string>
-    <string name="Resources_Exit">EXIT</string>
     <string name="Error_DownloadFailed">Error: Download failed</string>
     <string name="exit_and_discard_verification_info">Exit and discard verification information</string>
     <string name="recording_in_progress_exit_warning">Tella is still recording information about your device and location. If you exit, your file will not be verifiable.</string>
     <string name="exit_and_discard_info">EXIT AND DISCARD INFORMATION</string>
     <string name="back">BACK</string>
     <string name="encrypting">Encrypting</string>
-    <string name="Sensitive_Chnage_Title">⚠️ Sensitive changes in next release</string>
-    <string name="Sensitive_Chnage_Description">The next version of Tella (to be released on 15 July 2024) will include major technical improvements. These changes carry a small risk that some files are lost when updating to the new version. If you store sensitive files in Tella, we advise you to copy them to a safe place outside of Tella before the update. Tap ‘Learn More’ below for more information on the upcoming changes and guidance on how to export all files from Tella.</string>
     <string name="Learn_More">LEARN MORE</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="other">%1$d entities selected</item>
@@ -817,7 +699,6 @@
     <string name="Analytics_contribute_more_info2">visit this page.</string>
     <string name="Analytics_contribute_title">Would you like to contribute?</string>
     <string name="Analytics_contribute_description">You can opt out anytime by going to Settings.</string>
-    <string name="Analytics_contribute_info_link">For more information on how we collect data, visit this page.</string>
     <string name="Analytics_how_works_title">How it works</string>
     <string name="Analytics_how_works_description">• We use DivviUp, a privacy-respecting system for analytics. • We collect as little data as possible. • All data is anonymous and can never be linked to you.</string>
     <string name="Analytics_questions_title">Specific questions</string>
@@ -871,8 +752,6 @@
     <string name="NextCloud">Nextcloud</string>
     <string name="NextCloud_Create_New_Folder">Create new folder</string>
     <string name="NextCloud_Create_New_Folder_Description">Your reports will be uploaded to a new folder on your Nextcloud. Choose a name for this folder here.</string>
-    <string name="NextCloud_Folder_Name">Folder name</string>
-    <string name="Error_Connecting_To_Server_Msg">Error connecting to server. Please try again.</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -900,9 +779,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">Go to Nextcloud</string>
     <string name="google_drive_create_folder_description">Your reports will be uploaded to a new folder on your Google Drive. Choose a name for this folder here.</string>
     <string name="folder_name">Folder name</string>
@@ -916,7 +792,6 @@
     <string name="Collect_MediaWidget_Attach_File">Attach file</string>
     <string name="form_successfully_submitted">%1$s successfully submitted</string>
     <string name="error_file_not_found">The file you are trying to import is no longer available. Please try again.</string>
-    <string name="select_file_picker">Select a file manager</string>
     <string name="gallery_toast_fail_import_no_file_manager">No file manager app found. Please install a file manager app (like Google Files, Fossify File Manager, or any other file manager) to import files.</string>
     <string name="onboard_lock_warning_title">Don\'t lose your files</string>
     <string name="onboard_lock_warning_message">Your lock is the only way to access your Tella files.</string>
@@ -931,8 +806,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">Delete entity?</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">ဤဖောင်ကို သင့်စက်မှ ဖျက်လိုသည်မှာ သေချာပါသလား။ တင်သွင်းထားပြီးဖြစ်သောကြောင့် ဒေတာသည် သင့်အဖွဲ့အစည်း၏ဆာဗာတွင် ရှိနေမည်ကို သတိပြုပါ။</string>
     <string name="Uwazi_Entity_Deleted_Toast">\"%1$s\" has been deleted.</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">Create a new Google Drive folder</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella no longer supports shared drives. To continue submitting reports to Google Drive, please create a new personal folder.</string>
     <string name="google_drive_reconnect_sheet_title">Reconnect Google Drive</string>
     <string name="google_drive_reconnect_sheet_message">This folder is no longer accessible. To continue submitting reports, please create a new folder or reconnect your account.</string>
     <string name="onboard.nearby_sharing_expl">Share files with devices near you, without an Internet connection.</string>
@@ -944,21 +817,16 @@
     <string name="connect_manually">Connect manually</string>
     <string name="show_device_information">Show your device information</string>
     <string name="device_connection_instructions">The sender needs to input the following to connect to your device.</string>
-    <string name="connect_code">Connect code</string>
     <string name="pin">ပင်နံပါတ်</string>
     <string name="port">Port</string>
     <string name="verification">Verification</string>
-    <string name="verify_sequence_match">Make sure that this sequence matches what is shown on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_sender">To ensure that the connection is safe, make sure that the sequence of numbers above matches what is shown on the recipient’s device.</string>
     <string name="nearbySharing_verifyConnection_recipient">To ensure the connection is safe, make sure the sequence of characters above matches the sequence on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_warning">If the sequences do not match, the connection may not be secure and should be discarded.</string>
     <string name="confirm_and_connect">Confirm and connect</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">Get connected</string>
-    <string name="wifi_connection_instruction">Make sure both devices are connected to the same Wi-Fi network</string>
     <string name="tips_to_connect_title">Nearby Sharing help</string>
-    <string name="tips_to_connect_body">1. The Wi-Fi network does not need to be connected to the internet. 2. You can create your own Wi-Fi network using your phone’s hotspot feature. 3. Disable any VPN connections.</string>
-    <string name="current_wifi_network">Current Wifi network</string>
     <string name="same_wifi_text">Yes, we are on the same Wi-Fi network</string>
     <string name="NearBySharing">Nearby Sharing</string>
     <string name="share_files_description">Share files with nearby devices without needing an Internet connection.</string>
@@ -969,8 +837,6 @@
     <string name="how_it_works">Nearby Sharing</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">Enter the recipient’s device information to find it on the network</string>
-    <string name="make_sure_sequence_matches">Make sure that this sequence matches what is shown on the sender’s device.</string>
-    <string name="make_sure_sequence_matches_recipient">Make sure that this sequence matches what is shown on the recipient’s device.</string>
     <string name="discard_and_start_over">Discard and start over</string>
     <string name="waiting_for_the_sender_to_share_files">Waiting for the sender to share files</string>
     <string name="prepare_upload_message">The sender is trying to send you %1$d files</string>
@@ -981,13 +847,10 @@
     <string name="your_progress_will_be_lost">Your progress will be lost.</string>
     <string name="ip_address">IP address</string>
     <string name="sender_files_rejected">Sender\'s files rejected.</string>
-    <string name="the_receiver_accepted_the_files_transfer">"The receiver accepted the files transfer "</string>
     <string name="recipient_rejected_the_files">Recipient rejected the files.</string>
     <string name="receiving_and_encrypting_files">Receiving and encrypting files</string>
     <string name="sending_files">Sending files</string>
     <string name="send_files_title">Send files</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">Location permission is required to get WiFi SSID.</string>
-    <string name="failed_to_open_location_settings">Failed to open location settings.</string>
     <string name="try_again">ထပ်မံကြိုးစားပါ</string>
     <string name="stop_sharing_files">Stop sharing files?</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">Nearby Sharing will be stopped. The recipient will not have access to files that were not fully transferred.</string>
@@ -1030,15 +893,10 @@
     <string name="prepare_upload_question">Would you like to accept them?</string>
     <string name="peer_to_peer_missing_file_hash">Some files are missing a checksum and can\'t be sent. Try again later or re-add the files.</string>
     <string name="nearby_sharing_sender_transfer_content_too_large">Transfer is too large. Remove some files or shrink file sizes and try again.</string>
-    <string name="peer_to_peer_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
-    <string name="peer_to_peer_invalid_pin">Invalid PIN.</string>
     <string name="peer_to_peer_invalid_request_format">Invalid request format.</string>
     <string name="peer_to_peer_active_session_exists">A session is already active on the other device. Try again later.</string>
     <string name="peer_to_peer_server_error_try_later">Server error. Try again later.</string>
     <string name="peer_to_peer_receiver_rejected_registration">The recipient rejected the connection.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Could not start the transfer. Check your files and try again.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Another transfer may be active. Try again later.</string>
-    <string name="peer_to_peer_upload_interrupted">The transfer could not be completed. Try again later.</string>
     <string name="transfer_interrupted_title">Transfer interrupted</string>
     <string name="no_file_selected">No file selected</string>
     <string name="nearby_sharing_connection_successful">Success! Connected to device</string>
@@ -1058,19 +916,13 @@
     <string name="collect_form_geopoint_first_load_message">Please wait until the map finishes loading before selecting a location.</string>
     <string name="verification.prompt_dialog.media.file.expl">In verification mode, GPS is required to record geolocation information. Turn on GPS so Tella can record the geolocation of your media file.</string>
     <string name="collect.form_geopoint_enable_gps_dialog.expl">Enable GPS to get your location on the map.</string>
-    <string name="camera_shutter_dnd_dialog_expl">To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” mode for the Tella app.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">For added security, you can silence the shutter sound on Tella’s camera. To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” for the Tella app.</string>
-    <string name="camera_shutter_dnd_enable_action">Enable</string>
-    <string name="camera_shutter_dnd_disable_action">ပိတ်ပါ</string>
     <string name="Show_Project_Url_Sheet_Title">Show project URL in settings?</string>
     <string name="Show_Project_Url_Sheet_Description">For increased security, you can hide the project URL in the Tella settings.</string>
     <string name="Show_Project_Url_Sheet_Hide_Url">Hide URL</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Show URL</string>
-    <string name="action_go_to_settings">go to settings</string>
     <string name="Show_Project_Url_Sheet_Description_Warning">WARNING: This setting is permanent. To change it, you will have to delete this Connection and start over.</string>
     <string name="qr_code_sender_show_instruction">Step 1: Show this QR code for the recipient to scan</string>
     <string name="qr_code_recipient_show_instruction">Step 2: Show this QR code for the sender to scan</string>
-    <string name="scan_recipient_qr_code">Scan recipient QR code</string>
     <string name="continue_to_step_2">Continue to step 2</string>
     <string name="qr_code_scan_sender_instruction">Step 1: Scan the sender’s QR code</string>
     <string name="connection_failed">Connection failed</string>

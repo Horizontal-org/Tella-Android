@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">Download</string>
     <string name="settings_text_empty.field">He hmun hi a ruak tur a ni lo.</string>
     <string name="home_toast_back.exit">App aṭanga chhuak turin \"Back\" button hmet nawn rawh</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">Server list tarlan theih a ni lo. Khawngaihin ti nawn leh rawh</string>
     <string name="settings.docu_toast_fail.create.server">Server settings siam theih a ni lo. Khawngaihin ti nawn leh rawh</string>
     <string name="settings.docu_toast_fail.update.server">Server settings update theih a ni lo. Khawngaihin ti nawn leh rawh</string>
     <string name="settings.docu_toast_fail.delete.server">Server settings paih theih a ni lo. Khawngaihin ti nawn leh rawh</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">Server URL</string>
     <string name="collect.sent_tab.title">Thehluh tawh</string>
     <string name="home_expl_cancel.quick.delete">Sut turin khawilai pawh hmet rawh</string>
-    <string name="recorder_app.bar">Recorder</string>
     <string name="settings.docu_field_username">Username</string>
     <string name="collect.draft_meta_date.updated">Update hun: %1$s</string>
     <string name="settings.about_app.version">Version</string>
@@ -73,25 +71,20 @@
     <string name="action_share">Share</string>
     <string name="collect_toast_fail.submission.unauthorized">He form thehlut tur hian phalna i nei lo. Tihpalh a ni in i hria a nih chuan, i organization be rawh</string>
     <string name="gallery_toast_fail.importing.file">File lakluh (import) theih a ni lo. Khawngaihin ti nawn leh rawh</string>
-    <string name="collect.end_heading">Form tawpna</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">Internet i connect lo. I connect hunah ti nawn leh rawh</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">Form pumin emaw a ṭhen thehluh a ni lo. I paih duh takzet em?</string>
     <string name="action_discard">Paih</string>
     <string name="collect.end_action_submit">Thehlut</string>
     <string name="gallery_toast_fail.exporting.to.device">File dahchhuah (export) theih a ni lo. Khawngaihin ti nawn leh rawh</string>
-    <string name="permission_dialog.expl_device.storage">File dahchhuak turin, Tella in i device storage hman phalna a mamawh.</string>
     <string name="gallery_toast_fail.deleting.files">File paih theih a ni lo. Khawngaihin ti nawn leh rawh.</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="one">File %1$d device-ah save a ni</item>
         <item quantity="other">File %1$d device-ah save a ni</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">File paih dawn em?</string>
-    <string name="gallery_delete.files_dialog.expl">File i thlan hi i gallery aṭangin hlen hlenin paih a ni ang.</string>
     <string name="gallery_save.to.device_dialog.title">Device gallery-ah save dawn em?</string>
     <string name="gallery_save.to.device_dialog.expl">Hei hian i file chu Tella pawn aṭangin, i device gallery-ah leh app dangte hman theihin a siam ang.</string>
     <string name="gallery_dialog.expl_encrypting">Encrypt mek a ni</string>
     <string name="gallery_save.to.device_dialog.progress.expl">Decrypt mek a ni</string>
-    <string name="gallery_toast_fail.import">File-te lak luh (import) tura gallery hawn kawngah hian dik lo a awm. Khawngaihin ti nawn leh rawh</string>
     <string name="gallery_toast_fail.saving.file">File save theih a ni lo. Khawngaihin ti nawn leh rawh</string>
     <string name="collect_toast_fail.attaching.file.to.form">File thun tel (attach) kawngah hian dik lo a awm. Khawngaihin ti nawn leh rawh</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">Form download theih a ni lo. Khawngaihin ti nawn leh rawh</string>
@@ -136,12 +129,10 @@
     <string name="collect.form_dialog.action_dont.add.group">Belh suh</string>
     <string name="collect.form_select.attachment_app.bar">File thlang rawh</string>
     <string name="collect.form_geopoint_app.bar">Awmna chhinchhiah rawh</string>
-    <string name="collect.form_geopoint_marker_content.desc">Awmna chhinchhiah a ni</string>
     <string name="collect.form_geopoint_meta_latitude">Latitude: %1$s</string>
     <string name="collect.form_geopoint_meta_longitude">Longitude: %1$s</string>
     <string name="collect.form_geopoint_meta_altitude">Altitude: %1$s m</string>
     <string name="collect.form_geopoint_meta_accuracy">Accuracy: %1$s m</string>
-    <string name="collect.form_attachment_meta_file.name">File hming: %s</string>
     <string name="collect.form_meta_file.size">File size: %s</string>
     <string name="collect.form_toast_fail.load.attachment">Attachment thun theih a ni lo. Khawngaihin ti nawn leh rawh</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">Awmna chhinchhiah turin khawilai pawh second 3 chhung hmet rawh.</string>
@@ -200,15 +191,10 @@
     <string name="collect_toast_fail.connection.too.weak">I internet connection in form a thehlut zo lo. Khawngaihin ti nawn leh rawh</string>
     <string name="gallery_toast_file.encrypted">File encrypt a ni</string>
     <string name="settings.docu_toast_disconnect.servers.delete">Form leh server zawng zawng paih a ni</string>
-    <string name="collect.help_expl_not.connected.to.server">Form la tur leh data thehlut turin, server i connect hmasak a ngai. Server chungchang i organization zawt la, server set up rawh.</string>
-    <string name="collect.help_expl_odk">If you would like to create your own forms, <a href="https://hzontal.org/contact/">contact us</a> or use <a href="https://opendatakit.org/help/help-for-hire/">any service based on the Open Data Kit (ODK)</a></string>
-    <string name="collect.help_expl_no.internet">Internet i connect loh pawhin form i chhang thei ang. I connect veleh thehluh a ni mai ang.</string>
     <string name="collect_toast_fail.data.too.large">File i thun tel a len lutuk avangin he form hi thehluh theih a ni lo. File te zawk thun tel rawh</string>
     <string name="collect.end_heading_submitting">Thehluh mek a ni</string>
     <string name="collect.end_exit_dialog.expl">Tunah i chhuah chuan thehluh a tawp ang a, file thehluh la bangte chu nakinah i thehlut thei tho ang.</string>
-    <string name="collect.end_subheading.expl_unchecked.items">Item tick loh te chu nakina thehluh turin save a ni ang.</string>
     <string name="collect_toast_form.saved.for.later.submission">Nakina thehluh turin form save a ni</string>
-    <string name="collect.blank_action_unpin">Unpin rawh</string>
     <string name="collect.blank_action_pin">Pin rawh</string>
     <string name="verification.prompt_dialog.expl">Verification mode chu ON a ni a, mahse GPS a OFF. I thil finfiahnate i awmna nen a inmil theih nan GPS ON rawh.</string>
     <string name="verification.prompt_action_ignore">Hlamchhiah</string>
@@ -266,8 +252,6 @@
     <string name="action_upload">Upload</string>
     <string name="collect.blank_action.desc_more.options">Option dangte</string>
     <string name="action_next">Lehpek</string>
-    <string name="meter">%f m</string>
-    <string name="meter_per_second">%f m/s</string>
     <string name="tella">Tella</string>
     <string name="intro_document_protect">Document &amp; Humhimna</string>
     <string name="onboard_setup_lock">Tella hi engtin nge lock i duh?</string>
@@ -287,7 +271,6 @@
     <string name="settings.servers.title_server.settings">Servers</string>
     <string name="settings.servers.add_server.expl">In organization-a data thawn tur leh la turin server connect rawh</string>
     <string name="settings.servers_auto.upload_action">Server-ah auto-upload</string>
-    <string name="settings.servers_auto.upload_action.expl">Thla lak, video, emaw audio record te chu lak a nih emaw Tella-a dah luh a nih veleh Reports server-ah upload nghal rawh.</string>
     <string name="settings.servers_auto.delete_action.expl">Hman a nih chuan, Tella in file upload zawh veleh a paih nghal ang.</string>
     <string name="settings.servers_auto.upload.server.selection">Auto-upload tur server</string>
     <string name="settings.servers_add.server.forms">FORMS</string>
@@ -323,17 +306,10 @@
     <string name="settings.servers_remove.camouflage.method">INTHUPNA PAIH RAWH</string>
     <string name="settings.servers_hide_tella_title">Tella thup rawh</string>
     <string name="settings.servers_hide_tella_desc">Tella inthup dan tur i duh ber thlang rawh</string>
-    <string name="settings.servers_setup_camouflage_title">Inthupna siam rawh</string>
-    <string name="settings.servers_setup_camouflage_description">Inthupna pahnih a awm. A hmasa hi a rang a mahse a him lo deuh; a pahnihna hi a buaithlak deuh a mahse a him thung.</string>
-    <string name="settings.servers_setup_change_camouflage_title">HMING &amp; ICON THLAK RAWH</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">Tella chu home screen-ah hming leh icon dangin a lang ang</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">app tak tak hnungah thup rawh</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">A him ber: Tella chu app tak tak hman theih hnungah thup rawh</string>
     <string name="settings.servers_setup_change_name_icon_title">HMING LEH ICON THLAK RAWH</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b>A him tawk lo:</b> Tella chu home screen-ah hming leh icon dangin a lang ang. Icon thar hmehin Tella tak tak a inhawng ang.</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">calculator app hnungah thup rawh</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b>A him zawk:</b> Calculator app tak tak hnungah Tella thup rawh. Tella hawng turin calculator-ah i PIN chhu lut rawh.</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">The Calculator camouflage is only possible if you use a PIN lock.<font color="#D6933B"><b> Change lock here</b></font></string>
     <string name="settings.sec_change_lock_type_warning">I lock dan i thlak chuan, Inthupna a in-off ang</string>
     <string name="action_continue">Chhunzawm</string>
     <string name="settings.camo_icamera">iCamera</string>
@@ -351,7 +327,6 @@
     <string name="settings.camo_time">Time</string>
     <string name="settings.camo_stopwatch">StopWatch</string>
     <string name="fragment_mic">Microphone</string>
-    <string name="mic_recording">Record mek a ni</string>
     <string name="mic_rename_recording">Recording hming thlak rawh</string>
     <string name="recorder_toast_recording.saved">Audio record chu i Tella file-ah save a ni</string>
     <string name="onboard.intro_title">Tella-ah kan lo lawm a che</string>
@@ -376,13 +351,11 @@
     <string name="onboard.default_btn_title_hide_tella">Tella landan pangai hmang rawh</string>
     <string name="onboard.default_btn_subtitle_hide_tella">Tella chu home screen-ah a lang ang</string>
     <string name="onboard.title_advanced_complete">Advanced customization zawh a ni!</string>
-    <string name="onboard.expl_advanced_complete">Settings-ah i duh danin i siamrem thei reng a nia.</string>
     <string name="onboard.title_connected_server">Server connect a ni</string>
     <string name="onboard.expl_connected_server">Tella leh server i connect hlawhtling e, i data i share thei tawh ang.</string>
     <string name="onboard.expl_hide_tella_set">I inthupna siam zawh a ni! Settings-ah i thlak thei reng a nia.</string>
     <string name="onboard.hide_behind_calculator_not_possible">Calculator inthupna hi PIN lock i hman chauhvin a theih.</string>
     <string name="onboard.calculator_button">Calculator thlang rawh</string>
-    <string name="onboard.calculator_expl">Tella chu Calculator app hman theih tak tak hnungah thup a ni ang. Tella hawng turin calculator-ah i PIN chhu lut la, chu mi hnuah = hmet ang che.</string>
     <string name="settings.general_recent_files_switch_title">File thar te</string>
     <string name="settings.general_recent_files_switch_expl">Tella homescreen-ah i file hman hnuhnunte lang theiin leh awlsam taka hawn theihin dah rawh.</string>
     <string name="settings.general_favorite_forms_switch_title">Form duh berte</string>
@@ -391,36 +364,13 @@
     <string name="settings.sec_confirm_camouflage_desc">Tella hawng leh turin, i app zingah %s app icon hi zawng ang che.</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">Tella hawng leh turin, i app zingah Calculator app icon hi zawng ang che. Tella hawng turin Calculator-ah i PIN chhu lut la, “=” hmet ang che.</string>
     <string name="settings.sec_confirm_exit_tella">Tella aṭangin chhuak rawh</string>
-    <string name="Vault_Move_AppBar">\"%s\" sawn rawh</string>
     <string name="Vault_CreateFolder_SheetAction">Siam rawh</string>
-    <string name="ServerSettings_ServerName_ToolTip">Nakinah server dang i belh huna i hriat hran theih nan i server hi hming pe rawh. Organization hming emaw, project hming emaw a ni thei.</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="one">File %s lakluh a ni</item>
         <item quantity="other">File %s lakluh a ni</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">Lakluh leh encrypt mek a ni</string>
-    <string name="Rec_Exit_SheetTitle">Recording save dawn em?</string>
-    <string name="Rec_Exit_SheetText">I recording save a ni lo. I chhuah hmain save i duh em?</string>
-    <string name="Vault_AudioRecordings_AppBar">Audio record-te</string>
-    <string name="Vault_Encryting_SheetText">%d%% zawh a ni</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">Encrypt lai titawpin file paih dawn em?</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">I tihtawp chuan, i file a bo ang</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">ENCRYPT CHHUNZAWM RAWH</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">FILE PAIH RAWH</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">Lock dan thlakin inthupna paih dawn em?</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">I Calculator inthupna hman lai hi PIN lock nen chauh a inmil. I lock dan i thlak chuan, Tella a inthup tawh lo anga, i phone homescreen-ah a lang ang.</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">INTHUPNA PAIH RAWH</string>
-    <string name="SettingsCamo_EnterLock_Password">I inthup dan thlak turin i password chhu lut rawh</string>
-    <string name="settings.gen_select_about">Chanchin &amp; Puihna</string>
     <string name="settings.gen_select_language">Ṭawng</string>
-    <string name="home_action.desc_quick.exit">Chhuak rawh</string>
-    <string name="settings.camo_camera4">Camera</string>
-    <string name="settings.camo_camera3">CameraPro</string>
-    <string name="settings.camo_camera2">SuperCam</string>
-    <string name="settings.camo_camera1">EasyCam</string>
-    <string name="settings.camo_weather3">Weather now</string>
-    <string name="settings.camo_weather2">Local weather</string>
-    <string name="settings.camo_weather1">Weather</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">Tella Web</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Uwazi</string>
     <string name="collect.outbox_tab.title">Outbox</string>
@@ -431,7 +381,6 @@
     <string name="Uwazi_Action_FillEntity">Entity siam rawh</string>
     <string name="Uwazi_Action_RemoveTemplate">Template paih rawh</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">He template hi i paih duh takzet em?</string>
-    <string name="UWAZI_Language_Header_Title">Uwazi ṭawng</string>
     <string name="Uwazi_Language_Screen_Description">He Uwazi collection hi ṭawng hrang hrangin a hman theih. Template i download duhna ṭawng kha thlang rawh.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">Tella homescreen-ah i template duh berte awlsam taka hawn theihin tarlang rawh.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">Template duh berte</string>
@@ -441,10 +390,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">Draft entity i nei lo.</string>
     <string name="Uwazi_Action_Save_Draft">Draft save rawh</string>
     <string name="Uwazi_Subtitle_RemoveDraft">He draft hi i paih duh takzet em?</string>
-    <string name="Uwazi_Form_MediaHeader">File thun tel</string>
     <string name="Uwazi_EntryInstance_SavedInfo">Entity chu draft-ah save a ni.</string>
     <string name="Uwazi_Action_EditDraft">Draft edit rawh</string>
-    <string name="Uwazi_Action_RemoveDraft">Draft paih rawh</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">Tlangpui</string>
     <string name="Uwazi_Action_ViewEntity">Entity en rawh</string>
     <string name="Uwazi_Action_DeleteEntity">Entity paih rawh</string>
@@ -465,7 +412,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">File thup rawh</string>
     <string name="Uwazi_MiltiFileWidget_Help">File i duh zat zat thlang rawh</string>
     <string name="Uwazi_WidgetMedia_Select_Text">Audio emaw video file thlang rawh</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">Thlalak thlang rawh</string>
     <string name="Uwazi_WidgetMedia_Description_Text">Video emaw audio file thun tel rawh</string>
     <string name="Uwazi_WidgetImage_Select_Text">Image file thlang rawh</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">Image file thun tel rawh</string>
@@ -473,7 +419,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">Camera in thla la rawh</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">Tella file aṭangin thlang rawh</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">I device aṭangin thlang rawh</string>
-    <string name="Uwazi_Widget_Sheet_Description">File belh dan tur thlang rawh</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">He chhanna hi pek ngei ngei tur.</string>
     <string name="Uwazi_Server_Title">Server :</string>
     <string name="Uwazi_Template_Title">Template :</string>
@@ -485,12 +430,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">PDF file thlang rawh</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">Document pawimawh zual</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">PDF file i duh zat zat thun tel rawh</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">PDF file belh dan tur thlang rawh</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">Thlawpna file te</string>
     <string name="Uwazi_Drafts_Header_Text">Hengte hi entity i la thehluh lohte an ni. Chhunzawm turin entity hi hmet rawh.</string>
     <string name="Uwazi_Outbox_Header_Text">Hengte hi entity thehluh mai theih emaw a ṭhen thehluh tawhte an ni.</string>
     <string name="Uwazi_Submitted_Header_Text">Hengte hi entity i thehluh tawhte an ni.</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">File belh dan tur thlang rawh</string>
     <string-array name="Uwazi_Language_Array">
         <item>English</item>
         <item>عربي</item>
@@ -570,64 +513,15 @@
     <string name="settings.serv_add.server.selection_dialog.description">I chian loh chuan, i organization zawt rawh.</string>
     <string name="Timeout_Warning_Title">Fimkhur</string>
     <string name="Timeout_Warning_Description">He thil hi i tih chhung chuan, Tella hi minute 3 chhung a in-unlock ang.</string>
-    <string name="onboard_setup_text">Tella hi engtin nge set up i duh?</string>
-    <string name="onboard_full_setup">FULL SETUP</string>
-    <string name="onboard_quick_setup">QUICK SETUP</string>
-    <string name="onboard_setup_explore_custom">App hi enchiang la, i duh danin siamrem rawh</string>
-    <string name="onboard_setup_start">Lock siam la, ṭan nghal rawh</string>
-    <string name="onboard_setup_customization">Customization code/file i nei em?</string>
     <string name="settings.camo_clock">Clock</string>
     <string name="onboard.intro_organization_code">Ka organization aṭangin code ka nei</string>
-    <string name="onboard.customization_title">Customization</string>
-    <string name="onboard.customization_subtitle">I customization code chhu lut rawh</string>
-    <string name="onboard.customization_expl">I organization in anmahni settings anga Tella i set up theih nan code an pe thei che.</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">File verification thuchian zawn hmuh theih a ni lo. Khawngaihin ti nawn leh rawh</string>
-    <string name="upload_toast.fail.finding.file.to.upload">File upload tur zawn hmuh theih a ni lo. Khawngaihin ti nawn leh rawh</string>
-    <string name="gallery_app.bar">Gallery</string>
-    <string name="home_gallery.button">Gallery</string>
-    <string name="onboarding_action_create.pattern">Pattern siam rawh</string>
-    <string name="permission_dialog.expl_mic">Audio record turin, Tella in i microphone hman phalna a mamawh.</string>
-    <string name="home_action.expl_camera">Camera hawng turin khawilai pawh hmet rawh</string>
-    <string name="gallery_toast_file.imported.from.device">File chu i gallery-ah belh a ni</string>
     <string name="permission_dialog.expl_camera.mic">Thlalak, video, leh audio file la turin, Tella in i camera leh microphone hman phalna a mamawh.</string>
-    <string name="permission_dialog.expl_camera">Thla la tur leh video la turin, Tella in i camera hman phalna a mamawh.</string>
-    <string name="gallery_subheading_show">Tarlang rawh</string>
-    <string name="gallery_list.item_show.all.files">A vaiin</string>
-    <string name="gallery_list.items_show.only.photos">Thlalakte</string>
-    <string name="gallery_list.items_show.only.videos">Videote</string>
-    <string name="gallery_list.items_show.only.audio">Audio record-te</string>
-    <string name="onboard.camo_heading">Inthupna</string>
-    <string name="settings.camo_calculator1">Easy Math</string>
-    <string name="settings.docu_dialog.action_hide">Hide</string>
-    <string name="settings.docu_auto.upload.server.selection_select">Server</string>
-    <string name="upload_dialog.title_select.server">Server thlanna</string>
-    <string name="settings.docu_connect.to.servers_enable_action">Server connect rawh</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">Data thawn turin server i connect dan thunun rawh.</string>
-    <string name="settings.docu_disable.servers_dialog.title">Server disconnect rawh</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">I server connect te hi i paih vek dawn nge i thup ringawt dawn? I thup chuan server thuchian a la vawng anga, awlsam takin i connect lehin data i thehlut thei ang.</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">He server hi i paih chuan, i file te automatic-in a in-upload tawh lo ang.</string>
-    <string name="settings.docu_auto.upload_action">Auto-upload</string>
-    <string name="settings.docu_auto.delete_action.expl">Server-a upload a nih veleh Tella in i device aṭangin file a paih nghal ang.</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">He server-ah hian file i upload thei tawh lo ang.</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="one">File khat</item>
         <item quantity="other">File %d</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">%d/%d MB upload a ni</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="one">File %d upload a ni</item>
-        <item quantity="other">File %d upload a ni</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="one">Minute %d a la bang</item>
-        <item quantity="other">Minute %d a la bang</item>
-    </plurals>
     <string name="settings.select_customization">Customization</string>
-    <string name="Uwazi_Send_Header_Title">Entity tawpna</string>
-    <string name="Uwazi_Send_Entity_Title">Entity tawpna</string>
     <string name="action_yes_in">AW, KA TEL VE!</string>
-    <string name="clean_insights.signed_for_days">I data share turin i inziaklut tawh.</string>
-    <string name="Javarosa_Upgrade_Warning_Description">Tella library ṭhenkhat kan update a, form zawng zawng kan download ṭhat a ngai.</string>
     <string name="Javarosa_Upgrade_Toast">Form kan update chhung khawngaihin nghak rawh.</string>
     <string name="Settings_Reports_Choose_Credentials">Username leh password i nei em?</string>
     <string name="Server_Connect_Icon">server connect image</string>
@@ -641,8 +535,6 @@
     <string name="Setting_Reports_Share_Information_Description">I file-te finfiah theih a nih nan, report i thawnin i device leh awmna thuchian telh rawh.</string>
     <string name="Setting_Reports_Background_Upload">Background upload</string>
     <string name="Setting_Reports_Background_Upload_Description">Thildang i tih emaw Tella aṭanga i chhuah pawhin report upload chhunzawm rawh. FIMKHUR: Hei i on chuan, report zawng zawng upload zawh a nih hma chu Tella a in-lock lo ang.</string>
-    <string name="Setting_Reports_Settings_Completed">Advanced settings zawh a ni</string>
-    <string name="Setting_Reports_Settings_Completed_Description">Tella Settings-ah i Reports duh dan i thlak thei reng a nia.</string>
     <string name="Drafts_Reports_Empty_Message">I Drafts a ruak. Report i la thehluh lohte hetah hian a lang ang.</string>
     <string name="Outbox_Reports_Empty_Message">I Outbox a ruak. Report thehluh mai theih te hetah hian a lang ang.</string>
     <string name="Submitted_Reports_Empty_Message">Report thehluh tawh i nei lo.</string>
@@ -660,7 +552,6 @@
     <string name="File_Uploaded_on">Upload ni</string>
     <string name="File_Uploaded">upload a ni</string>
     <string name="Delete_Report_Confirmation">He report hi i paih duh takzet em?</string>
-    <string name="Delete_Submitted_Report_Confirmation">He report thehluh tawh hi i records aṭanga paih i duh takzet em?</string>
     <string name="View_Report">En rawh</string>
     <string name="Delete_Report">Paih</string>
     <string name="Paused_Report">Chawlhtir a ni</string>
@@ -701,7 +592,6 @@
     <string name="action_open_bottom_sheet">bottom sheet hawng rawh</string>
     <string name="action_add">belh rawh</string>
     <string name="action_go_next">lehpekah kal rawh</string>
-    <string name="action_move">sawn rawh</string>
     <string name="action_favorite">duh ber</string>
     <string name="action_unfavorite">duh ber aṭangin paih rawh</string>
     <string name="action_select">thlang rawh</string>
@@ -741,15 +631,11 @@
     <string name="Settings_Ten_Attempts">Vawi 10</string>
     <string name="Settings_Twenty_Attempts">Vawi 20</string>
     <string name="Settings_Off">Off</string>
-    <string name="Settings_On">On</string>
     <string name="Settings_Disabled">Off a ni</string>
-    <string name="Settings_remaining_attempts_before_deletion">Unlock screen-ah, Tella chhunga thil awm zawng zawng paih a nih hmaa unlock theih zat bang tarlang rawh</string>
     <string name="Settings_failed_unlock_message_template">Unlock vawi %1$d i theih loh chuan i Tella data paih a ni ang</string>
     <string name="Settings_feature_not_available_camouflage">He thil hi calculator inthupna nen a hman theih loh. Hmang thei turin i inthup dan thlak rawh.</string>
-    <string name="Auto_Upload_Report">File i lakluh te chu report angin automatic-a upload a ni.</string>
     <string name="Auto_Upload_Media_Report">Thlalak/video i lak te chu report angin automatic-a upload a ni.</string>
     <string name="Auto_Upload_Recording_Report">Recording i siam chu report angin automatic-a upload a ni.</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">File i lakluh te chu report anga upload a nih hnuah automatic-a paih a ni.</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">Thlalak/video i lak te chu report anga upload a nih hnuah automatic-a paih a ni.</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">Recording i siam chu report anga upload a nih hnuah automatic-a paih a ni.</string>
     <string name="Report_Available_in_Outbox">I report chu Outbox-ah a awm</string>
@@ -790,13 +676,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">Hengte hi form ruak i chhan theihte an ni.</string>
     <string name="background_activities">Background-a thil tih mekte</string>
     <string name="current_background_activities">Hengte hi background-a thil tih mek te an ni.</string>
-    <string name="file_encryption_in_progress">File encrypt mek a ni</string>
     <string name="no_background_activity">Tunah hian background-a thil tih mek a awm lo.</string>
     <string name="encryption_in_progress">File encrypt mek a ni</string>
     <string name="encryption_exit_prompt">Background-ah file encrypt mek a awm. I chhuah chuan i file te a bo ang, i chhuak duh tho em?</string>
     <string name="exit_discard_files">Chhuak la file paih rawh</string>
-    <string name="exit_and_discard_files">Chhuak la file paih rawh</string>
-    <string name="files_being_encrypted_message">Background-ah file encrypt mek a awm. I chhuah chuan i file te a bo ang, i chhuak duh tho em?</string>
     <string name="Home_BottomNav_Resources">Resources</string>
     <string name="Resources_DownloadedTitle">Download tawhte</string>
     <string name="Resources_DownloadedEmptyMessage">Resource download i la nei lo. Ṭan turin a hnuaia resource tin bula “download” icon hi hmet rawh.</string>
@@ -809,15 +692,12 @@
     <string name="Resources_DialogTitle_StopDownload">Download titawpin chhuak dawn em?</string>
     <string name="Resources_DialogMsg_StopDownload">I thil download lai a bo ang. Nakinah download turin i let leh thei reng a nia.</string>
     <string name="Resources_KeepDownloading">DOWNLOAD CHHUNZAWM RAWH</string>
-    <string name="Resources_Exit">CHHUAK RAWH</string>
     <string name="Error_DownloadFailed">Dik lo a awm: Download theih a ni lo</string>
     <string name="exit_and_discard_verification_info">Chhuak la verification thuchian paih rawh</string>
     <string name="recording_in_progress_exit_warning">Tella in i device leh awmna thuchian a la record mek. I chhuah chuan, i file hi finfiah theih a ni lo ang.</string>
     <string name="exit_and_discard_info">CHHUAK LA THUCHIAN PAIH RAWH</string>
     <string name="back">LET LEHNA</string>
     <string name="encrypting">Encrypt mek a ni</string>
-    <string name="Sensitive_Chnage_Title">⚠️ Version tharah inthlak danglamna lian a awm dawn</string>
-    <string name="Sensitive_Chnage_Description">Tella version lehpekah chuan (15 July 2024-a tlangzarh tur) thiamna lamah hmasawnna lian tak a awm dawn a. Heng inthlakna avang hian version thara update hunah file ṭhenkhat bo palh theihna chance tlem a awm. File pawimawh tak Tella-ah i dah a nih chuan, update hmain Tella pawn lamah him takin copy chhuak turin kan rawn che u. Inthlak danglamna awm tur leh Tella aṭanga file zawng zawng dahchhuah dan hriatchian lehzual nan a hnuaia ‘Hriatchian Lehzual Nan’ hi hmet rawh.</string>
     <string name="Learn_More">HRIATCHIAN LEHZUAL NAN</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="one">Entity %1$d thlan a ni</item>
@@ -830,7 +710,6 @@
     <string name="Analytics_contribute_more_info2">he phêk hi tlawh rawh.</string>
     <string name="Analytics_contribute_title">Ṭawiawm ve i duh em?</string>
     <string name="Analytics_contribute_description">Settings-ah lûtin engtik lai pawhin i inhnûkdâwk (opt out) thei ang.</string>
-    <string name="Analytics_contribute_info_link">Data kan khâwm dân hrechiang lehzual tûrin, he phek hi tlawh rawh.</string>
     <string name="Analytics_how_works_title">A thawh dân</string>
     <string name="Analytics_how_works_description">• Analytics atân DivviUp, mimal dinhmun humhimna dâwt (privacy-respecting system) kan hmang. • A tlêm theipatawpin data kan la khâwm ṭhîn. • Data zawng zawng hi nihna thup (anonymous) a ni a, i nihna chhui theih a ni ngai lo vang.</string>
     <string name="Analytics_questions_title">Zawhna bîkte</string>
@@ -884,8 +763,6 @@
     <string name="NextCloud">Nextcloud</string>
     <string name="NextCloud_Create_New_Folder">Folder thar siam rawh</string>
     <string name="NextCloud_Create_New_Folder_Description">I report-te chu i Nextcloud-a folder tharah upload a ni ang. He folder hming tûr hi hetah hian thlang rawh.</string>
-    <string name="NextCloud_Folder_Name">Folder hming</string>
-    <string name="Error_Connecting_To_Server_Msg">Server inzawm a hlawhchham. Khawngaihin ti nawn leh rawh.</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -913,9 +790,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">Nextcloud-ah kal rawh</string>
     <string name="google_drive_create_folder_description">I report-te chu i Google Drive-a folder tharah upload a ni ang. He folder hming tûr hi hetah hian thlang rawh.</string>
     <string name="folder_name">Folder hming</string>
@@ -929,7 +803,6 @@
     <string name="Collect_MediaWidget_Attach_File">File thil tel rawh</string>
     <string name="form_successfully_submitted">%1$s hlawhtling takin thehluh a ni</string>
     <string name="error_file_not_found">File lâk luh i tum hi a awm tawh lo. Khawngaihin ti nawn leh rawh.</string>
-    <string name="select_file_picker">File manager thlang rawh</string>
     <string name="gallery_toast_fail_import_no_file_manager">File manager app hmuh a ni lo. File la lût tûrin khawngaihin file manager app (Google Files, Fossify File Manager, emaw file manager dang eng pawh) install rawh.</string>
     <string name="onboard_lock_warning_title">I file-te ti bo suh</string>
     <string name="onboard_lock_warning_message">Your lock is the only way to access your Tella files.</string>
@@ -944,8 +817,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">Entity paih tûr em ni?</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">He form hi i device aṭangin i paih duh takzet em? Thehluh tawh a nih avangin, a data erawh in organization server-ah a la awm ang.</string>
     <string name="Uwazi_Entity_Deleted_Toast">\"%1$s\" chu paih (delete) a ni tawh.</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">Google Drive folder thar siam rawh</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella hian shared drive a thlâwp tawh lo. Google Drive-a report thehluh chhunzawm zêl tûrin, khawngaihin mimal folder thar siam rawh.</string>
     <string name="google_drive_reconnect_sheet_title">Google Drive inzawmtîr ṭha leh rawh</string>
     <string name="google_drive_reconnect_sheet_message">He folder hi luh theih a ni tawh lo. Report thehluh chhunzawm zêl tûrin, khawngaihin folder thar siam rawh emaw i account inzawmtîr ṭha leh rawh.</string>
     <string name="onboard.nearby_sharing_expl">Internet connection tel lovin i kiang hnaia device-te hnênah file thawn rawh.</string>
@@ -957,21 +828,16 @@
     <string name="connect_manually">Mahnia inzawmna siam</string>
     <string name="show_device_information">I device chanchin (information) târ lang rawh</string>
     <string name="device_connection_instructions">I device nêna inzawm tûrin thawntuin a hnuaia mite hi a chhut luh a ngai.</string>
-    <string name="connect_code">Inzawmna code</string>
     <string name="pin">PIN</string>
     <string name="port">Port</string>
     <string name="verification">Finfiahna</string>
-    <string name="verify_sequence_match">Hêng nambat indawt hi thawntu device-a lang nên a inmil thlap em tih finfiah rawh.</string>
     <string name="nearbySharing_verifyConnection_sender">Inzawmna a him ngei tih chian nân, a chunga nambat indawt hi dawngtu device-a lang nên a inmil thlap em tih finfiah rawh.</string>
     <string name="nearbySharing_verifyConnection_recipient">Inzawmna a him ngei tih chian nân, a chunga nambat indawt hi device danga lang nên a inmil thlap em tih finfiah rawh.</string>
     <string name="nearbySharing_verifyConnection_warning">Nambat indawtte hi a inmil loh chuan, inzawmna hi a him tâwk lo thei a, hnâwl (discard) tûr a ni.</string>
     <string name="confirm_and_connect">Nemnghet la inzawm rawh</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">Inzawm rawh</string>
-    <string name="wifi_connection_instruction">Device pahnihte chu Wi-Fi network thuhmunah an inzawm ve ve em tih finfiah rawh</string>
     <string name="tips_to_connect_title">Inzawm dân tûr thurâwnte</string>
-    <string name="tips_to_connect_body">1. Wi-Fi network chu internet-a inzawm kher a ngai lo. 2. I phone hotspot hmangin nangma Wi-Fi network i siam thei ang. 3. VPN connection inzawm lai reng reng titâwp (disable) rawh.</string>
-    <string name="current_wifi_network">Tûna Wi-Fi network hman lai</string>
     <string name="same_wifi_text">Aw, Wi-Fi network thuhmunah kan awm e</string>
     <string name="NearBySharing">Nearby Sharing</string>
     <string name="share_files_description">Internet connection awm lo pawhin i kiang hnaia device-te nên file inthawn tawn rawh u 1. Device pahnihte chu Wi-Fi network thuhmunah an inzawm ngei tûr a ni 2. File i inṭâwmpui tûr chu i rin ngam mi a ni em tih finfiah rawh</string>
@@ -982,8 +848,6 @@
     <string name="how_it_works">Nearby Sharing</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">Network-a zawn hmuh nân dawngtu device chanchin (information) chhu lût rawh</string>
-    <string name="make_sure_sequence_matches">Hêng nambat indawt hi thawntu device-a lang nên a inmil thlap em tih finfiah rawh.</string>
-    <string name="make_sure_sequence_matches_recipient">Hêng nambat indawt (sequence) hi dawngtu device-a lang nên a inmil thlap em tih finfiah rawh</string>
     <string name="discard_and_start_over">Hnâwl la ṭan ṭha leh rawh</string>
     <string name="waiting_for_the_sender_to_share_files">Thawntuin file a rawn thawn hun nghâk mêk</string>
     <string name="prepare_upload_message">Thawntu chuan file %1$d thawn che a tum mêk</string>
@@ -994,13 +858,10 @@
     <string name="your_progress_will_be_lost">I thil tih laite a bo vang.</string>
     <string name="ip_address">IP address</string>
     <string name="sender_files_rejected">Thawntu file-te hnâwl a ni.</string>
-    <string name="the_receiver_accepted_the_files_transfer">Dawngtuin file thawnte chu a pawm e</string>
     <string name="recipient_rejected_the_files">Dawngtuin file-te a hnâwl.</string>
     <string name="receiving_and_encrypting_files">File dawngin a thupna (encryption) siam mêk a ni</string>
     <string name="sending_files">File thawn mêk a ni</string>
     <string name="send_files_title">File-te thawn rawh</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">WiFi SSID la tûrin location phalna (permission) neih a ngai.</string>
-    <string name="failed_to_open_location_settings">Location settings hawn theih a ni lo.</string>
     <string name="try_again">Ti nawn leh rawh</string>
     <string name="stop_sharing_files">File thawn tihtâwp tûr em ni?</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">Nearby sharing chu tihtâwp a ni ang. Dawngtuin file kim lova thawnte chu a la thei lo vang.</string>
@@ -1046,15 +907,10 @@
     <string name="prepare_upload_question">Would you like to accept them?</string>
     <string name="peer_to_peer_missing_file_hash">Some files are missing a checksum and can\'t be sent. Try again later or re-add the files.</string>
     <string name="nearby_sharing_sender_transfer_content_too_large">Transfer is too large. Remove some files or shrink file sizes and try again.</string>
-    <string name="peer_to_peer_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
-    <string name="peer_to_peer_invalid_pin">Invalid PIN.</string>
     <string name="peer_to_peer_invalid_request_format">Invalid request format.</string>
     <string name="peer_to_peer_active_session_exists">A session is already active on the other device. Try again later.</string>
     <string name="peer_to_peer_server_error_try_later">Server error. Try again later.</string>
     <string name="peer_to_peer_receiver_rejected_registration">The recipient rejected the connection.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Could not start the transfer. Check your files and try again.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Another transfer may be active. Try again later.</string>
-    <string name="peer_to_peer_upload_interrupted">The transfer could not be completed. Try again later.</string>
     <string name="transfer_interrupted_title">Transfer interrupted</string>
     <string name="no_file_selected">No file selected</string>
     <string name="nearby_sharing_connection_successful">Success! Connected to device</string>
@@ -1074,19 +930,13 @@
     <string name="collect_form_geopoint_first_load_message">Please wait until the map finishes loading before selecting a location.</string>
     <string name="verification.prompt_dialog.media.file.expl">In verification mode, GPS is required to record geolocation information. Turn on GPS so Tella can record the geolocation of your media file.</string>
     <string name="collect.form_geopoint_enable_gps_dialog.expl">Enable GPS to get your location on the map.</string>
-    <string name="camera_shutter_dnd_dialog_expl">To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” mode for the Tella app.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">For added security, you can silence the shutter sound on Tella’s camera. To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” for the Tella app.</string>
-    <string name="camera_shutter_dnd_enable_action">Enable</string>
-    <string name="camera_shutter_dnd_disable_action">Off</string>
     <string name="Show_Project_Url_Sheet_Title">Show project URL in settings?</string>
     <string name="Show_Project_Url_Sheet_Description">For increased security, you can hide the project URL in the Tella settings.</string>
     <string name="Show_Project_Url_Sheet_Hide_Url">Hide URL</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Show URL</string>
-    <string name="action_go_to_settings">go to settings</string>
     <string name="Show_Project_Url_Sheet_Description_Warning">WARNING: This setting is permanent. To change it, you will have to delete this Connection and start over.</string>
     <string name="qr_code_sender_show_instruction">Step 1: Show this QR code for the recipient to scan</string>
     <string name="qr_code_recipient_show_instruction">Step 2: Show this QR code for the sender to scan</string>
-    <string name="scan_recipient_qr_code">Scan recipient QR code</string>
     <string name="continue_to_step_2">Continue to step 2</string>
     <string name="qr_code_scan_sender_instruction">Step 1: Scan the sender’s QR code</string>
     <string name="connection_failed">Connection failed</string>

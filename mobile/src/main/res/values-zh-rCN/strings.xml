@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">下载</string>
     <string name="settings_text_empty.field">此字段不能为空。</string>
     <string name="home_toast_back.exit">再次点击“返回”按钮退出应用</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">加载服务器列表时出错。请重试。</string>
     <string name="settings.docu_toast_fail.create.server">创建服务器设置时出错。请重试。</string>
     <string name="settings.docu_toast_fail.update.server">更新服务器设置时出现错误。请重试</string>
     <string name="settings.docu_toast_fail.delete.server">删除服务器设置时出错。请重试。</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">服务器 URL</string>
     <string name="collect.sent_tab.title">已提交</string>
     <string name="home_expl_cancel.quick.delete">点击任意位置取消</string>
-    <string name="recorder_app.bar">录音机</string>
     <string name="settings.docu_field_username">用户名</string>
     <string name="collect.draft_meta_date.updated">已更新：%1$s</string>
     <string name="settings.about_app.version">版本</string>
@@ -73,24 +71,19 @@
     <string name="action_share">分享</string>
     <string name="collect_toast_fail.submission.unauthorized">您没有提交此表单的权限。如果您认为这是一个错误，请联系您的组织。</string>
     <string name="gallery_toast_fail.importing.file">导入文件时出错，请重试</string>
-    <string name="collect.end_heading">表单结束</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">您未连接到互联网。连接后请重试</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">表单部分或全部内容未发送。是否确定丢弃？</string>
     <string name="action_discard">丢弃</string>
     <string name="collect.end_action_submit">提交</string>
     <string name="gallery_toast_fail.exporting.to.device">导出文件时出错，请重试</string>
-    <string name="permission_dialog.expl_device.storage">为了导出文件，Tella 需要获得设备存储的写入权限。</string>
     <string name="gallery_toast_fail.deleting.files">删除文件时出错，请重试。</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="other">%1$d 个文件已保存到设备</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">删除文件？</string>
-    <string name="gallery_delete.files_dialog.expl">所选文件将从您的图库中永久删除。</string>
     <string name="gallery_save.to.device_dialog.title">保存到设备相册？</string>
     <string name="gallery_save.to.device_dialog.expl">这将使您的文件可从 Tella 外部访问，包括设备相册和其他应用程序。</string>
     <string name="gallery_dialog.expl_encrypting">正在加密</string>
     <string name="gallery_save.to.device_dialog.progress.expl">正在解密</string>
-    <string name="gallery_toast_fail.import">打开图库导入文件时出错。请重试。</string>
     <string name="gallery_toast_fail.saving.file">文件保存时出错，请重试。</string>
     <string name="collect_toast_fail.attaching.file.to.form">附加文件时出错，请重试</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">下载表单时出错，请重试</string>
@@ -135,12 +128,10 @@
     <string name="collect.form_dialog.action_dont.add.group">请勿添加</string>
     <string name="collect.form_select.attachment_app.bar">选择文件</string>
     <string name="collect.form_geopoint_app.bar">记录位置</string>
-    <string name="collect.form_geopoint_marker_content.desc">记录的位置</string>
     <string name="collect.form_geopoint_meta_latitude">纬度：%1$s</string>
     <string name="collect.form_geopoint_meta_longitude">经度：%1$s</string>
     <string name="collect.form_geopoint_meta_altitude">海拔：%1$s 米</string>
     <string name="collect.form_geopoint_meta_accuracy">精度：%1$s 米</string>
-    <string name="collect.form_attachment_meta_file.name">文件名：%s</string>
     <string name="collect.form_meta_file.size">文件大小：%s</string>
     <string name="collect.form_toast_fail.load.attachment">加载附件时出错，请重试。</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">触摸任意位置 3 秒钟，记录位置。</string>
@@ -198,15 +189,10 @@
     <string name="collect_toast_fail.connection.too.weak">您的网络连接太弱，无法发送表单。请重试。</string>
     <string name="gallery_toast_file.encrypted">文件已加密</string>
     <string name="settings.docu_toast_disconnect.servers.delete">已删除所有表格和服务器</string>
-    <string name="collect.help_expl_not.connected.to.server">为了接收表单和提交数据，必须首先连接到服务器。请咨询您的组织获取服务器信息，并设置服务器。</string>
-    <string name="collect.help_expl_odk">如果要创建自己的表单，请<a href="https://hzontal.org/contact/">联系我们</a> 或使用 <a href="https://opendatakit.org/help/help-for-hire/">任何基于 Open Data Kit (ODK) 的服务</a></string>
-    <string name="collect.help_expl_no.internet">即使未连接到互联网，也可以填写表单。上线后将立即提交数据。</string>
     <string name="collect_toast_fail.data.too.large">由于附件太大，无法提交表单。请附加较小的文件。</string>
     <string name="collect.end_heading_submitting">正在提交</string>
     <string name="collect.end_exit_dialog.expl">如果现在退出，提交将停止，但可稍后提交剩余的文件。</string>
-    <string name="collect.end_subheading.expl_unchecked.items">未选中的条目将保存，以便稍后发送。</string>
     <string name="collect_toast_form.saved.for.later.submission">表格已保存，以便稍后提交</string>
-    <string name="collect.blank_action_unpin">取消置顶</string>
     <string name="collect.blank_action_pin">置顶</string>
     <string name="verification.prompt_dialog.expl">验证模式开启但 GPS 关闭。为了记录证据的位置，请打开 GPS。</string>
     <string name="verification.prompt_action_ignore">忽略</string>
@@ -264,8 +250,6 @@
     <string name="action_upload">上传</string>
     <string name="collect.blank_action.desc_more.options">更多选项</string>
     <string name="action_next">下一个</string>
-    <string name="meter">%f 米</string>
-    <string name="meter_per_second">%f 米/秒</string>
     <string name="tella">Tella</string>
     <string name="intro_document_protect">记录和保护</string>
     <string name="onboard_setup_lock">如何锁定 Tella？</string>
@@ -285,7 +269,6 @@
     <string name="settings.servers.title_server.settings">服务器</string>
     <string name="settings.servers.add_server.expl">连接到服务器，为您的组织收集和发送数据</string>
     <string name="settings.servers_auto.upload_action">自动上传到服务器</string>
-    <string name="settings.servers_auto.upload_action.expl">拍摄或录制照片、视频或音频，或将其导入到 Tella 之后，将立即上传到报告服务器。</string>
     <string name="settings.servers_auto.delete_action.expl">如果激活，文件上传完成时，Tella 将立即自动删除这些文件。</string>
     <string name="settings.servers_auto.upload.server.selection">用于自动上传的服务器</string>
     <string name="settings.servers_add.server.forms">表格</string>
@@ -321,17 +304,10 @@
     <string name="settings.servers_remove.camouflage.method">移除伪装</string>
     <string name="settings.servers_hide_tella_title">隐藏 Tella</string>
     <string name="settings.servers_hide_tella_desc">选择隐藏 Tella 的首选方式</string>
-    <string name="settings.servers_setup_camouflage_title">设置伪装</string>
-    <string name="settings.servers_setup_camouflage_description">提供两个伪装选项。第一个较快但不太安全；第二个较繁琐但安全性更高。</string>
-    <string name="settings.servers_setup_change_camouflage_title">更改名称和图标</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">Tella 将以不同的应用名称和图标显示在主屏幕上</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">隐藏在真实应用程序背后</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">最安全的选择：将 Tella 伪装为实际可用的应用</string>
     <string name="settings.servers_setup_change_name_icon_title">更改名称和图标</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b>不太安全：</b> Tella 在主屏幕上以不同的名称和图标显示。点击伪装图标即可打开 Tella。</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">伪装为计算器应用</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b>更安全：</b>将 Tella 伪装在正常工作的计算器后面。在计算器内输入 PIN 码解锁 Tella。</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">只有使用 PIN 码应用锁才能实现计算器伪装。&lt;font color=\"#D6933B\"&gt;&lt;b&gt;在此更改应用锁&lt;/font&gt;&lt;/b&gt;</string>
     <string name="settings.sec_change_lock_type_warning">更改应用锁方式之后，将禁用伪装功能</string>
     <string name="action_continue">继续</string>
     <string name="settings.camo_icamera">iCamera</string>
@@ -349,7 +325,6 @@
     <string name="settings.camo_time">时间</string>
     <string name="settings.camo_stopwatch">秒表</string>
     <string name="fragment_mic">麦克风</string>
-    <string name="mic_recording">正在录音</string>
     <string name="mic_rename_recording">重命名录音</string>
     <string name="recorder_toast_recording.saved">音频录音已保存为 Tella 文件</string>
     <string name="onboard.intro_title">欢迎使用 Tella</string>
@@ -374,13 +349,11 @@
     <string name="onboard.default_btn_title_hide_tella">保留 Tella 的默认外观</string>
     <string name="onboard.default_btn_subtitle_hide_tella">Tella 在主屏幕上保持可见</string>
     <string name="onboard.title_advanced_complete">高级自定义设置完成！</string>
-    <string name="onboard.expl_advanced_complete">您随时可以在“设置”中继续更改您的偏好设置。</string>
     <string name="onboard.title_connected_server">已连接到服务器</string>
     <string name="onboard.expl_connected_server">Tella 已成功连接到服务器，您可以分享数据了。</string>
     <string name="onboard.expl_hide_tella_set">您的伪装已设置完成！可随时在设置中更改。</string>
     <string name="onboard.hide_behind_calculator_not_possible">只有使用 PIN 码应用锁才能实现计算器伪装。</string>
     <string name="onboard.calculator_button">选择计算器</string>
-    <string name="onboard.calculator_expl">Tella 将隐藏在正常运行的计算器应用后面。请在计算器内输入 PIN 码，然后输入“=“即可解锁 Tella</string>
     <string name="settings.general_recent_files_switch_title">最近文件</string>
     <string name="settings.general_recent_files_switch_expl">在 Tella 主屏幕上显示最近文件的预览和快捷方式。</string>
     <string name="settings.general_favorite_forms_switch_title">收藏表格</string>
@@ -389,35 +362,12 @@
     <string name="settings.sec_confirm_camouflage_desc">要重新打开 Tella，请从应用中查找 %s 应用图标。</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">要重新打开 Tella，从应用中查找计算器图标。请在计算器中输入 PIN 码，然后输入“=”，即可解锁 Tella。</string>
     <string name="settings.sec_confirm_exit_tella">退出 Tella</string>
-    <string name="Vault_Move_AppBar">移动”%s“</string>
     <string name="Vault_CreateFolder_SheetAction">创建</string>
-    <string name="ServerSettings_ServerName_ToolTip">为了以后添加更多服务器并进行区分，请命名您的服务器。可使用组织名或项目名等。</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="other">已导入 %s 个文件</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">正在导入和加密</string>
-    <string name="Rec_Exit_SheetTitle">保存录音？</string>
-    <string name="Rec_Exit_SheetText">您的录音尚未保存。是否在退出前保存？</string>
-    <string name="Vault_AudioRecordings_AppBar">录音</string>
-    <string name="Vault_Encryting_SheetText">%d% 已完成</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">取消加密并删除文件？</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">如果取消，您的文件将丢失</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">恢复加密</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">删除文件</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">更改应用锁方式并去除伪装？</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">当前计算器伪装功能仅兼容 PIN 码。如果更改应用锁方式，Tella 将不再伪装，并显示在手机主屏幕上。</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">移除伪装</string>
-    <string name="SettingsCamo_EnterLock_Password">输入您的密码以更改伪装方式</string>
-    <string name="settings.gen_select_about">关于与帮助</string>
     <string name="settings.gen_select_language">语言</string>
-    <string name="home_action.desc_quick.exit">退出</string>
-    <string name="settings.camo_camera4">相机</string>
-    <string name="settings.camo_camera3">CameraPro</string>
-    <string name="settings.camo_camera2">SuperCam</string>
-    <string name="settings.camo_camera1">EasyCam</string>
-    <string name="settings.camo_weather3">当前天气</string>
-    <string name="settings.camo_weather2">当地天气</string>
-    <string name="settings.camo_weather1">天气</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">Tella Web</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Uwazi</string>
     <string name="collect.outbox_tab.title">发件箱</string>
@@ -428,7 +378,6 @@
     <string name="Uwazi_Action_FillEntity">创建实体</string>
     <string name="Uwazi_Action_RemoveTemplate">删除模板</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">是否确定删除此模板？</string>
-    <string name="UWAZI_Language_Header_Title">Uwazi 语言</string>
     <string name="Uwazi_Language_Screen_Description">这个 Uwazi 集合有数种语言版本。请选择想要下载模板的语言。</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">在 Tella 的主屏幕上显示收藏模板的快捷方式。</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">收藏模板</string>
@@ -438,10 +387,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">没有实体草稿。</string>
     <string name="Uwazi_Action_Save_Draft">保存草稿</string>
     <string name="Uwazi_Subtitle_RemoveDraft">是否确定删除此草稿？</string>
-    <string name="Uwazi_Form_MediaHeader">附件</string>
     <string name="Uwazi_EntryInstance_SavedInfo">实体已保存为草稿。</string>
     <string name="Uwazi_Action_EditDraft">编辑草稿</string>
-    <string name="Uwazi_Action_RemoveDraft">移除草稿</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">摘要</string>
     <string name="Uwazi_Action_ViewEntity">查看实体</string>
     <string name="Uwazi_Action_DeleteEntity">删除实体</string>
@@ -462,7 +409,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">隐藏文件</string>
     <string name="Uwazi_MiltiFileWidget_Help">选择任意数量的文件</string>
     <string name="Uwazi_WidgetMedia_Select_Text">选择音频或视频文件</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">选择照片</string>
     <string name="Uwazi_WidgetMedia_Description_Text">附加视频或音频文件</string>
     <string name="Uwazi_WidgetImage_Select_Text">选择图像文件</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">附加图像文件</string>
@@ -470,7 +416,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">用相机拍照</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">从 Tella 文件中选择</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">从设备中选择</string>
-    <string name="Uwazi_Widget_Sheet_Description">选择文件的添加方式</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">此字段为必填项。</string>
     <string name="Uwazi_Server_Title">服务器 ：</string>
     <string name="Uwazi_Template_Title">模板 ：</string>
@@ -481,12 +426,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">选择 PDF 文件</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">主文档</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">可附加任意数量的 PDF 文件</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">选择添加 PDF 文件的方式</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">支持文件</string>
     <string name="Uwazi_Drafts_Header_Text">这些是尚未提交的实体。 点击某个实体以继续处理。</string>
     <string name="Uwazi_Outbox_Header_Text">这些是准备发送或已部分发送的实体。</string>
     <string name="Uwazi_Submitted_Header_Text">这些是已提交的实体。</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">选择文件的添加方式</string>
     <string-array name="Uwazi_Language_Array">
         <item>英语</item>
         <item>阿拉伯语</item>
@@ -561,61 +504,14 @@
     <string name="settings.serv_add.server.selection_dialog.description">如果不确定，请咨询您的组织。</string>
     <string name="Timeout_Warning_Title">警告</string>
     <string name="Timeout_Warning_Description">为了执行此操作，Tella 将保持解锁状态 3 分钟。</string>
-    <string name="onboard_setup_text">您想如何设置 Tella？</string>
-    <string name="onboard_full_setup">完整设置</string>
-    <string name="onboard_quick_setup">快速设置</string>
-    <string name="onboard_setup_explore_custom">探索应用，自由定制</string>
-    <string name="onboard_setup_start">设置应用锁，立即开始</string>
-    <string name="onboard_setup_customization">是否有自定义代码或文件？</string>
     <string name="settings.camo_clock">时钟</string>
     <string name="onboard.intro_organization_code">我有所在组织提供的代码</string>
-    <string name="onboard.customization_title">自定义</string>
-    <string name="onboard.customization_subtitle">请输入您的自定义代码</string>
-    <string name="onboard.customization_expl">您的组织可能提供一个代码，以便根据他们的要求来设置 Tella。</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">查找文件验证信息时出现错误。请重试</string>
-    <string name="upload_toast.fail.finding.file.to.upload">查找要上传的文件时出现错误。请重试</string>
-    <string name="gallery_app.bar">图库</string>
-    <string name="home_gallery.button">图库</string>
-    <string name="onboarding_action_create.pattern">创建图案</string>
-    <string name="permission_dialog.expl_mic">为了录制音频，Tella 需要获得麦克风的访问权限。</string>
-    <string name="home_action.expl_camera">点击任意位置打开相机</string>
-    <string name="gallery_toast_file.imported.from.device">文件已添加到您的图库</string>
     <string name="permission_dialog.expl_camera.mic">为了拍摄照片、视频及录音，Tella 需要摄像头和麦克风的访问权限。</string>
-    <string name="permission_dialog.expl_camera">为了拍摄照片和视频，Tella 需要获得相机访问权限。</string>
-    <string name="gallery_subheading_show">展示</string>
-    <string name="gallery_list.item_show.all.files">全部</string>
-    <string name="gallery_list.items_show.only.photos">照片</string>
-    <string name="gallery_list.items_show.only.videos">视频</string>
-    <string name="gallery_list.items_show.only.audio">录音</string>
-    <string name="onboard.camo_heading">伪装</string>
-    <string name="settings.camo_calculator1">简易数学</string>
-    <string name="settings.docu_dialog.action_hide">隐藏</string>
-    <string name="settings.docu_auto.upload.server.selection_select">服务器</string>
-    <string name="upload_dialog.title_select.server">服务器选择</string>
-    <string name="settings.docu_connect.to.servers_enable_action">连接到服务器</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">管理服务器连接，以发送数据。</string>
-    <string name="settings.docu_disable.servers_dialog.title">断开服务器连接</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">想要将服务器连接完全删除，或仅将其隐藏？隐藏时，服务器信息保留在内存中，以便快速重新连接并向服务器提交数据。</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">如果删除此服务器，您的文件将不再自动上传。</string>
-    <string name="settings.docu_auto.upload_action">自动上传</string>
-    <string name="settings.docu_auto.delete_action.expl">文件上传到服务器后，Tella 将立即从设备删除这些文件。</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">您将无法再向此服务器上传文件。</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="other">%d 个文件</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">已上传 %d/%d MB</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="other">已上传 %d 个文件</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="other">剩余 %d 分钟</item>
-    </plurals>
     <string name="settings.select_customization">自定义</string>
-    <string name="Uwazi_Send_Header_Title">实体结束</string>
-    <string name="Uwazi_Send_Entity_Title">实体结束</string>
     <string name="action_yes_in">YES, I’M IN!</string>
-    <string name="clean_insights.signed_for_days">You have signed up to share your data.</string>
-    <string name="Javarosa_Upgrade_Warning_Description">我们升级了部分 Tella 库，需要重新下载所有表单。</string>
     <string name="Javarosa_Upgrade_Toast">正在更新表单，请稍候。</string>
     <string name="Settings_Reports_Choose_Credentials">您有用户名和密码吗？</string>
     <string name="Server_Connect_Icon">服务器连接图像</string>
@@ -629,8 +525,6 @@
     <string name="Setting_Reports_Share_Information_Description">在发送报告时，包含有关设备及位置的信息，以使您的文件可验证。</string>
     <string name="Setting_Reports_Background_Upload">后台上传</string>
     <string name="Setting_Reports_Background_Upload_Description">在执行其他任务或退出 Tella 时，可继续上传报告。 警告：如果启用，Tela 将保持解锁状态，直到所有报告上传完毕。</string>
-    <string name="Setting_Reports_Settings_Completed">高级设置完成</string>
-    <string name="Setting_Reports_Settings_Completed_Description">您随时可以在 Tella 设置中更改报告偏好设置。</string>
     <string name="Drafts_Reports_Empty_Message">草稿箱目前为空。尚未提交的报告将在这里显示。</string>
     <string name="Outbox_Reports_Empty_Message">发件箱目前为空。准备发送的报告将在这里显示。</string>
     <string name="Submitted_Reports_Empty_Message">尚未提交报告。</string>
@@ -648,7 +542,6 @@
     <string name="File_Uploaded_on">上传于</string>
     <string name="File_Uploaded">已上传</string>
     <string name="Delete_Report_Confirmation">是否确定删除此报告？</string>
-    <string name="Delete_Submitted_Report_Confirmation">是否确定从记录中删除已发送报告？</string>
     <string name="View_Report">查看</string>
     <string name="Delete_Report">删除</string>
     <string name="Paused_Report">已暂停</string>
@@ -689,7 +582,6 @@
     <string name="action_open_bottom_sheet">打开底部菜单</string>
     <string name="action_add">添加</string>
     <string name="action_go_next">下一个</string>
-    <string name="action_move">移动</string>
     <string name="action_favorite">收藏</string>
     <string name="action_unfavorite">取消收藏</string>
     <string name="action_select">选择</string>
@@ -729,15 +621,11 @@
     <string name="Settings_Ten_Attempts">10 次尝试</string>
     <string name="Settings_Twenty_Attempts">20 次尝试</string>
     <string name="Settings_Off">关闭</string>
-    <string name="Settings_On">打开</string>
     <string name="Settings_Disabled">已禁用</string>
-    <string name="Settings_remaining_attempts_before_deletion">在解锁界面，显示剩余的解锁失败次数，之后将删除 Tella 中的所有内容。</string>
     <string name="Settings_failed_unlock_message_template">%1$d 次解锁失败后，您的 Tella 数据将被删除。</string>
     <string name="Settings_feature_not_available_camouflage">本功能在计算器伪装下不可用。要开启本功能请更改伪装。</string>
-    <string name="Auto_Upload_Report">您导入的文件已自动上传为报告。</string>
     <string name="Auto_Upload_Media_Report">您拍摄的照片/视频已自动上传为报告。</string>
     <string name="Auto_Upload_Recording_Report">您录制的内容已自动上传为报告。</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">您导入的文件已作为报告上传并自动删除。</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">“您拍摄的照片/视频已作为报告上传，并已自动删除。”</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">“您录制的内容已作为报告上传，并已自动删除。”</string>
     <string name="Report_Available_in_Outbox">您的报告可在发件箱中查看</string>
@@ -778,13 +666,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">这些是空白表单，您可以填写。</string>
     <string name="background_activities">后台活动</string>
     <string name="current_background_activities">这些是目前正在后台进行的活动。</string>
-    <string name="file_encryption_in_progress">文件加密进行中</string>
     <string name="no_background_activity">目前后台没有正在进行的活动。</string>
     <string name="encryption_in_progress">文件加密进行中</string>
     <string name="encryption_exit_prompt">后台正在加密文件。是否退出并丢失这些文件？</string>
     <string name="exit_discard_files">退出并丢弃文件</string>
-    <string name="exit_and_discard_files">退出并丢弃文件</string>
-    <string name="files_being_encrypted_message">后台正在加密文件。是否退出并丢失这些文件？</string>
     <string name="Home_BottomNav_Resources">资源</string>
     <string name="Resources_DownloadedTitle">已下载</string>
     <string name="Resources_DownloadedEmptyMessage">尚未下载任何资源。点击下方每个资源旁边的“下载”图标即可下载。</string>
@@ -797,15 +682,12 @@
     <string name="Resources_DialogTitle_StopDownload">停止下载并退出？</string>
     <string name="Resources_DialogMsg_StopDownload">下载进度将丢失。您可稍后回来重新下载此资源。</string>
     <string name="Resources_KeepDownloading">继续下载</string>
-    <string name="Resources_Exit">退出</string>
     <string name="Error_DownloadFailed">错误：下载失败</string>
     <string name="exit_and_discard_verification_info">退出并丢弃验证信息</string>
     <string name="recording_in_progress_exit_warning">Tella 仍在记录设备和位置的信息。如果退出，您的文件将无法验证。</string>
     <string name="exit_and_discard_info">退出和丢弃信息</string>
     <string name="back">返回</string>
     <string name="encrypting">加密</string>
-    <string name="Sensitive_Chnage_Title">⚠️ 下一版本将有重大变更</string>
-    <string name="Sensitive_Chnage_Description">将于 24 年 7 月 15 日发布的 Tella 的下一版本包含重大技术改进。这些更改会带来一项小风险：升级到新版本时，会丢失一些文件。 如果您在 Tella 中存储了敏感文件，我们建议在更新前将它们复制到 Tella 以外的安全地方。 点击下方的“了解更多”，查看关于这次更新更多信息以及如何从 Tella 导出所有文件的指南。</string>
     <string name="Learn_More">了解更多</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="other">选中 %1$d 个实体</item>
@@ -817,7 +699,6 @@
     <string name="Analytics_contribute_more_info2">请访问此页面。</string>
     <string name="Analytics_contribute_title">是否参与？</string>
     <string name="Analytics_contribute_description">您可随时前往“设置”选择退出。</string>
-    <string name="Analytics_contribute_info_link">有关数据如何收集的更多信息，请访问此页面。</string>
     <string name="Analytics_how_works_title">工作原理</string>
     <string name="Analytics_how_works_description">• 我们使用 DivviUp，尊重隐私的数据分析系统 • 我们收集尽量少的数据。 • 所有数据均匿名，绝不会与您本人关联。</string>
     <string name="Analytics_questions_title">具体问题</string>
@@ -871,8 +752,6 @@
     <string name="NextCloud">Nextcloud</string>
     <string name="NextCloud_Create_New_Folder">新建文件夹</string>
     <string name="NextCloud_Create_New_Folder_Description">报告将上传到 Nextcloud 上的新文件夹。请在此处命名此文件夹。</string>
-    <string name="NextCloud_Folder_Name">文件夹名称</string>
-    <string name="Error_Connecting_To_Server_Msg">连接服务器出错。请重试。</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -900,9 +779,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">前往 Nextcloud</string>
     <string name="google_drive_create_folder_description">您的报告会上传到 Google 云端硬盘的新文件夹，请在这里命名此文件夹。</string>
     <string name="folder_name">文件夹名称</string>
@@ -916,7 +792,6 @@
     <string name="Collect_MediaWidget_Attach_File">附加文件</string>
     <string name="form_successfully_submitted">已成功提交 %1$s</string>
     <string name="error_file_not_found">想要导入的文件不可用，请重试。</string>
-    <string name="select_file_picker">请选择文件管理器</string>
     <string name="gallery_toast_fail_import_no_file_manager">未找到文件管理器应用。请安装相关应用（如 Google 文件文件极客、Fossify File Manager 或其他文件管理器）以导入文件。</string>
     <string name="onboard_lock_warning_title">小心丢失文件</string>
     <string name="onboard_lock_warning_message">应用锁是访问 Tella 文件的唯一途径。</string>
@@ -931,8 +806,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">是否删除实体？</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">是否确定从设备删除此表单？请注意，由于表单已提交，数据将保留在您所在组织的服务器上。</string>
     <string name="Uwazi_Entity_Deleted_Toast">“%1$s”已删除。</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">新建 Google 云盘文件夹</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella 已不再支持共享云盘。如需继续向 Google 云端硬盘提交报告，请新建个人文件夹。</string>
     <string name="google_drive_reconnect_sheet_title">重新连接 Google 云端硬盘</string>
     <string name="google_drive_reconnect_sheet_message">此文件夹已无法访问。如需继续提交报告，请新建文件夹或重新连接您的账号。</string>
     <string name="onboard.nearby_sharing_expl">无需互联网连接，即可与附近的设备分享文件。</string>
@@ -944,21 +817,16 @@
     <string name="connect_manually">手动连接</string>
     <string name="show_device_information">显示设备信息</string>
     <string name="device_connection_instructions">发送人需要输入以下信息才能连接到您的设备。</string>
-    <string name="connect_code">连接代码</string>
     <string name="pin">PIN 码</string>
     <string name="port">端口</string>
     <string name="verification">验证</string>
-    <string name="verify_sequence_match">请确保此序列与发送人设备上显示的序列一致。</string>
     <string name="nearbySharing_verifyConnection_sender">为确保连接安全，请确认上方的数字序列与接收人设备上显示的数字序列一致。</string>
     <string name="nearbySharing_verifyConnection_recipient">为确保连接安全，请确认上述数字序列与另一台设备上显示的数字序列一致。</string>
     <string name="nearbySharing_verifyConnection_warning">如果序列不匹配，连接可能不安全，应断开连接。</string>
     <string name="confirm_and_connect">确认并连接</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">建立连接</string>
-    <string name="wifi_connection_instruction">请确保两台设备连接到同一个 Wi-Fi 网络。</string>
     <string name="tips_to_connect_title">连接技巧</string>
-    <string name="tips_to_connect_body">1. Wi-Fi 网络无需连接到互联网。 2. 通过手机热点功能，您可创建自己的 Wi-Fi 网络。 3. 禁用所有 VPN 连接。</string>
-    <string name="current_wifi_network">当前 Wi-Fi 网络</string>
     <string name="same_wifi_text">是的，我们使用同一个 Wi-Fi 网络</string>
     <string name="NearBySharing">附近分享</string>
     <string name="share_files_description">与附近设备分享文件，无需互联网连接 1. 两台设备必须连接到同一 Wi-Fi 网络 2. 分享文件时，请确保可信任对方</string>
@@ -969,8 +837,6 @@
     <string name="how_it_works">工作原理</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">输入接收人的设备信息，以便在网络上查找</string>
-    <string name="make_sure_sequence_matches">请确保此序列与发送人设备上显示的序列一致。</string>
-    <string name="make_sure_sequence_matches_recipient">请确保此序列与接收人设备上显示的序列一致。</string>
     <string name="discard_and_start_over">丢弃并重新开始</string>
     <string name="waiting_for_the_sender_to_share_files">等待发送人分享文件</string>
     <string name="prepare_upload_message">发送人试图向您发送 %1$d 个文件</string>
@@ -981,13 +847,10 @@
     <string name="your_progress_will_be_lost">您的进度将丢失。</string>
     <string name="ip_address">IP 地址</string>
     <string name="sender_files_rejected">发件人文件被拒绝。</string>
-    <string name="the_receiver_accepted_the_files_transfer">“接收人已接受文件传输。”</string>
     <string name="recipient_rejected_the_files">接收人已拒绝接受文件。</string>
     <string name="receiving_and_encrypting_files">接收和加密文件</string>
     <string name="sending_files">正在发送文件</string>
     <string name="send_files_title">发送文件</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">获取 WiFi SSID 需要位置权限。</string>
-    <string name="failed_to_open_location_settings">无法打开位置设置。</string>
     <string name="try_again">重试</string>
     <string name="stop_sharing_files">是否停止分享文件？</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">附近分享功能将停止。接收方将无法访问传输未完成的文件。</string>
@@ -1054,17 +917,12 @@
     <string name="feedback_metadata_release_line">App release: %1$s</string>
     <string name="Foss_Feature_Unavailable_Title">Feature unavailable</string>
     <string name="peer_to_peer_missing_file_hash">Some files are missing a checksum and can\'t be sent. Try again later or re-add the files.</string>
-    <string name="peer_to_peer_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
     <string name="onboard.expl_camera_info">这些文件保存在 Tella 中，无法从手机的常规相册中查看。</string>
     <string name="onboard.title_nearby_sharing">仅分享文件</string>
-    <string name="peer_to_peer_invalid_pin">Invalid PIN</string>
     <string name="peer_to_peer_invalid_request_format">Invalid request format.</string>
     <string name="peer_to_peer_active_session_exists">A session is already active on the other device. Try again later.</string>
     <string name="peer_to_peer_server_error_try_later">Server error. Try again later.</string>
     <string name="peer_to_peer_receiver_rejected_registration">The recipient rejected the connection.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Could not start the transfer. Check your files and try again.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Another transfer may be active. Try again later.</string>
-    <string name="peer_to_peer_upload_interrupted">The transfer could not be completed. Try again later.</string>
     <string name="no_file_selected">No file selected</string>
     <string name="back_to_home_action">返回首页</string>
     <string name="dont_show_again">Don’t show again</string>
@@ -1073,13 +931,7 @@
     <string name="collect_form_geopoint_first_load_title">Loading map data for your area</string>
     <string name="collect_form_geopoint_first_load_message">Please wait until the map finishes loading before selecting a location.</string>
     <string name="verification.prompt_dialog.media.file.expl">验证模式开启但 GPS 关闭。为了记录证据的位置，请打开 GPS。</string>
-    <string name="camera_shutter_dnd_dialog_expl">To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” mode for the Tella app.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">For added security, you can silence the shutter sound on Tella’s camera. To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” for the Tella app.</string>
-    <string name="camera_shutter_dnd_enable_action">启用</string>
-    <string name="camera_shutter_dnd_disable_action">禁用</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Show URL</string>
-    <string name="action_go_to_settings">前往设置</string>
-    <string name="scan_recipient_qr_code">扫描接收人的二维码</string>
     <string name="peer_to_peer_manual_ping_failed">Could not reach the other device. Check the connection details and that both devices are on the same Wi-Fi network.</string>
     <string name="peer_to_peer_incompatible_versions_title">Incompatible versions</string>
     <string name="peer_to_peer_incompatible_versions_message">The other device is running an older, incompatible version of Tella. Both devices need to be updated to use Nearby Sharing.</string>
