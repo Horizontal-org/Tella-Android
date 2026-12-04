@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">دانلود</string>
     <string name="settings_text_empty.field">این قسمت نمی‌تواند خالی باشد.</string>
     <string name="home_toast_back.exit">برای خروج از برنامه، دوباره دکمه «بازگشت» را بزنید</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">هنگام بارگذاری فهرست سرورها، خطایی رخ داد. لطفا دوباره امتحان کنید</string>
     <string name="settings.docu_toast_fail.create.server">هنگام ایجاد تنظیمات سرور، خطایی رخ داد. لطفا دوباره امتحان کنید</string>
     <string name="settings.docu_toast_fail.update.server">هنگام بارگذاری تنظیمات سرور، خطایی رخ داد. لطفا دوباره امتحان کنید</string>
     <string name="settings.docu_toast_fail.delete.server">هنگام حذف تنظیمات سرور، خطایی رخ داد. لطفا دوباره امتحان کنید</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">URL سرور</string>
     <string name="collect.sent_tab.title">ارسال شد</string>
     <string name="home_expl_cancel.quick.delete">برای لغو کردن، روی هر نقطه ای از صفحه ضربه بزنید</string>
-    <string name="recorder_app.bar">ضبط کننده</string>
     <string name="settings.docu_field_username">نام کاربری</string>
     <string name="collect.draft_meta_date.updated">به‌روزر رسانی شد: %1$s</string>
     <string name="settings.about_app.version">نسخه</string>
@@ -73,25 +71,20 @@
     <string name="action_share">اشتراک‌گذاری</string>
     <string name="collect_toast_fail.submission.unauthorized">شما مجاز به ارسال این فرم نیستید. اگر فکر می‌کنید اشتباهی رخ داده است، با سازمان خود تماس بگیرید</string>
     <string name="gallery_toast_fail.importing.file">هنگام وارد کردن فایل خطایی رخ داد. لطفا دوباره امتحان کنید</string>
-    <string name="collect.end_heading">پایان فرم</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">شما به اینترنت متصل نیستید. پس از ایجاد برقراری اتصال، دوباره امتحان کنید</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">فرم به‌صورت ناقص ارسال شد یا اصلاً ارسال نشد. آیا مطمئن هستید که می‌خواهید آن را کنار بگذارید؟</string>
     <string name="action_discard">کنار بگذار</string>
     <string name="collect.end_action_submit">ارسال</string>
     <string name="gallery_toast_fail.exporting.to.device">هنگام انتقال فایل‌ها خطایی رخ داد. لطفا دوباره امتحان کنید</string>
-    <string name="permission_dialog.expl_device.storage">به منظور انتقال فایل‌ها، Tella برای نوشتن در حافظه دستگاه، نیاز به اجازه دارد.</string>
     <string name="gallery_toast_fail.deleting.files">هنگام حذف کردن فایل‌ها خطایی رخ داد. لطفا دوباره امتحان کنید.</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="one">%1$d file saved to the device</item>
         <item quantity="other">%1$d files saved to the device</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">فايل حذف شود؟</string>
-    <string name="gallery_delete.files_dialog.expl">فایل انتخاب‌شده برای همیشه از گالری شما حذف خواهد شد.</string>
     <string name="gallery_save.to.device_dialog.title">در گالری دستگاه ذخیره شود؟</string>
     <string name="gallery_save.to.device_dialog.expl">با این کار فایل شما از خارج از Tella، در گالری دستگاه شما و برای سایر برنامه‌ها، قابل دسترسی خواهد بود.</string>
     <string name="gallery_dialog.expl_encrypting">رمزگذاری</string>
     <string name="gallery_save.to.device_dialog.progress.expl">رمزگشایی</string>
-    <string name="gallery_toast_fail.import">هنگام باز کردن گالری برای وارد کردن فایل خطایی رخ داد. لطفا دوباره امتحان کنید</string>
     <string name="gallery_toast_fail.saving.file">هنگام ذخیره کردن فایل خطایی رخ داد. لطفا دوباره امتحان کنید</string>
     <string name="collect_toast_fail.attaching.file.to.form">هنگام پیوست کردن فایل خطایی رخ داد. لطفا دوباره امتحان کنید</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">هنگام دانلود کردن فرم خطایی رخ داد. لطفا دوباره امتحان کنید</string>
@@ -136,12 +129,10 @@
     <string name="collect.form_dialog.action_dont.add.group">اضافه نکن</string>
     <string name="collect.form_select.attachment_app.bar">انتخاب فایل</string>
     <string name="collect.form_geopoint_app.bar">ثبت موقعیت</string>
-    <string name="collect.form_geopoint_marker_content.desc">موقعیت ثبت شد</string>
     <string name="collect.form_geopoint_meta_latitude">عرض جغرافیایی: %1$s</string>
     <string name="collect.form_geopoint_meta_longitude">طول جغرافیایی: %1$s</string>
     <string name="collect.form_geopoint_meta_altitude">ارتفاع: %1$s متر</string>
     <string name="collect.form_geopoint_meta_accuracy">دقت: %1$s متر</string>
-    <string name="collect.form_attachment_meta_file.name">نام فایل: %s</string>
     <string name="collect.form_meta_file.size">اندازه فایل: %s</string>
     <string name="collect.form_toast_fail.load.attachment">هنگام بارگذاری پیوست خطایی رخ داد. لطفا دوباره امتحان کنید</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">برای ثبت کردن موقعیت، هر نقطه‌ای از صفحه را به مدت 3 ثانیه لمس کنید.</string>
@@ -200,15 +191,10 @@
     <string name="collect_toast_fail.connection.too.weak">اتصال اینترنت شما برای ارسال فرم بسیار ضعیف است. لطفا دوباره امتحان کنید</string>
     <string name="gallery_toast_file.encrypted">فایل رمزگذاری شد</string>
     <string name="settings.docu_toast_disconnect.servers.delete">همه فرم‌ها و سرورها حذف شدند</string>
-    <string name="collect.help_expl_not.connected.to.server">برای دریافت فرم‌ها و ارسال داده‌ها، باید ابتدا به سرور متصل شوید. اطلاعات سرور را از سازمان خود بخواهید و یک سرور راه‌اندازی کنید.</string>
-    <string name="collect.help_expl_odk">اگر می‌خواهید فرم‌های خود را ایجاد کنید، <a href="https://hzontal.org/contact/">با ما تماس بگیرید</a> یا از <a href="https://opendatakit.org/help/help-for-hire/">سرویس‌های Open Data Kit (ODK)</a> استفاده کنید</string>
-    <string name="collect.help_expl_no.internet">اگر به اینترنت متصل نباشید، باز هم می‌توانید فرم‌ها را پر کنید. داده‌ها به‌محض برقرار شدن ارتباط ارسال خواهند شد.</string>
     <string name="collect_toast_fail.data.too.large">ارسال فرم شما به دلیل بزرگ بودن پیوست‌ها امکان‌پذیر نیست. لطفا فایل‌های کوچکتری پیوست کنید</string>
     <string name="collect.end_heading_submitting">در حال ارسال</string>
     <string name="collect.end_exit_dialog.expl">اگر اکنون خارج شوید، فرآیند ارسال متوقف می‌شود ولی بعداً می‌توانید فایل‌های باقی‌مانده را ارسال کنید.</string>
-    <string name="collect.end_subheading.expl_unchecked.items">موارد علامت‌نخورده ذخیره می‌شوند تا در زمان دیگری ارسال شوند.</string>
     <string name="collect_toast_form.saved.for.later.submission">فرم برای ارسال در آینده ذخیره شد</string>
-    <string name="collect.blank_action_unpin">جدا کردن از قسمت بالا</string>
     <string name="collect.blank_action_pin">سنجاق کردن به قسمت بالا</string>
     <string name="verification.prompt_dialog.expl">حالت راستی‌آزمایی «فعال» ولی GPS «غیرفعال» است. برای ثبت کردن موقعیت دستگاه خود، GPS را فعال کنید.</string>
     <string name="verification.prompt_action_ignore">نادیده بگیر</string>
@@ -266,8 +252,6 @@
     <string name="action_upload">بارگذاری</string>
     <string name="collect.blank_action.desc_more.options">گزینه‌های بیشتر</string>
     <string name="action_next">بعدی</string>
-    <string name="meter">%f m</string>
-    <string name="meter_per_second">%f m/s</string>
     <string name="tella">Tella</string>
     <string name="intro_document_protect">مستندسازی و محافظت</string>
     <string name="onboard_setup_lock">چگونه می‌خواهید Tella را قفل کنید؟</string>
@@ -287,7 +271,6 @@
     <string name="settings.servers.title_server.settings">سرورها</string>
     <string name="settings.servers.add_server.expl">برای جمع‌آوری و ارسال داده به سازمان خود، به سرورها وصل شوید.</string>
     <string name="settings.servers_auto.upload_action">بارگذاری خودکار بر روی سرور</string>
-    <string name="settings.servers_auto.upload_action.expl">فایل‌ها را به‌محض ثبت شدن (عکس، ویدئو یا فایل صوتی) یا وارد شدن در Tella، در سرور «گزارش‌ها» بارگذاری کنید.</string>
     <string name="settings.servers_auto.delete_action.expl">در صورت فعال بودن، Tella به‌طور خودکار فایل‌های بارگذاری‌شده را به محض پایان یافتن فرآیند بارگذاری، حذف می‌کند.</string>
     <string name="settings.servers_auto.upload.server.selection">سرور برای بارگذاری خودکار</string>
     <string name="settings.servers_add.server.forms">فرم‌ها</string>
@@ -323,17 +306,10 @@
     <string name="settings.servers_remove.camouflage.method">حذف استتار</string>
     <string name="settings.servers_hide_tella_title">پنهان کردن Tella</string>
     <string name="settings.servers_hide_tella_desc">روش ترجیحی پنهان کردن Tella را انتخاب کنید</string>
-    <string name="settings.servers_setup_camouflage_title">راه‌اندازی استتار</string>
-    <string name="settings.servers_setup_camouflage_description">دو گزینه استتار در دسترس است. گزینه نخست سریع‌تر ولی با سطح امنیت پایین‌تر است. گزینه دوم دشوارتر ولی امن‌تر است.</string>
-    <string name="settings.servers_setup_change_camouflage_title">تغییر دادن نام و نماد</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">Tella با نام و نماد متفاوتی در صفحه اصلی ظاهر می‌شود</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">پنهان کردن پشت برنامه واقعی</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">ایمن‌ترین گزینه: پنهان کردن Tella پشت برنامه فعال واقعی</string>
     <string name="settings.servers_setup_change_name_icon_title">تغییر دادن نام و نماد</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b>با سطح امنیت پایین‌تر:</b> Tella با نام و نماد متفاوتی در صفحه اصلی ظاهر می‌شود. ضربه زدن بر روی نماد جدید سبب باز شدن Tella واقعی می‌شود.</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">پنهان کردن پشت برنامه ماشین‌حساب</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b>امن‌تر:</b>پنهان کردن Tella پشت یک برنامه ماشین‌حساب واقعی فعال. برای باز کردن قفل Tella، پین خود را در ماشین‌حساب وارد کنید.</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">The Calculator camouflage is only possible if you use a PIN lock.<font color="#D6933B"><b> Change lock here</b></font></string>
     <string name="settings.sec_change_lock_type_warning">اگر روش قفل کردن را تغییر دهید، قابلیت استتار غیرفعال می‌شود</string>
     <string name="action_continue">ادامه</string>
     <string name="settings.camo_icamera">iCamera</string>
@@ -351,7 +327,6 @@
     <string name="settings.camo_time">ساعت</string>
     <string name="settings.camo_stopwatch">کرونومتر</string>
     <string name="fragment_mic">میکروفون</string>
-    <string name="mic_recording">مورد ضبط شده</string>
     <string name="mic_rename_recording">تغییر نام فایل ضبط شده</string>
     <string name="recorder_toast_recording.saved">فایل صوتی در قسمت فایل‌های Tella ذخیره شد</string>
     <string name="onboard.intro_title">به Tella خوش آمدید</string>
@@ -376,13 +351,11 @@
     <string name="onboard.default_btn_title_hide_tella">حفظ ظاهر پیش‌فرض Tella</string>
     <string name="onboard.default_btn_subtitle_hide_tella">Tella روی صفحه اصلی قابل مشاهده باقی می‌ماند</string>
     <string name="onboard.title_advanced_complete">سفارشی‌سازی پیشرفته پایان یافت!</string>
-    <string name="onboard.expl_advanced_complete">در هر زمان می‌توانید ترجیحات خود را در قسمت «تنظیمات» تغییر دهید.</string>
     <string name="onboard.title_connected_server">به سرور متصل شد</string>
     <string name="onboard.expl_connected_server">Tella با موفقیت به سرور وصل شد و اکنون می‌توانید داده‌های خود را به اشتراک بگذارید.</string>
     <string name="onboard.expl_hide_tella_set">استتار شما تنظیم شد! می‌توانید آن را بعداً در قسمت «تنظیمات» تغییر دهید.</string>
     <string name="onboard.hide_behind_calculator_not_possible">استتار ماشین‌حساب فقط در صورتی امکان‌پذیر است که از قفل پین-دار استفاده کنید.</string>
     <string name="onboard.calculator_button">انتخاب ماشین‌حساب</string>
-    <string name="onboard.calculator_expl">Tella پشت یک برنامه ماشین‌حساب فعال پنهان می‌شود. برای باز کردن قفل Tella، ابتدا پین و سپس علامت مساوی (=) را در ماشین‌حساب وارد کنید</string>
     <string name="settings.general_recent_files_switch_title">فایل‌های اخیر</string>
     <string name="settings.general_recent_files_switch_expl">پیش‌نمایش و میانبر فایل‌های اخیر را در صفحه اصلی Tella نمایش دهید.</string>
     <string name="settings.general_favorite_forms_switch_title">فرم‌های موردعلاقه</string>
@@ -391,36 +364,13 @@
     <string name="settings.sec_confirm_camouflage_desc">برای باز کردن دوباره Tella، در بین برنامه‌ها به دنبال نماد برنامه %s بگردید.</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">برای باز کردن دوباره Tella، بین برنامه‌ها به دنبال نماد برنامه «ماشین‌حساب» بگردید. برای باز کردن قفل Tella، ابتدا پین و سپس علامت «مساوی» (=) را در ماشین‌حساب وارد کنید.</string>
     <string name="settings.sec_confirm_exit_tella">خروج از Tella</string>
-    <string name="Vault_Move_AppBar">انتقال \"%s\"</string>
     <string name="Vault_CreateFolder_SheetAction">ایجاد</string>
-    <string name="ServerSettings_ServerName_ToolTip">برای سرور خود نامی انتخاب کنید تا در صورت افزایش تعداد سرورها بتوانید آن را شناسایی کنید. می‌توانید نام سازمان، نام پروژه و... را به سرور بدهید.</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="one">file imported</item>
         <item quantity="other">files imported</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">وارد کردن و رمزگذاری</string>
-    <string name="Rec_Exit_SheetTitle">فایل صوتی ضبط شده ذخیره شود؟</string>
-    <string name="Rec_Exit_SheetText">فایل صوتی ضبط شده ذخیره نشده است. آیا می‌خواهید آن را پیش از خروج ذخیره کنید؟</string>
-    <string name="Vault_AudioRecordings_AppBar">فایل‌های صوتی ضبط شده</string>
-    <string name="Vault_Encryting_SheetText">%d% کامل</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">رمزگذاری لغو و فایل حذف شود؟</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">اگر لغو کنید، فایل شما از دست خواهد رفت</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">ازسرگیری رمزگذاری</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">حذف فايل</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">روش قفل کردن تغییر یابد و استتار حذف شود؟</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">استتار جاری با ماشین‌حساب فقط با قفل پین سازگار است. اگر روش قفل کردن را تغییر دهید، Tella دیگر استتار نمی‌شود و در صفحه اصلی تلفن دیده خواهد شد.</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">حذف استتار</string>
-    <string name="SettingsCamo_EnterLock_Password">برای تغییر دادن روش استتار، گذرواژه را وارد کنید</string>
-    <string name="settings.gen_select_about">درباره و راهنما</string>
     <string name="settings.gen_select_language">زبان</string>
-    <string name="home_action.desc_quick.exit">خروج</string>
-    <string name="settings.camo_camera4">دوربین</string>
-    <string name="settings.camo_camera3">CameraPro</string>
-    <string name="settings.camo_camera2">SuperCam</string>
-    <string name="settings.camo_camera1">EasyCam</string>
-    <string name="settings.camo_weather3">وضعیت کنونی هوا</string>
-    <string name="settings.camo_weather2">وضعیت هوای محلی</string>
-    <string name="settings.camo_weather1">وضعیت آب و هوا</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">Tella Web</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Uwazi</string>
     <string name="collect.outbox_tab.title">صندوق خروجی</string>
@@ -431,7 +381,6 @@
     <string name="Uwazi_Action_FillEntity">ایجاد مدخل</string>
     <string name="Uwazi_Action_RemoveTemplate">حذف قالب</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">آیا مطمئن هستید که می‌خواهید این قالب را حذف کنید؟</string>
-    <string name="UWAZI_Language_Header_Title">زبان Uwazi</string>
     <string name="Uwazi_Language_Screen_Description">این مجموعه Uwazi به چندین زبان در دسترس است. زبان موردنظر برای دانلود قالب را انتخاب کنید.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">میانبر قالب‌ها موردعلاقه را در صفحه اصلی Tella نمایش دهید.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">قالب‌های موردعلاقه</string>
@@ -441,10 +390,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">شما هیچ پیش‌نویس مدخلی ندارید.</string>
     <string name="Uwazi_Action_Save_Draft">ذخیره‌سازی پیش‌نویس</string>
     <string name="Uwazi_Subtitle_RemoveDraft">آیا مطمئن هستید که می‌خواهید این قالب را حذف کنید؟</string>
-    <string name="Uwazi_Form_MediaHeader">پیوست کردن فایل</string>
     <string name="Uwazi_EntryInstance_SavedInfo">مدخل به‌عنوان پیش‌نویس ذخیره می‌شود.</string>
     <string name="Uwazi_Action_EditDraft">ویرایش پیش‌نویس</string>
-    <string name="Uwazi_Action_RemoveDraft">حذف پیش‌نویس</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">خلاصه</string>
     <string name="Uwazi_Action_ViewEntity">مشاهده مدخل</string>
     <string name="Uwazi_Action_DeleteEntity">حذف مدخل</string>
@@ -465,7 +412,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">پنهان کردن فایل‌ها</string>
     <string name="Uwazi_MiltiFileWidget_Help">محدودیت تعداد برای انتخاب فایل وجود ندارد</string>
     <string name="Uwazi_WidgetMedia_Select_Text">فایل صوتی یا ویدئو انتخاب کنید</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">انتخاب عکس</string>
     <string name="Uwazi_WidgetMedia_Description_Text">یک فایل ویدئویی یا صوتی پیوست کنید</string>
     <string name="Uwazi_WidgetImage_Select_Text">انتخاب فایل تصویر</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">پیوست کردن فایل تصویر</string>
@@ -473,7 +419,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">گرفتن عکس با دوربین</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">انتخاب از فایل‌های Tella</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">انتخاب از دستگاه</string>
-    <string name="Uwazi_Widget_Sheet_Description">روش افزودن فایل‌ها را انتخاب کنید</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">پر کردن این قسمت الزامی است.</string>
     <string name="Uwazi_Server_Title">سرور:</string>
     <string name="Uwazi_Template_Title">قالب:</string>
@@ -485,12 +430,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">انتخاب فایل PDF</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">اسناد اصلی</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">محدودیت تعداد برای پیوست کردن فایل PDF وجود ندارد</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">روش افزودن فایل PDF را انتخاب کنید</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">فایل‌های پشتیبان</string>
     <string name="Uwazi_Drafts_Header_Text">اینها مدخل‌هایی هستند که ارسال نکرده‌اید. برای کار کردن روی هر مدخل روی آن ضربه بزنید</string>
     <string name="Uwazi_Outbox_Header_Text">اینها مدخل‌های آماده ارسال یا مدخل‌های نیمه-ارسال‌شده هستند.</string>
     <string name="Uwazi_Submitted_Header_Text">اینها مدخل‌های ارسال‌شده هستند.</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">روش افزودن فایل‌ها را انتخاب کنید</string>
     <string-array name="Uwazi_Language_Array">
         <item>انگلیسی</item>
         <item>عربي</item>
@@ -570,64 +513,15 @@
     <string name="settings.serv_add.server.selection_dialog.description">اگر مطمئن نیستید، از سازمان خود بپرسید.</string>
     <string name="Timeout_Warning_Title">هشدار</string>
     <string name="Timeout_Warning_Description">برای انجام دادن این کار، قفل Tella به‌مدت 3 دقیقه باز می‌ماند.</string>
-    <string name="onboard_setup_text">چگونه می‌خواهید Tella را راه‌اندازی کنید؟</string>
-    <string name="onboard_full_setup">راه‌اندازی کامل</string>
-    <string name="onboard_quick_setup">راه‌اندازی سریع</string>
-    <string name="onboard_setup_explore_custom">بررسی و سفارشی‌سازی کامل برنامه</string>
-    <string name="onboard_setup_start">تنظیم قفل و شروع فوری کار</string>
-    <string name="onboard_setup_customization">کد/فایل سفارشی‌سازی دارید؟</string>
     <string name="settings.camo_clock">ساعت</string>
     <string name="onboard.intro_organization_code">از سازمان خودم کد گرفته‌ام</string>
-    <string name="onboard.customization_title">سفارشی‌سازی</string>
-    <string name="onboard.customization_subtitle">کد سفارشی‌سازی را وارد کنید</string>
-    <string name="onboard.customization_expl">سازمان‌تان می‌تواند کدی به شما بدهد که Tella را بر اساس تنظیمات آن‌ها راه‌اندازی کنید.</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">هنگام یافتن اطلاعات راستی‌آزمایی فایل، خطایی رخ داد. لطفا دوباره امتحان کنید</string>
-    <string name="upload_toast.fail.finding.file.to.upload">هنگام یافتن فایل برای بارگذاری خطایی رخ داد. لطفا دوباره امتحان کنید</string>
-    <string name="gallery_app.bar">گالری</string>
-    <string name="home_gallery.button">گالری</string>
-    <string name="onboarding_action_create.pattern">ایجاد الگو</string>
-    <string name="permission_dialog.expl_mic">برای ضبط کردن صدا، Tella به اجازه دسترسی به میکروفون نیاز دارد.</string>
-    <string name="home_action.expl_camera">برای باز کردن دوربین، روی هر نقطه‌ای از صفحه ضربه بزنید</string>
-    <string name="gallery_toast_file.imported.from.device">فایل به گالری شما اضافه شد</string>
     <string name="permission_dialog.expl_camera.mic">برای گرفتن عکس و ضبط کردن ویدئو و صدا، Tella باید به دوربین و میکروفون شما دسترسی داشته باشد.</string>
-    <string name="permission_dialog.expl_camera">برای گرفتن ویدئو، Tella به اجازه دسترسی به دوربین شما نیاز دارد.</string>
-    <string name="gallery_subheading_show">نمایش</string>
-    <string name="gallery_list.item_show.all.files">همه</string>
-    <string name="gallery_list.items_show.only.photos">عکس</string>
-    <string name="gallery_list.items_show.only.videos">ویدئو</string>
-    <string name="gallery_list.items_show.only.audio">فایل‌های صوتی ضبط شده</string>
-    <string name="onboard.camo_heading">استتار</string>
-    <string name="settings.camo_calculator1">Easy Math</string>
-    <string name="settings.docu_dialog.action_hide">پنهان کردن</string>
-    <string name="settings.docu_auto.upload.server.selection_select">سرور</string>
-    <string name="upload_dialog.title_select.server">انتخاب سرور</string>
-    <string name="settings.docu_connect.to.servers_enable_action">اتصال به سرور</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">اتصال به سرور برای ارسال داده را مدیریت کنید.</string>
-    <string name="settings.docu_disable.servers_dialog.title">قطع کردن ارتباط با سرورها</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">آیا می‌خواهید اتصال‌های سرور را حذف کنید، یا فقط آن‌ها را پنهان کنید؟ پنهان کردن باعث حفظ شدن اطلاعات سرور در حافظه می‌شود به سوری که شما می‌توانید دوباره اتصال را برقرار کنید و داده‌ها را به سرورها منتقل نمایید.</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">اگر این سرور را حذف کنید، فایل‌های شما دیگر به‌طور خودکار بارگذاری نمی‌شوند.</string>
-    <string name="settings.docu_auto.upload_action">بارگذاری خودکار</string>
-    <string name="settings.docu_auto.delete_action.expl">به محض بارگذاری فایل‌ها در سرور، Tella آن‌ها را به‌طور خودکار از دستگاه شما حذف می‌کند.</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">شما دیگر نمی‌توانید فایلی در این سرور بارگذاری کنید.</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="one">One file</item>
         <item quantity="other">%d files</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">%d/%d MB بارگذاری شد</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="one">%d file uploaded</item>
-        <item quantity="other">%d files uploaded</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="one">%d minute left</item>
-        <item quantity="other">%d minutes left</item>
-    </plurals>
     <string name="settings.select_customization">سفارشی‌سازی</string>
-    <string name="Uwazi_Send_Header_Title">پایان مدخل</string>
-    <string name="Uwazi_Send_Entity_Title">پایان مدخل</string>
     <string name="action_yes_in">YES, I’M IN!</string>
-    <string name="clean_insights.signed_for_days">You have signed up to share your data.</string>
-    <string name="Javarosa_Upgrade_Warning_Description">ما برخی از کتابخانه‌های Tella را ارتقا داده‌ایم و لازم است همه فرم‌ها را دوباره دانلود کنیم.</string>
     <string name="Javarosa_Upgrade_Toast">لطفا صبر کنید تا فرم‌ها را به‌روزرسانی کنیم.</string>
     <string name="Settings_Reports_Choose_Credentials">آیا نام کاربری و گذرواژه دارید؟</string>
     <string name="Server_Connect_Icon">تصویر اتصال سرور</string>
@@ -641,8 +535,6 @@
     <string name="Setting_Reports_Share_Information_Description">هنگام ارسال گزارش‌ها، اطلاعات مربوط به دستگاه و موقعیت مکانی خود را وارد کنید تا فایل‌هایتان قابل تأیید شوند.</string>
     <string name="Setting_Reports_Background_Upload">بارگذاری در پس‌زمینه</string>
     <string name="Setting_Reports_Background_Upload_Description">Continue uploading reports while doing other tasks or if you exit Tella. WARNING: If enabled, Tella will remain unlocked until all reports are fully uploaded.</string>
-    <string name="Setting_Reports_Settings_Completed">تنظیمات پیشرفته پایان یافت</string>
-    <string name="Setting_Reports_Settings_Completed_Description">در هر زمان می‌توان ترجیحات «گزارش‌ها» را در قسمت «تنظیمات» Tella تغییر دهید.</string>
     <string name="Drafts_Reports_Empty_Message">پیش‌نویس‌های شما فعلاً خالی است. گزارش‌های ارسال‌نشده اینجا ظاهر می‌شوند.</string>
     <string name="Outbox_Reports_Empty_Message">صندوق خروجی شما فعلاً خالی است. گزارش‌های آماده ارسال اینجا ظاهر می‌شوند.</string>
     <string name="Submitted_Reports_Empty_Message">شما گزارش ارسال‌شده ندارید.</string>
@@ -660,7 +552,6 @@
     <string name="File_Uploaded_on">تاریخ بارگذاری</string>
     <string name="File_Uploaded">بارگذاری‌شده</string>
     <string name="Delete_Report_Confirmation">آیا مطمئن هستید که می‌خواهید این گزارش را حذف کنید؟</string>
-    <string name="Delete_Submitted_Report_Confirmation">آیا مطمئن هستید که می‌خواهید این گزارش ارسال‌شده را از پرونده خود حذف کنید؟</string>
     <string name="View_Report">مشاهده</string>
     <string name="Delete_Report">حذف</string>
     <string name="Paused_Report">مکث</string>
@@ -701,7 +592,6 @@
     <string name="action_open_bottom_sheet">باز کردن برگه پایینی</string>
     <string name="action_add">افزودن</string>
     <string name="action_go_next">برو به بعدی</string>
-    <string name="action_move">انتقال</string>
     <string name="action_favorite">موردعلاقه</string>
     <string name="action_unfavorite">نه موردعلاقه</string>
     <string name="action_select">انتخاب</string>
@@ -741,15 +631,11 @@
     <string name="Settings_Ten_Attempts">10 attempts</string>
     <string name="Settings_Twenty_Attempts">20 attempts</string>
     <string name="Settings_Off">Off</string>
-    <string name="Settings_On">On</string>
     <string name="Settings_Disabled">Disabled</string>
-    <string name="Settings_remaining_attempts_before_deletion">On the unlock screen, show the remaining number of failed unlocking attempts before everything inside Tella is deleted</string>
     <string name="Settings_failed_unlock_message_template">Your Tella data will be deleted after %1$d failed unlock attempts</string>
     <string name="Settings_feature_not_available_camouflage">This feature is not available with the calculator camouflage. Change your camouflage to enable this feature.</string>
-    <string name="Auto_Upload_Report">The file(s) you imported have been automatically uploaded as a report.</string>
     <string name="Auto_Upload_Media_Report">The photo(s)/video you took has been automatically uploaded as a report.</string>
     <string name="Auto_Upload_Recording_Report">The recording you made has been automatically uploaded as a report.</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">The file(s) you imported have been uploaded as a report and automatically deleted.</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">The photo/video you took has been uploaded as a report and automatically deleted.</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">The recording you made has been uploaded as a report and automatically deleted.</string>
     <string name="Report_Available_in_Outbox">Your report is available in the Outbox</string>
@@ -790,13 +676,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">These are empty forms you can fill out.</string>
     <string name="background_activities">Background activities</string>
     <string name="current_background_activities">These are the activities currently ongoing in the background.</string>
-    <string name="file_encryption_in_progress">File encryption in progress</string>
     <string name="no_background_activity">There are currently no ongoing activities in the background.</string>
     <string name="encryption_in_progress">File encryption in progress</string>
     <string name="encryption_exit_prompt">There are files being encrypted in the background. Do you want to exit and lose the files?</string>
     <string name="exit_discard_files">Exit and discard files</string>
-    <string name="exit_and_discard_files">Exit and discard files</string>
-    <string name="files_being_encrypted_message">There are files being encrypted in the background. Do you want to exit and lose the files?</string>
     <string name="Home_BottomNav_Resources">Resources</string>
     <string name="Resources_DownloadedTitle">Downloaded</string>
     <string name="Resources_DownloadedEmptyMessage">You have not downloaded any resources. Tap on the “download” icon next to each resource below to get started.</string>
@@ -809,15 +692,12 @@
     <string name="Resources_DialogTitle_StopDownload">Stop download and exit?</string>
     <string name="Resources_DialogMsg_StopDownload">Your download progress will be lost. You can always come back later to download the resource again.</string>
     <string name="Resources_KeepDownloading">KEEP DOWNLOADING</string>
-    <string name="Resources_Exit">EXIT</string>
     <string name="Error_DownloadFailed">Error: Download failed</string>
     <string name="exit_and_discard_verification_info">Exit and discard verification information</string>
     <string name="recording_in_progress_exit_warning">Tella is still recording information about your device and location. If you exit, your file will not be verifiable.</string>
     <string name="exit_and_discard_info">EXIT AND DISCARD INFORMATION</string>
     <string name="back">BACK</string>
     <string name="encrypting">Encrypting</string>
-    <string name="Sensitive_Chnage_Title">⚠️ Sensitive changes in next release</string>
-    <string name="Sensitive_Chnage_Description">The next version of Tella (to be released on 15 July 2024) will include major technical improvements. These changes carry a small risk that some files are lost when updating to the new version. If you store sensitive files in Tella, we advise you to copy them to a safe place outside of Tella before the update. Tap ‘Learn More’ below for more information on the upcoming changes and guidance on how to export all files from Tella.</string>
     <string name="Learn_More">LEARN MORE</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="one">%1$d entity selected</item>
@@ -830,7 +710,6 @@
     <string name="Analytics_contribute_more_info2">visit this page.</string>
     <string name="Analytics_contribute_title">Would you like to contribute?</string>
     <string name="Analytics_contribute_description">You can opt out anytime by going to Settings.</string>
-    <string name="Analytics_contribute_info_link">For more information on how we collect data, visit this page.</string>
     <string name="Analytics_how_works_title">How it works</string>
     <string name="Analytics_how_works_description">• We use DivviUp, a privacy-respecting system for analytics. • We collect as little data as possible. • All data is anonymous and can never be linked to you.</string>
     <string name="Analytics_questions_title">Specific questions</string>
@@ -884,8 +763,6 @@
     <string name="NextCloud">Nextcloud</string>
     <string name="NextCloud_Create_New_Folder">Create new folder</string>
     <string name="NextCloud_Create_New_Folder_Description">Your reports will be uploaded to a new folder on your Nextcloud. Choose a name for this folder here.</string>
-    <string name="NextCloud_Folder_Name">Folder name</string>
-    <string name="Error_Connecting_To_Server_Msg">Error connecting to server. Please try again.</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -913,9 +790,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">Go to Nextcloud</string>
     <string name="google_drive_create_folder_description">Your reports will be uploaded to a new folder on your Google Drive. Choose a name for this folder here.</string>
     <string name="folder_name">Folder name</string>
@@ -929,7 +803,6 @@
     <string name="Collect_MediaWidget_Attach_File">Attach file</string>
     <string name="form_successfully_submitted">%1$s successfully submitted</string>
     <string name="error_file_not_found">The file you are trying to import is no longer available. Please try again.</string>
-    <string name="select_file_picker">Select a file manager</string>
     <string name="gallery_toast_fail_import_no_file_manager">No file manager app found. Please install a file manager app (like Google Files, Fossify File Manager, or any other file manager) to import files.</string>
     <string name="onboard_lock_warning_title">Don\'t lose your files</string>
     <string name="onboard_lock_warning_message">Your lock is the only way to access your Tella files.</string>
@@ -944,8 +817,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">Delete entity?</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">آیا مطمئن هستید که می‌خواهید این فرم را از دستگاه خود حذف کنید؟ توجه داشته باشد که چون این فرم قبلاً ارسال شده است، داده‌ها در سرور سازمان شما باقی خواهند ماند.</string>
     <string name="Uwazi_Entity_Deleted_Toast">\"%1$s\" has been deleted.</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">Create a new Google Drive folder</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella no longer supports shared drives. To continue submitting reports to Google Drive, please create a new personal folder.</string>
     <string name="google_drive_reconnect_sheet_title">Reconnect Google Drive</string>
     <string name="google_drive_reconnect_sheet_message">This folder is no longer accessible. To continue submitting reports, please create a new folder or reconnect your account.</string>
     <string name="onboard.nearby_sharing_expl">Share files with devices near you, without an Internet connection.</string>
@@ -957,21 +828,16 @@
     <string name="connect_manually">Connect manually</string>
     <string name="show_device_information">Show your device information</string>
     <string name="device_connection_instructions">The sender needs to input the following to connect to your device.</string>
-    <string name="connect_code">Connect code</string>
     <string name="pin">پین</string>
     <string name="port">Port</string>
     <string name="verification">Verification</string>
-    <string name="verify_sequence_match">Make sure that this sequence matches what is shown on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_sender">To ensure that the connection is safe, make sure that the sequence of numbers above matches what is shown on the recipient’s device.</string>
     <string name="nearbySharing_verifyConnection_recipient">To ensure the connection is safe, make sure the sequence of characters above matches the sequence on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_warning">If the sequences do not match, the connection may not be secure and should be discarded.</string>
     <string name="confirm_and_connect">Confirm and connect</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">Get connected</string>
-    <string name="wifi_connection_instruction">Make sure both devices are connected to the same Wi-Fi network</string>
     <string name="tips_to_connect_title">Nearby Sharing help</string>
-    <string name="tips_to_connect_body">1. The Wi-Fi network does not need to be connected to the internet. 2. You can create your own Wi-Fi network using your phone’s hotspot feature. 3. Disable any VPN connections.</string>
-    <string name="current_wifi_network">Current Wifi network</string>
     <string name="same_wifi_text">Yes, we are on the same Wi-Fi network</string>
     <string name="NearBySharing">Nearby Sharing</string>
     <string name="share_files_description">Share files with nearby devices without needing an Internet connection.</string>
@@ -982,8 +848,6 @@
     <string name="how_it_works">Nearby Sharing</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">Enter the recipient’s device information to find it on the network</string>
-    <string name="make_sure_sequence_matches">Make sure that this sequence matches what is shown on the sender’s device.</string>
-    <string name="make_sure_sequence_matches_recipient">Make sure that this sequence matches what is shown on the recipient’s device.</string>
     <string name="discard_and_start_over">Discard and start over</string>
     <string name="waiting_for_the_sender_to_share_files">Waiting for the sender to share files</string>
     <string name="prepare_upload_message">The sender is trying to send you %1$d files</string>
@@ -994,13 +858,10 @@
     <string name="your_progress_will_be_lost">Your progress will be lost.</string>
     <string name="ip_address">IP address</string>
     <string name="sender_files_rejected">Sender\'s files rejected.</string>
-    <string name="the_receiver_accepted_the_files_transfer">"The receiver accepted the files transfer "</string>
     <string name="recipient_rejected_the_files">Recipient rejected the files.</string>
     <string name="receiving_and_encrypting_files">Receiving and encrypting files</string>
     <string name="sending_files">Sending files</string>
     <string name="send_files_title">Send files</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">Location permission is required to get WiFi SSID.</string>
-    <string name="failed_to_open_location_settings">Failed to open location settings.</string>
     <string name="try_again">دوباره امتحان کنید</string>
     <string name="stop_sharing_files">Stop sharing files?</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">Nearby Sharing will be stopped. The recipient will not have access to files that were not fully transferred.</string>
@@ -1046,15 +907,10 @@
     <string name="prepare_upload_question">Would you like to accept them?</string>
     <string name="peer_to_peer_missing_file_hash">Some files are missing a checksum and can\'t be sent. Try again later or re-add the files.</string>
     <string name="nearby_sharing_sender_transfer_content_too_large">Transfer is too large. Remove some files or shrink file sizes and try again.</string>
-    <string name="peer_to_peer_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
-    <string name="peer_to_peer_invalid_pin">Invalid PIN.</string>
     <string name="peer_to_peer_invalid_request_format">Invalid request format.</string>
     <string name="peer_to_peer_active_session_exists">A session is already active on the other device. Try again later.</string>
     <string name="peer_to_peer_server_error_try_later">Server error. Try again later.</string>
     <string name="peer_to_peer_receiver_rejected_registration">The recipient rejected the connection.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Could not start the transfer. Check your files and try again.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Another transfer may be active. Try again later.</string>
-    <string name="peer_to_peer_upload_interrupted">The transfer could not be completed. Try again later.</string>
     <string name="transfer_interrupted_title">Transfer interrupted</string>
     <string name="no_file_selected">No file selected</string>
     <string name="nearby_sharing_connection_successful">Success! Connected to device</string>
@@ -1074,19 +930,13 @@
     <string name="collect_form_geopoint_first_load_message">Please wait until the map finishes loading before selecting a location.</string>
     <string name="verification.prompt_dialog.media.file.expl">In verification mode, GPS is required to record geolocation information. Turn on GPS so Tella can record the geolocation of your media file.</string>
     <string name="collect.form_geopoint_enable_gps_dialog.expl">Enable GPS to get your location on the map.</string>
-    <string name="camera_shutter_dnd_dialog_expl">To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” mode for the Tella app.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">For added security, you can silence the shutter sound on Tella’s camera. To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” for the Tella app.</string>
-    <string name="camera_shutter_dnd_enable_action">Enable</string>
-    <string name="camera_shutter_dnd_disable_action">غیرفعال کردن</string>
     <string name="Show_Project_Url_Sheet_Title">Show project URL in settings?</string>
     <string name="Show_Project_Url_Sheet_Description">For increased security, you can hide the project URL in the Tella settings.</string>
     <string name="Show_Project_Url_Sheet_Hide_Url">Hide URL</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Show URL</string>
-    <string name="action_go_to_settings">go to settings</string>
     <string name="Show_Project_Url_Sheet_Description_Warning">WARNING: This setting is permanent. To change it, you will have to delete this Connection and start over.</string>
     <string name="qr_code_sender_show_instruction">Step 1: Show this QR code for the recipient to scan</string>
     <string name="qr_code_recipient_show_instruction">Step 2: Show this QR code for the sender to scan</string>
-    <string name="scan_recipient_qr_code">Scan recipient QR code</string>
     <string name="continue_to_step_2">Continue to step 2</string>
     <string name="qr_code_scan_sender_instruction">Step 1: Scan the sender’s QR code</string>
     <string name="connection_failed">Connection failed</string>
