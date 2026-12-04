@@ -16,4 +16,6 @@
     <string name="Home_BottomNav_Uwazi">Uwazi</string>
     <string name="action_cancel">cancel</string>
     <string name="Home_BottomNav_Reports">Reports</string>
+    <string name="Migration_Failed_Description" translatable="false"></string>
+    <string name="Migration_Failed_Title" translatable="false"></string>
 </resources>
