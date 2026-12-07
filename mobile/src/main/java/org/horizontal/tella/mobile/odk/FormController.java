@@ -15,6 +15,8 @@ package org.horizontal.tella.mobile.odk;
 
 import android.text.TextUtils;
 
+import androidx.annotation.Nullable;
+
 import org.javarosa.core.model.FormDef;
 import org.javarosa.core.model.FormIndex;
 import org.javarosa.core.model.GroupDef;
@@ -40,6 +42,7 @@ import org.javarosa.xpath.expr.XPathExpression;
 
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.List;
 
@@ -756,6 +759,27 @@ public class FormController {
      */
     public void setLanguage(String language) {
         formEntryController.setLanguage(language);
+    }
+
+
+    public boolean hasMultipleLanguages() {
+        String[] languages = getLanguages();
+        return languages != null && languages.length > 1;
+    }
+
+
+    public void applyPreferredLanguage(@Nullable String preferred) {
+        String[] languages = getLanguages();
+        if (languages == null || languages.length == 0) {
+            return;
+        }
+
+        if (preferred != null && Arrays.asList(languages).contains(preferred)) {
+            setLanguage(preferred);
+        } else if (getLanguage() == null) {
+            String defaultLanguage = getFormDef().getLocalizer().getDefaultLocale();
+            setLanguage(defaultLanguage != null ? defaultLanguage : languages[0]);
+        }
     }
 
 

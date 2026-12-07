@@ -16,11 +16,11 @@ class LanguageSelectorAdapter  : RecyclerView.Adapter<LanguageSelectorAdapter.La
     private var languages: MutableList<ViewLanguageItem> = ArrayList()
 
     @SuppressLint("NotifyDataSetChanged")
-    fun setLanguages(languages: List<ViewLanguageItem>){
+    fun setLanguages(languages: List<ViewLanguageItem>, selectedPosition: Int = 0){
         this.languages = languages.toMutableList()
         if (languages.isNotEmpty() && lastSelectedPosition < 0) {
-            lastSelectedPosition = 0
-            languages.first().onLanguageClicked()
+            lastSelectedPosition = selectedPosition.coerceIn(0, languages.size - 1)
+            languages[lastSelectedPosition].onLanguageClicked()
         }
         notifyDataSetChanged()
     }
@@ -46,6 +46,7 @@ class LanguageSelectorAdapter  : RecyclerView.Adapter<LanguageSelectorAdapter.La
             with(binding){
                 tvLanguageBig.text = item.languageBigText
                 tvLanguageSmall.text = item.languageSmallText
+                tvLanguageSmall.isVisible = item.languageSmallText.isNotEmpty()
                 root.setOnClickListener {
                     lastSelectedPosition = adapterPosition
                     item.onLanguageClicked()

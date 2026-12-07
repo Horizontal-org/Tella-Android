@@ -48,6 +48,7 @@ import org.horizontal.tella.mobile.views.activity.camera.CameraActivity
 import org.horizontal.tella.mobile.views.activity.camera.CameraActivity.Companion.VAULT_CURRENT_ROOT_PARENT
 import org.horizontal.tella.mobile.views.collect.CollectFormEndView
 import org.horizontal.tella.mobile.views.collect.CollectFormView
+import org.horizontal.tella.mobile.views.dialog.collect.CollectFormLanguageDialogFragment
 import org.horizontal.tella.mobile.views.fragment.forms.QuestionAttachmentModel
 import org.horizontal.tella.mobile.views.fragment.forms.SubmitFormsViewModel
 import org.horizontal.tella.mobile.views.fragment.forms.viewpager.OUTBOX_LIST_PAGE_INDEX
@@ -79,7 +80,8 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
     IMainNavigationInterface,
     IFormParserContract.IView,
     IFormSaverContract.IView,
-    VerificationWorkStatusCallback {
+    VerificationWorkStatusCallback,
+    CollectFormLanguageDialogFragment.CollectFormLanguageDialogHandler {
     private var upNavigationIcon: Drawable? = null
     private var currentScreenView: View? = null
 
@@ -138,6 +140,10 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
         menuItem = menu.findItem(R.id.saveForLaterMenuItem)
         menuItem.isVisible = forLater
         menuItem.isEnabled = forLater
+        val multiLanguage = formParser?.hasMultipleLanguages() == true
+        menuItem = menu.findItem(R.id.changeLanguageMenuItem)
+        menuItem.isVisible = multiLanguage
+        menuItem.isEnabled = multiLanguage
         return true
     }
 
@@ -156,6 +162,10 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
         }
         if (id == R.id.deleteFormMenuItem) {
             deleteFormInstance()
+            return true
+        }
+        if (id == R.id.changeLanguageMenuItem) {
+            showChangeLanguageDialog()
             return true
         }
         if (id == android.R.id.home) {
@@ -821,6 +831,21 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
             )
         }
         alertDialog!!.show()
+    }
+
+    private fun showChangeLanguageDialog() {
+        val parser = formParser ?: return
+        val languages = parser.languages ?: return
+        if (languages.size < 2) return
+        if (supportFragmentManager.findFragmentByTag(CollectFormLanguageDialogFragment.TAG) != null) return
+
+        CollectFormLanguageDialogFragment.newInstance(languages, parser.language)
+            .show(supportFragmentManager, CollectFormLanguageDialogFragment.TAG)
+    }
+
+    override fun onFormLanguageSelected(language: String) {
+        saveCurrentScreen(false)
+        formParser?.setLanguage(language)
     }
 
     private fun formAttachmentsChanged() {

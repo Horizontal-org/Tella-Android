@@ -14,6 +14,7 @@ import org.horizontal.tella.mobile.MyApplication
 import org.horizontal.tella.mobile.bus.SingleLiveEvent
 import org.horizontal.tella.mobile.data.database.DataSource
 import org.horizontal.tella.mobile.data.database.KeyDataSource
+import org.horizontal.tella.mobile.data.sharedpref.Preferences
 import org.horizontal.tella.mobile.data.repository.OpenRosaRepository
 import org.horizontal.tella.mobile.domain.entity.collect.CollectForm
 import org.horizontal.tella.mobile.domain.entity.collect.CollectFormInstance
@@ -26,6 +27,7 @@ import org.horizontal.tella.mobile.domain.entity.collect.ListFormResult
 import org.horizontal.tella.mobile.domain.exception.NoConnectivityException
 import org.horizontal.tella.mobile.domain.repository.IOpenRosaRepository
 import org.horizontal.tella.mobile.odk.FormController
+import org.horizontal.tella.mobile.odk.OdkLanguages
 import org.javarosa.core.model.FormDef
 import org.javarosa.core.model.instance.InstanceInitializationFactory
 import org.javarosa.core.reference.ReferenceManager
@@ -108,6 +110,12 @@ class SharedFormsViewModel @Inject constructor(
 
         // true - no saved instance data..
         formDef.initialize(true, InstanceInitializationFactory())
+
+        val formLanguage = instance.formID?.let { Preferences.getCollectFormLanguage(it) }
+        val serverLanguage = OdkLanguages.findLanguage(
+            fc.languages, Preferences.getCollectServerLanguage(instance.serverId)
+        )
+        fc.applyPreferredLanguage(formLanguage ?: serverLanguage)
 
         // Remove previous forms
         // ReferenceManager.`__`().clearSession()

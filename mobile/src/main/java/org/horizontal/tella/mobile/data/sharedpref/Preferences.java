@@ -398,6 +398,28 @@ public class Preferences {
         return getBoolean(SharedPrefs.METADATA_AUTO_UPLOAD, false);
     }
 
+    @Nullable
+    public static String getCollectFormLanguage(@NonNull String formId) {
+        return getString(SharedPrefs.COLLECT_FORM_LANGUAGE_PREFIX + formId, null);
+    }
+
+    public static void setCollectFormLanguage(@NonNull String formId, @NonNull String language) {
+        setString(SharedPrefs.COLLECT_FORM_LANGUAGE_PREFIX + formId, language);
+    }
+
+    public static void removeCollectFormLanguage(@NonNull String formId) {
+        setString(SharedPrefs.COLLECT_FORM_LANGUAGE_PREFIX + formId, null);
+    }
+
+    @Nullable
+    public static String getCollectServerLanguage(long serverId) {
+        return getString(SharedPrefs.COLLECT_SERVER_LANGUAGE_PREFIX + serverId, null);
+    }
+
+    public static void setCollectServerLanguage(long serverId, @NonNull String languageKey) {
+        setString(SharedPrefs.COLLECT_SERVER_LANGUAGE_PREFIX + serverId, languageKey);
+    }
+
     public static void setMetadataAutoUpload(boolean value) {
         setBoolean(SharedPrefs.METADATA_AUTO_UPLOAD, value);
     }
