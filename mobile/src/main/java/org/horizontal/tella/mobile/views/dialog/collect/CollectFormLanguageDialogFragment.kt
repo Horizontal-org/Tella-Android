@@ -90,9 +90,9 @@ class CollectFormLanguageDialogFragment : AppCompatDialogFragment() {
         }
 
         val items = languages.map { language ->
-            val (nativeName, englishName) = OdkLanguages.displayNames(language)
+            val (nativeName, appLanguageName) = OdkLanguages.displayNames(language)
             ViewLanguageItem(
-                languageSmallText = englishName,
+                languageSmallText = appLanguageName,
                 languageBigText = nativeName,
                 key = language,
                 default = language == current,

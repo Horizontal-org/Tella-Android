@@ -76,12 +76,12 @@ class OpenRosaRepository : IOpenRosaRepository {
         return OpenRosaService.newInstance(server.username, server.password)
             .services.getFormDef(null, form.form.downloadUrl)
             .subscribeOn(Schedulers.io())
-            .observeOn(AndroidSchedulers.mainThread())
             .map { response: ResponseBody? ->
                 OpenRosaDataMapper().transform(
                     response
                 )
             }
+            .observeOn(AndroidSchedulers.mainThread())
             .onErrorResumeNext { throwable: Throwable? ->
                 val errorBundle = XErrorBundle(throwable)
                 Single.error(errorBundle)

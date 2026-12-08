@@ -18,17 +18,43 @@ object OdkLanguages {
     }
 
     @JvmStatic
-    fun displayNames(label: String): Pair<String, String> {
+    @JvmOverloads
+    fun displayNames(label: String, appLocale: Locale = Locale.getDefault()): Pair<String, String> {
         val (name, code) = splitLabel(label)
-        val locale = code.takeIf { it.isNotEmpty() }?.let { Locale.forLanguageTag(it.replace('_', '-')) }
-        val english = locale?.getDisplayLanguage(Locale.ENGLISH)
-        if (locale == null || english.isNullOrEmpty() || english.equals(locale.language, ignoreCase = true)) {
-            return name to name
+        val codeLocale = localeFromCode(code)
+        val languageFromName = languagesByName[name.lowercase(Locale.ROOT)]
+
+        if (languageFromName != null && codeLocale?.language != languageFromName.language) {
+            val qualifier = if (code.isEmpty()) "" else " ($code)"
+            return nameOf(languageFromName, languageFromName) + qualifier to
+                nameOf(languageFromName, appLocale) + qualifier
         }
-        val native = locale.getDisplayLanguage(locale).ifEmpty { english }
-            .replaceFirstChar { if (it.isLowerCase()) it.titlecase(locale) else it.toString() }
-        return native to english
+        if (codeLocale == null) return label.trim() to ""
+        return nameOf(codeLocale, codeLocale) to nameOf(codeLocale, appLocale)
     }
+
+    private val languagesByName: Map<String, Locale> by lazy {
+        val names = HashMap<String, Locale>()
+        Locale.getISOLanguages().map { Locale(it) }.filter { isKnown(it) }.forEach { locale ->
+            listOf(locale, Locale.ENGLISH).forEach { displayLocale ->
+                val name = locale.getDisplayLanguage(displayLocale).lowercase(Locale.ROOT)
+                if (!names.containsKey(name)) names[name] = locale
+            }
+        }
+        names
+    }
+
+    private fun localeFromCode(code: String): Locale? =
+        Locale.forLanguageTag(code.replace('_', '-')).takeIf { isKnown(it) }
+
+    private fun isKnown(locale: Locale): Boolean {
+        val english = locale.getDisplayLanguage(Locale.ENGLISH)
+        return english.isNotEmpty() && !english.equals(locale.language, ignoreCase = true)
+    }
+
+    private fun nameOf(locale: Locale, displayLocale: Locale): String =
+        locale.getDisplayName(displayLocale)
+            .replaceFirstChar { if (it.isLowerCase()) it.titlecase(displayLocale) else it.toString() }
 
     @JvmStatic
     fun findLanguage(formLanguages: Array<String>?, languageKey: String?): String? {

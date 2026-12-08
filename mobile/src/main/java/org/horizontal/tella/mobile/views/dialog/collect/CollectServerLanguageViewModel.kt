@@ -16,7 +16,7 @@ import org.horizontal.tella.mobile.util.crash.CrashReporterProvider
 data class CollectServerLanguage(
     val key: String,
     val nativeName: String,
-    val englishName: String
+    val appLanguageName: String
 )
 
 data class CollectServerLanguages(
@@ -81,8 +81,8 @@ class CollectServerLanguageViewModel : ViewModel() {
         fun mergeLanguages(labels: List<String>): List<CollectServerLanguage> =
             labels.groupBy { OdkLanguages.key(it) }
                 .map { (key, sameLanguage) ->
-                    val (nativeName, englishName) = OdkLanguages.displayNames(sameLanguage.first())
-                    CollectServerLanguage(key, nativeName, englishName)
+                    val (nativeName, appLanguageName) = OdkLanguages.displayNames(sameLanguage.first())
+                    CollectServerLanguage(key, nativeName, appLanguageName)
                 }
     }
 }

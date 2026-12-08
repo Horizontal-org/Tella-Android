@@ -107,7 +107,7 @@ class CollectServerLanguageDialogFragment : AppCompatDialogFragment() {
         val current = Preferences.getCollectServerLanguage(server.id)
         val items = languages.map { language ->
             ViewLanguageItem(
-                languageSmallText = language.englishName,
+                languageSmallText = language.appLanguageName,
                 languageBigText = language.nativeName,
                 key = language.key,
                 default = language.key == current,
@@ -126,7 +126,7 @@ class CollectServerLanguageDialogFragment : AppCompatDialogFragment() {
     }
 
     private fun saveLanguage() {
-        selectedKey?.let { key ->
+        selectedKey?.takeIf { it != Preferences.getCollectServerLanguage(server.id) }?.let { key ->
             Preferences.setCollectServerLanguage(server.id, key)
             formIds.forEach { Preferences.removeCollectFormLanguage(it) }
         }
