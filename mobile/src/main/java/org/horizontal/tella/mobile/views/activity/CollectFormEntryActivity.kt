@@ -144,7 +144,7 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
         menuItem = menu.findItem(R.id.saveForLaterMenuItem)
         menuItem.isVisible = forLater
         menuItem.isEnabled = forLater
-        val multiLanguage = formParser?.hasMultipleLanguages() == true
+        val multiLanguage = formParser?.hasMultipleLanguages() == true && !forLater
         menuItem = menu.findItem(R.id.changeLanguageMenuItem)
         menuItem.isVisible = multiLanguage
         menuItem.isEnabled = multiLanguage
