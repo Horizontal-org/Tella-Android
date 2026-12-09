@@ -299,7 +299,7 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
             if (detector.scaleFactor.isNaN() || detector.scaleFactor.isInfinite())
                 return false
             oldScale = currentScale
-            val nextScale = (currentScale * detector.scaleFactor).coerceIn(MIN_SCALE * 0.75F, MAX_SCALE)
+            val nextScale = (currentScale * detector.scaleFactor).coerceIn(MIN_SCALE, MAX_SCALE)
             setScale(nextScale / currentScale, detector.focusX, detector.focusY)
             return true
         }
@@ -463,6 +463,9 @@ class ZoomImageView : androidx.appcompat.widget.AppCompatImageView {
             field.postConcat(zoomMatrix)
             return field
         }
+
+    val displayedImageRect: RectF?
+        get() = displayRect?.let(::RectF)
 
     var currentZoom: Float
         get() = currentScale

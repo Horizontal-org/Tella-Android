@@ -313,6 +313,16 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
                 .compose(applySchedulers());
     }
 
+    public Maybe<String> getCollectFormLanguage(final String formId) {
+        return Maybe.fromCallable(() -> dataSource.getBlankFormLanguage(formId))
+                .compose(applyMaybeSchedulers());
+    }
+
+    public Completable setCollectFormLanguage(final String formId, final String language) {
+        return Completable.fromAction(() -> dataSource.updateBlankFormLanguage(formId, language))
+                .compose(applyCompletableSchedulers());
+    }
+
     @Override
     public Maybe<FormDef> getBlankFormDef(final CollectForm form) {
         return Maybe.fromCallable(() -> getCollectFormDef(form))
@@ -1074,6 +1084,27 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
         database.delete(D.T_COLLECT_BLANK_FORM, whereClause, null);
 
         // todo: mark them with updated num, delete everyone not updated..
+    }
+
+    @Nullable
+    private String getBlankFormLanguage(String formId) {
+        try (Cursor cursor = database.query(
+                D.T_COLLECT_BLANK_FORM,
+                new String[]{D.C_FORM_LANGUAGE},
+                D.C_FORM_ID + " = ?",
+                new String[]{formId},
+                null, null, null, null)) {
+            if (cursor.moveToFirst()) {
+                return cursor.getString(cursor.getColumnIndexOrThrow(D.C_FORM_LANGUAGE));
+            }
+        }
+        return null;
+    }
+
+    private void updateBlankFormLanguage(String formId, String language) {
+        ContentValues values = new ContentValues();
+        values.put(D.C_FORM_LANGUAGE, language);
+        database.update(D.T_COLLECT_BLANK_FORM, values, D.C_FORM_ID + " = ?", new String[]{formId});
     }
 
     private CollectForm toggleFavoriteCollectForm(CollectForm form) {

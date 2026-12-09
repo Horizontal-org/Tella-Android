@@ -1,5 +1,6 @@
 package org.horizontal.tella.mobile.views.activity.viewer.pager.pages
 
+import android.graphics.RectF
 import android.os.Bundle
 import android.view.View
 import androidx.core.os.bundleOf
@@ -84,6 +85,8 @@ abstract class ViewerPageFragment : Fragment() {
 
     open fun canStartDismiss(): Boolean = true
     open fun canStartPaging(): Boolean = true
+    open fun canStartPinchDismiss(): Boolean = canStartDismiss()
+    open fun displayedContentBounds(): RectF? = null
     open fun onChromeVisibilityChanged(visible: Boolean) {}
 
     override fun onStop() {

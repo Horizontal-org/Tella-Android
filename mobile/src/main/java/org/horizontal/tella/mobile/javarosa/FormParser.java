@@ -14,7 +14,6 @@ import org.javarosa.form.api.FormEntryPrompt;
 
 import androidx.annotation.NonNull;
 import org.horizontal.tella.mobile.R;
-import org.horizontal.tella.mobile.data.sharedpref.Preferences;
 import org.horizontal.tella.mobile.domain.entity.collect.CollectFormInstance;
 import org.horizontal.tella.mobile.domain.entity.collect.CollectFormInstanceStatus;
 import org.horizontal.tella.mobile.domain.entity.collect.FormMediaFile;
@@ -182,12 +181,6 @@ public class FormParser implements IFormParserContract.IFormParser {
 
     public void setLanguage(@NonNull String language) {
         formController.setLanguage(language);
-
-        CollectFormInstance instance = formController.getCollectFormInstance();
-        if (instance != null && instance.getFormID() != null) {
-            Preferences.setCollectFormLanguage(instance.getFormID(), language);
-        }
-
         parse(Direction.CURRENT);
     }
 

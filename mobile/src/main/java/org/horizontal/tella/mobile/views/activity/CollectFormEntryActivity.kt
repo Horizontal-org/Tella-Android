@@ -51,6 +51,7 @@ import org.horizontal.tella.mobile.views.collect.CollectFormEndView
 import org.horizontal.tella.mobile.views.collect.CollectFormView
 import org.horizontal.tella.mobile.views.dialog.collect.CollectFormLanguageDialogFragment
 import org.horizontal.tella.mobile.views.fragment.forms.QuestionAttachmentModel
+import org.horizontal.tella.mobile.views.fragment.forms.SharedFormsViewModel
 import org.horizontal.tella.mobile.views.fragment.forms.SubmitFormsViewModel
 import org.horizontal.tella.mobile.views.fragment.forms.viewpager.OUTBOX_LIST_PAGE_INDEX
 import org.horizontal.tella.mobile.views.fragment.recorder.COLLECT_ENTRY
@@ -102,6 +103,7 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
 
     private val viewModel: SubmitFormsViewModel by viewModels()
     private val attachmentModel: QuestionAttachmentModel by viewModels()
+    private val sharedFormsViewModel: SharedFormsViewModel by viewModels()
 
     private var languagePromptShown = false
 
@@ -857,6 +859,9 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
     override fun onFormLanguageSelected(language: String) {
         saveCurrentScreen(false)
         formParser?.setLanguage(language)
+        FormController.getActive()?.collectFormInstance?.formID?.let {
+            sharedFormsViewModel.saveFormLanguage(it, language)
+        }
     }
 
     private fun formAttachmentsChanged() {

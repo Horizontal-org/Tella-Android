@@ -8,7 +8,9 @@ import android.widget.ImageView;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
+import androidx.recyclerview.widget.DiffUtil;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
@@ -19,8 +21,10 @@ import com.hzontal.tella_vault.VaultFile;
 import com.hzontal.utils.MediaFile;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Objects;
 import java.util.Set;
 
 import org.horizontal.tella.mobile.R;
@@ -135,9 +139,62 @@ public class AttachmentsRecycleViewAdapter extends RecyclerView.Adapter<Attachme
         return files.size();
     }
 
+    public int positionOf(String fileId) {
+        for (int i = 0; i < files.size(); i++) {
+            if (files.get(i).id != null && files.get(i).id.equals(fileId)) {
+                return i;
+            }
+        }
+        return RecyclerView.NO_POSITION;
+    }
+
+    @Nullable
+    public View thumbnailViewOf(RecyclerView.ViewHolder holder) {
+        if (holder instanceof ViewHolder) {
+            return ((ViewHolder) holder).mediaView;
+        }
+        return null;
+    }
+
     public void setFiles(List<VaultFile> files) {
+        final List<VaultFile> oldFiles = this.files;
         this.files = files;
-        notifyDataSetChanged();
+        if (oldFiles == files) {
+            notifyDataSetChanged();
+            return;
+        }
+        DiffUtil.calculateDiff(new DiffUtil.Callback() {
+            @Override
+            public int getOldListSize() {
+                return oldFiles.size();
+            }
+
+            @Override
+            public int getNewListSize() {
+                return files.size();
+            }
+
+            @Override
+            public boolean areItemsTheSame(int oldPosition, int newPosition) {
+                VaultFile oldFile = oldFiles.get(oldPosition);
+                VaultFile newFile = files.get(newPosition);
+                return oldFile != null && newFile != null && oldFile.id != null
+                        && oldFile.id.equals(newFile.id);
+            }
+
+            @Override
+            public boolean areContentsTheSame(int oldPosition, int newPosition) {
+                VaultFile oldFile = oldFiles.get(oldPosition);
+                VaultFile newFile = files.get(newPosition);
+                return oldFile.type == newFile.type
+                        && oldFile.size == newFile.size
+                        && oldFile.modified == newFile.modified
+                        && Objects.equals(oldFile.name, newFile.name)
+                        && Objects.equals(oldFile.mimeType, newFile.mimeType)
+                        && (oldFile.metadata == null) == (newFile.metadata == null)
+                        && Arrays.equals(oldFile.thumb, newFile.thumb);
+            }
+        }).dispatchUpdatesTo(this);
     }
 
     public List<VaultFile> getSelectedMediaFiles() {
@@ -194,6 +251,9 @@ public class AttachmentsRecycleViewAdapter extends RecyclerView.Adapter<Attachme
     }
 
     public void enableSelectMode(Boolean selectable) {
+        if (this.selectable == selectable) {
+            return;
+        }
         this.selectable = selectable;
         notifyDataSetChanged();
     }

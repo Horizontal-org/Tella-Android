@@ -255,7 +255,6 @@ class BlankFormsListFragment :
         updateFormViews()
         if (context != null && MyApplication.isConnectedToInternet(context) && checkIfDayHasPassed()) {
             silentFormUpdates = true
-            Preferences.setLastCollectRefresh(System.currentTimeMillis())
             refreshBlankForms()
         }
     }

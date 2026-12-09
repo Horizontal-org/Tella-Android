@@ -2,6 +2,7 @@ package org.horizontal.tella.mobile.views.fragment.vault.attachements
 
 import android.Manifest.permission.WRITE_EXTERNAL_STORAGE
 import android.annotation.SuppressLint
+import android.graphics.Rect
 import android.app.Activity
 import android.app.RecoverableSecurityException
 import android.app.ProgressDialog
@@ -23,6 +24,7 @@ import androidx.documentfile.provider.DocumentFile
 import androidx.fragment.app.viewModels
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 import com.hzontal.tella_locking_ui.common.extensions.toggleVisibility
 import com.hzontal.tella_vault.VaultFile
 import com.hzontal.tella_vault.filter.FilterType
@@ -51,6 +53,8 @@ import org.horizontal.tella.mobile.views.activity.camera.CameraActivity
 import org.horizontal.tella.mobile.views.activity.camera.CameraActivity.Companion.VAULT_CURRENT_ROOT_PARENT
 import org.horizontal.tella.mobile.views.activity.viewer.pager.MediaPagerActivity
 import org.horizontal.tella.mobile.views.activity.viewer.pager.ViewerConfig
+import org.horizontal.tella.mobile.views.activity.viewer.pager.ViewerExitTarget
+import org.horizontal.tella.mobile.views.activity.viewer.pager.ViewerExitTargets
 import org.horizontal.tella.mobile.views.activity.viewer.pager.ViewerSource
 import org.horizontal.tella.mobile.views.activity.viewer.VaultActionsHelper
 import org.horizontal.tella.mobile.views.base_ui.BaseBindingFragment
@@ -89,7 +93,7 @@ const val VAULT_PARENT_ID = "vault_parent_id"
 @AndroidEntryPoint
 class AttachmentsFragment :
     BaseBindingFragment<FragmentVaultAttachmentsBinding>(FragmentVaultAttachmentsBinding::inflate),
-    View.OnClickListener, IGalleryVaultHandler, OnNavBckListener {
+    View.OnClickListener, IGalleryVaultHandler, OnNavBckListener, ViewerExitTarget {
     private val attachmentsAdapter by lazy {
         AttachmentsRecycleViewAdapter(activity, this, MediaFileHandler(), gridLayoutManager)
     }
@@ -113,6 +117,7 @@ class AttachmentsFragment :
     private lateinit var gridLayoutManager: GridLayoutManager
     private var isLaunchingPicker = false
     private var lastTreeUri: Uri? = null
+    private var viewerExitToken: String? = null
 
     private val deleteImportedSourceLauncher = registerForActivityResult(
         ActivityResultContracts.StartIntentSenderForResult()
@@ -546,13 +551,43 @@ class AttachmentsFragment :
     }
 
     private fun handleFile(vaultFile: VaultFile) {
+        ViewerExitTargets.unregister(viewerExitToken)
+        viewerExitToken = ViewerExitTargets.register(this)
         startActivity(
             MediaPagerActivity.intent(
                 baseActivity,
                 ViewerSource.VaultFolder(currentRootID, filterType, sort.type, sort.direction),
                 ViewerConfig(editParentId = currentRootID),
-                vaultFile.id
+                vaultFile.id,
+                viewerExitToken
             )
+        )
+    }
+
+    override fun onDestroy() {
+        ViewerExitTargets.unregister(viewerExitToken)
+        viewerExitToken = null
+        super.onDestroy()
+    }
+
+    override fun exitBoundsOnScreen(fileId: String): Rect? {
+        if (view == null) return null
+        val recyclerView = binding.attachmentsRecyclerView
+        val position = attachmentsAdapter.positionOf(fileId)
+        if (position == RecyclerView.NO_POSITION) return null
+        val holder = recyclerView.findViewHolderForAdapterPosition(position) ?: return null
+        val thumbnail = attachmentsAdapter.thumbnailViewOf(holder)
+            ?.takeIf { it.visibility != View.GONE && it.isAttachedToWindow && it.width > 0 && it.height > 0 }
+            ?: return null
+        val visible = Rect()
+        if (!thumbnail.getGlobalVisibleRect(visible)) return null
+        val location = IntArray(2)
+        thumbnail.getLocationOnScreen(location)
+        return Rect(
+            location[0],
+            location[1],
+            location[0] + thumbnail.width,
+            location[1] + thumbnail.height
         )
     }
 

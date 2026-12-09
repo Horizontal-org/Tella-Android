@@ -58,7 +58,6 @@ public class SharedPrefs {
     static final String AUTO_UPLOAD = "auto_upload";
     static final String AUTO_DELETE = "auto_delete";
     static final String METADATA_AUTO_UPLOAD = "metadata_auto_upload";
-    static final String COLLECT_FORM_LANGUAGE_PREFIX = "collect_form_language_";
     static final String AUTO_UPLOAD_PAUSED = "auto_upload_paused";
     static final String LOCK_TIMEOUT = "lock_timeout";
     static final String MUTE_CAMERA_SHUTTER = "mute_camera_shutter";

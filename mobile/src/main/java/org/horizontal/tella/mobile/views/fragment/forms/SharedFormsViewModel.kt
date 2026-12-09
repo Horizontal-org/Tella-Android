@@ -14,7 +14,6 @@ import org.horizontal.tella.mobile.MyApplication
 import org.horizontal.tella.mobile.bus.SingleLiveEvent
 import org.horizontal.tella.mobile.data.database.DataSource
 import org.horizontal.tella.mobile.data.database.KeyDataSource
-import org.horizontal.tella.mobile.data.sharedpref.Preferences
 import org.horizontal.tella.mobile.data.repository.OpenRosaRepository
 import org.horizontal.tella.mobile.domain.entity.collect.CollectForm
 import org.horizontal.tella.mobile.domain.entity.collect.CollectFormInstance
@@ -81,25 +80,60 @@ class SharedFormsViewModel @Inject constructor(
             instance.version = collectForm.form.version
             instance.formName = collectForm.form.name
             instance.instanceName = collectForm.form.name
-            val fc = createFormController(instance, formDef)
-            onCreateFormController.postValue(fc)
-
+            createFormControllerWithLanguage(instance, formDef)
         } catch (throwable: Throwable) {
             onError.postValue(throwable)
         }
     }
 
     fun createFormController(instance: CollectFormInstance) {
+        createFormControllerWithLanguage(instance, instance.formDef)
+    }
+
+    fun saveFormLanguage(formId: String, language: String) {
+        disposables.add(
+            keyDataSource.dataSource
+                .firstElement()
+                .flatMapCompletable { dataSource: DataSource ->
+                    dataSource.setCollectFormLanguage(formId, language)
+                }
+                .subscribe({}, { throwable: Throwable? ->
+                    CrashReporterProvider.get().recordException(throwable!!)
+                })
+        )
+    }
+
+    private fun createFormControllerWithLanguage(instance: CollectFormInstance, formDef: FormDef?) {
+        val formId = instance.formID
+        if (formId == null) {
+            postFormController(instance, formDef, null)
+            return
+        }
+        disposables.add(
+            keyDataSource.dataSource
+                .firstElement()
+                .flatMap { dataSource: DataSource -> dataSource.getCollectFormLanguage(formId) }
+                .observeOn(AndroidSchedulers.mainThread())
+                .subscribe(
+                    { language -> postFormController(instance, formDef, language) },
+                    { postFormController(instance, formDef, null) },
+                    { postFormController(instance, formDef, null) }
+                )
+        )
+    }
+
+    private fun postFormController(
+        instance: CollectFormInstance, formDef: FormDef?, language: String?
+    ) {
         try {
-            val fc: FormController = createFormController(instance, instance.formDef)
-            onCreateFormController.postValue(fc)
+            onCreateFormController.postValue(createFormController(instance, formDef, language))
         } catch (throwable: Throwable) {
             onError.postValue(throwable)
         }
     }
 
     private fun createFormController(
-        instance: CollectFormInstance, formDef: FormDef?
+        instance: CollectFormInstance, formDef: FormDef?, formLanguage: String?
     ): FormController {
         requireNotNull(formDef)
         val fem = FormEntryModel(formDef)
@@ -110,7 +144,6 @@ class SharedFormsViewModel @Inject constructor(
         // true - no saved instance data..
         formDef.initialize(true, InstanceInitializationFactory())
 
-        val formLanguage = instance.formID?.let { Preferences.getCollectFormLanguage(it) }
         fc.applyPreferredLanguage(formLanguage)
 
         // Remove previous forms

@@ -3,7 +3,10 @@ package org.horizontal.tella.mobile.views.activity.viewer.pager
 import android.content.Context
 import android.content.Intent
 import android.graphics.Color
+import android.graphics.Rect
+import android.graphics.RectF
 import android.graphics.drawable.ColorDrawable
+import android.os.Build
 import android.os.Bundle
 import android.view.View
 import android.view.WindowManager
@@ -37,6 +40,7 @@ import org.horizontal.tella.mobile.views.activity.viewer.VaultActionsHelper.obse
 import org.horizontal.tella.mobile.views.activity.viewer.VaultActionsHelper.showVaultActionsDialog
 import org.horizontal.tella.mobile.views.activity.viewer.pager.pages.ViewerPageFragment
 import org.horizontal.tella.mobile.views.base_ui.BaseLockActivity
+import org.horizontal.tella.mobile.views.custom.SwipeDismissLayout
 import org.horizontal.tella.mobile.views.fragment.vault.edit.VaultEditFragment
 
 @AndroidEntryPoint
@@ -46,16 +50,19 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
         private const val EXTRA_SOURCE = "viewer_source"
         private const val EXTRA_CONFIG = "viewer_config"
         private const val EXTRA_START_FILE_ID = "viewer_start_file_id"
+        private const val EXTRA_EXIT_TARGET = "viewer_exit_target"
 
         fun intent(
             context: Context,
             source: ViewerSource,
             config: ViewerConfig,
-            startFileId: String?
+            startFileId: String?,
+            exitTargetToken: String? = null
         ): Intent = Intent(context, MediaPagerActivity::class.java)
             .putExtra(EXTRA_SOURCE, source)
             .putExtra(EXTRA_CONFIG, config)
             .putExtra(EXTRA_START_FILE_ID, startFileId)
+            .putExtra(EXTRA_EXIT_TARGET, exitTargetToken)
     }
 
     private val pagerViewModel: MediaPagerViewModel by viewModels()
@@ -68,6 +75,9 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
     private var chromeVisible = true
     private var activePage: ViewerPageFragment? = null
     private var submittingItems = false
+    private var windowSeeThrough = false
+    private val exitTarget: ViewerExitTarget?
+        get() = ViewerExitTargets.find(intent.getStringExtra(EXTRA_EXIT_TARGET))
     override val actionsEnabled: Boolean get() = config.actionsEnabled
     override val isChromeVisible: Boolean get() = chromeVisible
     private val hasOverlay: Boolean get() = supportFragmentManager.backStackEntryCount > 0
@@ -141,6 +151,10 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
                 !hasOverlay && binding.viewPager.scrollState == ViewPager2.SCROLL_STATE_IDLE &&
                         activePage?.canStartDismiss() != false
             }
+            canStartPinchDismiss = {
+                !hasOverlay && binding.viewPager.scrollState == ViewPager2.SCROLL_STATE_IDLE &&
+                        activePage?.canStartPinchDismiss() != false
+            }
             canStartEdgeSwipe = { deltaX ->
                 !hasOverlay && binding.viewPager.scrollState == ViewPager2.SCROLL_STATE_IDLE &&
                         activePage?.canStartPaging() != false && adapter.itemCount > 0 &&
@@ -148,7 +162,41 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
             }
             onDismissProgress = ::onDismissProgress
             onDismiss = ::finish
+            onPinchStateChanged = ::setWindowSeeThrough
+            pinchExitBounds = ::pinchExitBounds
+            onPinchDismiss = {
+                val seeThrough = windowSeeThrough
+                finish()
+                if (seeThrough) overridePendingTransition(0, 0)
+            }
         }
+    }
+
+    private fun setWindowSeeThrough(seeThrough: Boolean) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R || seeThrough == windowSeeThrough) return
+        if (seeThrough) {
+            if (exitTarget == null) return
+            window.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+            windowSeeThrough = setTranslucent(true)
+            if (!windowSeeThrough) window.setBackgroundDrawable(ColorDrawable(Color.BLACK))
+        } else {
+            setTranslucent(false)
+            window.setBackgroundDrawable(ColorDrawable(Color.BLACK))
+            windowSeeThrough = false
+        }
+    }
+
+    private fun pinchExitBounds(): SwipeDismissLayout.ExitBounds? {
+        if (!windowSeeThrough) return null
+        val fileId = currentFile()?.id ?: return null
+        val destination = exitTarget?.exitBoundsOnScreen(fileId) ?: return null
+        val pageView = activePage?.view?.takeIf { it.width > 0 && it.height > 0 } ?: return null
+        val content = activePage?.displayedContentBounds()
+            ?: RectF(0f, 0f, pageView.width.toFloat(), pageView.height.toFloat())
+        val contentRect = Rect()
+        content.round(contentRect)
+        binding.viewPager.offsetDescendantRectToMyCoords(pageView, contentRect)
+        return SwipeDismissLayout.ExitBounds(RectF(contentRect), destination)
     }
 
     override fun setThemeStyle() {
