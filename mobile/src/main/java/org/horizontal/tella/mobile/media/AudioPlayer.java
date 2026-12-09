@@ -1,30 +1,39 @@
 package org.horizontal.tella.mobile.media;
 
 import android.content.Context;
-import android.media.AudioManager;
-import android.media.MediaPlayer;
 import android.os.Handler;
+import android.os.Looper;
 import android.os.Message;
 
 import androidx.annotation.NonNull;
 
+import com.google.android.exoplayer2.C;
+import com.google.android.exoplayer2.ExoPlayer;
+import com.google.android.exoplayer2.MediaItem;
+import com.google.android.exoplayer2.PlaybackException;
+import com.google.android.exoplayer2.Player;
+import com.google.android.exoplayer2.audio.AudioAttributes;
+import com.google.android.exoplayer2.extractor.DefaultExtractorsFactory;
+import com.google.android.exoplayer2.source.ProgressiveMediaSource;
 import com.hzontal.tella_vault.VaultFile;
 
-import java.io.IOException;
 import java.lang.ref.WeakReference;
 
+import org.horizontal.tella.mobile.media.exo.MediaFileDataSourceFactory;
 import org.horizontal.tella.mobile.util.ThreadUtil;
+import timber.log.Timber;
 
 
 public class AudioPlayer {
     private final Context context;
     private final WeakReference<Listener> listener;
 
-    private MediaPlayer mediaPlayer;
-    private MediaFileHttpServer mediaFileHttpServer;
-    private ProgressEventHandler progressEventHandler;
+    private ExoPlayer player;
+    private VaultFile vaultFile;
+    private final ProgressEventHandler progressEventHandler;
 
     private int pausedTime = 0;
+    private boolean started = false;
 
     public interface Listener {
         void onStart(int duration);
@@ -42,100 +51,114 @@ public class AudioPlayer {
     }
 
     public void play(VaultFile vaultFile) {
-        try {
-            if (mediaPlayer != null) return; // there can be only one..
+        if (player != null) return;
 
-            mediaFileHttpServer = new MediaFileHttpServer(context, vaultFile);
-            mediaFileHttpServer.start();
+        this.vaultFile = vaultFile;
+        started = false;
 
-            mediaPlayer = new MediaPlayer();
-            mediaPlayer.setDataSource(context, mediaFileHttpServer.getUri());
-            mediaPlayer.setAudioStreamType(AudioManager.STREAM_MUSIC);
+        player = new ExoPlayer.Builder(context).build();
+        player.setAudioAttributes(new AudioAttributes.Builder()
+                .setUsage(C.USAGE_MEDIA)
+                .setContentType(C.AUDIO_CONTENT_TYPE_MUSIC)
+                .build(), false);
 
-            mediaPlayer.setOnPreparedListener(mp -> {
-                synchronized (AudioPlayer.this) {
-                    if (mediaPlayer == null) return;
-                    mediaPlayer.start();
-                    mediaPlayer.seekTo(pausedTime);
+        player.addListener(new Player.Listener() {
+            @Override
+            public void onPlaybackStateChanged(int playbackState) {
+                if (playbackState == Player.STATE_READY && !started) {
+                    started = true;
+                    notifyOnStart(getDuration());
+                    progressEventHandler.sendEmptyMessage(0);
+                } else if (playbackState == Player.STATE_ENDED) {
+                    pausedTime = 0;
+                    notifyOnStop();
+                    progressEventHandler.removeMessages(0);
                 }
+            }
 
-                notifyOnStart(mediaPlayer.getDuration());
-                progressEventHandler.sendEmptyMessage(0);
-            });
-
-            mediaPlayer.setOnCompletionListener(mp -> {
-                synchronized (AudioPlayer.this) {
-                    if (mediaFileHttpServer != null) {
-                        mediaFileHttpServer.stop();
-                        mediaFileHttpServer = null;
-                    }
+            @Override
+            public void onIsPlayingChanged(boolean isPlaying) {
+                if (isPlaying) {
+                    progressEventHandler.removeMessages(0);
+                    progressEventHandler.sendEmptyMessage(0);
                 }
+            }
 
+            @Override
+            public void onPlayerError(@NonNull PlaybackException error) {
+                Timber.e(error);
                 notifyOnStop();
                 progressEventHandler.removeMessages(0);
-            });
+            }
+        });
 
-            mediaPlayer.setOnErrorListener((mp, what, extra) -> {
-                synchronized (AudioPlayer.this) {
-                    if (mediaFileHttpServer != null) {
-                        mediaFileHttpServer.stop();
-                        mediaFileHttpServer = null;
-                    }
-                }
+        ProgressiveMediaSource source = new ProgressiveMediaSource.Factory(
+                new MediaFileDataSourceFactory(context, vaultFile, null),
+                new DefaultExtractorsFactory().setConstantBitrateSeekingEnabled(true))
+                .createMediaSource(MediaItem.fromUri(MediaFileHandler.getEncryptedUri(context, vaultFile)));
 
-                notifyOnStop();
-                progressEventHandler.removeMessages(0);
-
-                return true;
-            });
-
-            mediaPlayer.prepareAsync();
-
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
+        player.setMediaSource(source);
+        player.seekTo(pausedTime);
+        player.setPlayWhenReady(true);
+        player.prepare();
     }
 
     public void ffwd(int delay) {
-        if (mediaPlayer != null) {
-            mediaPlayer.seekTo(mediaPlayer.getCurrentPosition() + delay);
+        if (player != null) {
+            seekTo(player.getCurrentPosition() + delay);
         }
     }
 
     public void rwd(int delay) {
-        if (mediaPlayer != null) {
-            mediaPlayer.seekTo(mediaPlayer.getCurrentPosition() - delay);
+        if (player != null) {
+            seekTo(player.getCurrentPosition() - delay);
         }
     }
 
     public void pause() {
-        if (mediaPlayer != null) {
-            mediaPlayer.pause();
+        if (player != null) {
+            player.pause();
             pausedTime = getCurrentPosition();
         }
     }
 
     public void resume() {
-        if (mediaPlayer != null) {
-            mediaPlayer.start();
-            mediaPlayer.seekTo(pausedTime);
-            notifyOnStart(mediaPlayer.getDuration());
-            progressEventHandler.sendEmptyMessage(0);
+        if (player == null) {
+            if (vaultFile != null) {
+                play(vaultFile);
+            }
+            return;
         }
+
+        player.play();
+        notifyOnStart(getDuration());
+        progressEventHandler.sendEmptyMessage(0);
     }
 
     public void stop() {
-        if (mediaPlayer != null) {
-            mediaPlayer.stop();
-            mediaPlayer.reset();
-            mediaPlayer.release();
-            mediaPlayer = null;
-        }
+        progressEventHandler.removeMessages(0);
 
-        if (mediaFileHttpServer != null) {
-            mediaFileHttpServer.stop();
-            mediaFileHttpServer = null;
+        if (player != null) {
+            player.stop();
+            player.release();
+            player = null;
         }
+    }
+
+    private void seekTo(long position) {
+        long duration = player.getDuration();
+        long target = Math.max(0, position);
+        if (duration != C.TIME_UNSET) {
+            target = Math.min(target, duration);
+        }
+        player.seekTo(target);
+    }
+
+    private int getDuration() {
+        if (player == null || player.getDuration() == C.TIME_UNSET) {
+            return 0;
+        }
+        return (int) player.getDuration();
     }
 
     @NonNull
@@ -161,7 +184,6 @@ public class AudioPlayer {
         }
     }
 
-    @SuppressWarnings("MethodOnlyUsedFromInnerClass")
     private void notifyOnStart(final int duration) {
         ThreadUtil.runOnMain(() -> getListener().onStart(duration));
     }
@@ -170,17 +192,15 @@ public class AudioPlayer {
         ThreadUtil.runOnMain(() -> getListener().onStop());
     }
 
-    @SuppressWarnings("MethodOnlyUsedFromInnerClass")
     private void notifyOnProgress(final int currentPosition) {
         ThreadUtil.runOnMain(() -> getListener().onProgress(currentPosition));
     }
 
-    @SuppressWarnings("MethodOnlyUsedFromInnerClass")
     private int getCurrentPosition() {
-        if (mediaPlayer == null || mediaPlayer.getCurrentPosition() <= 0 || mediaPlayer.getDuration() <= 0) {
+        if (player == null || player.getCurrentPosition() <= 0) {
             return 0;
         } else {
-            return mediaPlayer.getCurrentPosition();
+            return (int) player.getCurrentPosition();
         }
     }
 
@@ -188,6 +208,7 @@ public class AudioPlayer {
         private final WeakReference<AudioPlayer> playerReference;
 
         private ProgressEventHandler(@NonNull AudioPlayer player) {
+            super(Looper.getMainLooper());
             this.playerReference = new WeakReference<>(player);
         }
 
@@ -195,12 +216,11 @@ public class AudioPlayer {
         public void handleMessage(Message msg) {
             AudioPlayer player = playerReference.get();
 
-            if (player == null || player.mediaPlayer == null || !player.mediaPlayer.isPlaying()) {
+            if (player == null || player.player == null || !player.player.isPlaying()) {
                 return;
             }
 
-            int currentPosition = player.getCurrentPosition();
-            player.notifyOnProgress(currentPosition);
+            player.notifyOnProgress(player.getCurrentPosition());
 
             sendEmptyMessageDelayed(0, 50);
         }
