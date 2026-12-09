@@ -1,5 +1,6 @@
 package org.horizontal.tella.mobile.views.activity.viewer.pager.pages
 
+import android.graphics.RectF
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -32,6 +33,8 @@ class PhotoPageFragment : ViewerPageFragment() {
         (imageView?.currentZoom ?: ZoomImageView.MIN_SCALE) <= ZoomImageView.MIN_SCALE
 
     override fun canStartPaging(): Boolean = canStartDismiss()
+
+    override fun displayedContentBounds(): RectF? = imageView?.displayedImageRect
 
     override fun bind(file: VaultFile) {
         val target = imageView ?: return

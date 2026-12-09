@@ -167,6 +167,23 @@ public class FormParser implements IFormParserContract.IFormParser {
         findMetadataFields(binary, (type, formIndex) -> cfv.clearBinaryData(formIndex));
     }
 
+    public boolean hasMultipleLanguages() {
+        return formController.hasMultipleLanguages();
+    }
+
+    public String[] getLanguages() {
+        return formController.getLanguages();
+    }
+
+    public String getLanguage() {
+        return formController.getLanguage();
+    }
+
+    public void setLanguage(@NonNull String language) {
+        formController.setLanguage(language);
+        parse(Direction.CURRENT);
+    }
+
     public boolean isFormEnd() {
         return formController.getEvent() == FormEntryController.EVENT_END_OF_FORM;
     }

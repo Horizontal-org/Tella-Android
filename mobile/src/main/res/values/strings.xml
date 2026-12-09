@@ -129,6 +129,8 @@ mode activation</string>
   <string name="collect.form_dialog.expl_add.additional.group">You will be able to answer all the questions in \"%s\" again.</string>
   <string name="collect.form_dialog.expl_add.first.group">You will be able to answer all the questions in \"%s\".</string>
   <string name="collect.form_dialog.action_dont.add.group">Do not add</string>
+  <string name="collect.form_action_change.language">Change language</string>
+  <string name="collect.form_dialog.expl_change.language">Please select the language you’d like to use for viewing and submitting this form.</string>
   <string name="collect.form_select.attachment_app.bar">Select file</string>
   <string name="collect.form_geopoint_app.bar">Record position</string>
   <string name="collect.form_geopoint_meta_latitude">Latitude: %1$s</string>

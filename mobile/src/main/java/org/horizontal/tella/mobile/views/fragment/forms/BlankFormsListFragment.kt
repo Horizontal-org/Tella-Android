@@ -240,6 +240,7 @@ class BlankFormsListFragment :
     }
 
     private fun onFormDefError(error: Throwable) {
+        hideAlertDialog()
         val errorMessage = FormUtils.getFormDefErrorMessage(requireContext(), error)
         DialogUtils.showBottomMessage(
             baseActivity,
@@ -274,7 +275,7 @@ class BlankFormsListFragment :
             }
         }
         // todo: make this multiply errors friendly
-        if (!silentFormUpdates) {
+        if (!silentFormUpdates || !hasAnyBlankForms()) {
             for (error in listFormResult.errors) {
                 DialogUtils.showBottomMessage(
                     baseActivity,

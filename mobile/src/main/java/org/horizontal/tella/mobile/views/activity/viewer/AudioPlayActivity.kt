@@ -224,6 +224,7 @@ class AudioPlayActivity : BaseLockActivity(), StyledPlayerView.ControllerVisibil
     }
 
     override fun onDestroy() {
+        audioPlayer?.stop()
         audioPlayerListener = null
         if (alertDialog != null && alertDialog!!.isShowing) {
             alertDialog!!.dismiss()

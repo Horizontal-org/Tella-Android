@@ -28,6 +28,7 @@ public class CollectFormInstance implements Serializable {
     private final Map<String, FormMediaFile> widgetMediaFiles = new HashMap<>();
     private long clonedId; // id of submitted instance we are clone of
     private FormMediaFileStatus formPartStatus = FormMediaFileStatus.UNKNOWN;
+    private String formLanguage;
     private HashMap<String, Integer> widgetMediaFileIds;
 
 
@@ -161,6 +162,14 @@ public class CollectFormInstance implements Serializable {
 
     public void setFormPartStatus(FormMediaFileStatus formPartStatus) {
         this.formPartStatus = formPartStatus;
+    }
+
+    public String getFormLanguage() {
+        return formLanguage;
+    }
+
+    public void setFormLanguage(String formLanguage) {
+        this.formLanguage = formLanguage;
     }
 
     public void setCollectInstanceAttachments(List<VaultFile> vaultFiles) {

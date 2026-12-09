@@ -1,5 +1,6 @@
 package org.horizontal.tella.mobile.views.activity.viewer.pager.pages
 
+import android.graphics.RectF
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -46,6 +47,8 @@ class VideoPageFragment : ViewerPageFragment() {
     override fun canStartDismiss(): Boolean = playerView?.isZoomed != true
 
     override fun canStartPaging(): Boolean = canStartDismiss()
+
+    override fun displayedContentBounds(): RectF? = playerView?.displayedContentRect
 
     override fun bind(file: VaultFile) {}
 

@@ -3,6 +3,14 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <item
+        android:id="@+id/changeLanguageMenuItem"
+        android:icon="@drawable/ic_language_white_24dp"
+        android:orderInCategory="90"
+        android:title="@string/collect.form_action_change.language"
+        android:visible="false"
+        app:showAsAction="always" />
+
+    <item
         android:id="@+id/saveFormMenuItem"
         android:orderInCategory="100"
         android:title="@string/collect_action.desc_save.form"

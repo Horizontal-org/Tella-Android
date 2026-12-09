@@ -10,25 +10,41 @@ import org.horizontal.tella.mobile.R
 import org.horizontal.tella.mobile.databinding.ItemLanguageSelectorBinding
 
 
-class LanguageSelectorAdapter  : RecyclerView.Adapter<LanguageSelectorAdapter.LanguageSelectorViewHolder>() {
+class LanguageSelectorAdapter(
+    private val compact: Boolean = false
+) : RecyclerView.Adapter<LanguageSelectorAdapter.LanguageSelectorViewHolder>() {
 
     private var lastSelectedPosition = -1
     private var languages: MutableList<ViewLanguageItem> = ArrayList()
 
     @SuppressLint("NotifyDataSetChanged")
-    fun setLanguages(languages: List<ViewLanguageItem>){
+    fun setLanguages(languages: List<ViewLanguageItem>, selectedPosition: Int = 0){
         this.languages = languages.toMutableList()
         if (languages.isNotEmpty() && lastSelectedPosition < 0) {
-            lastSelectedPosition = 0
-            languages.first().onLanguageClicked()
+            lastSelectedPosition = selectedPosition.coerceIn(0, languages.size - 1)
+            languages[lastSelectedPosition].onLanguageClicked()
         }
         notifyDataSetChanged()
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): LanguageSelectorViewHolder{
-        return LanguageSelectorViewHolder(
-            ItemLanguageSelectorBinding.inflate(LayoutInflater.from(parent.context), parent, false)
-        )
+        val binding = ItemLanguageSelectorBinding.inflate(LayoutInflater.from(parent.context), parent, false)
+        if (compact) applyCompactStyle(binding)
+        return LanguageSelectorViewHolder(binding)
+    }
+
+    private fun applyCompactStyle(binding: ItemLanguageSelectorBinding) {
+        val density = binding.root.resources.displayMetrics.density
+        val horizontal = (16 * density).toInt()
+        val vertical = (8 * density).toInt()
+        binding.root.getChildAt(0).apply {
+            minimumHeight = (56 * density).toInt()
+            setPadding(horizontal, vertical, horizontal, vertical)
+        }
+        binding.tvLanguageBig.textSize = 14f
+        binding.tvLanguageBig.letterSpacing = 0.0357f
+        binding.tvLanguageSmall.textSize = 10f
+        binding.tvLanguageSmall.setTextColor(ContextCompat.getColor(binding.root.context, R.color.wa_white))
     }
 
     override fun getItemCount(): Int = languages.size
@@ -46,6 +62,7 @@ class LanguageSelectorAdapter  : RecyclerView.Adapter<LanguageSelectorAdapter.La
             with(binding){
                 tvLanguageBig.text = item.languageBigText
                 tvLanguageSmall.text = item.languageSmallText
+                tvLanguageSmall.isVisible = item.languageSmallText.isNotEmpty()
                 root.setOnClickListener {
                     lastSelectedPosition = adapterPosition
                     item.onLanguageClicked()

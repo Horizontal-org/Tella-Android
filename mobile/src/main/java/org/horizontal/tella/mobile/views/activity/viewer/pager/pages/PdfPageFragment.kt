@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.Color
+import android.graphics.RectF
 import android.graphics.pdf.PdfRenderer
 import android.os.Build
 import android.os.Bundle
@@ -125,6 +126,16 @@ class PdfPageFragment : ViewerPageFragment() {
 
     // A downward pull closes the viewer only at the top; elsewhere it scrolls the document.
     override fun canStartDismiss(): Boolean = pages?.canScrollVertically(-1) != true
+
+    override fun canStartPinchDismiss(): Boolean = true
+
+    override fun displayedContentBounds(): RectF? {
+        val view = root?.takeIf { it.width > 0 && it.height > 0 } ?: return null
+        val side = minOf(view.width, view.height).toFloat()
+        val left = (view.width - side) / 2f
+        val top = (view.height - side) / 2f
+        return RectF(left, top, left + side, top + side)
+    }
 
     override fun release() {
         scrollState = pages?.layoutManager?.onSaveInstanceState()

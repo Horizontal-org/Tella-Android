@@ -21,7 +21,7 @@ object D {
     object Database {
         const val CIPHER3_DATABASE_NAME = "tella.db"
         const val DATABASE_NAME = "tella-v4.db"
-        const val DATABASE_VERSION = 18
+        const val DATABASE_VERSION = 19
         const val MIN_DATABASE_VERSION = 1
     }
 
@@ -125,6 +125,7 @@ object D {
         const val C_FORM_DEF = "c_form_def"
         const val C_FORM_NAME = "c_form_name"
         const val C_FORM_PART_STATUS = "c_form_part_status"
+        const val C_FORM_LANGUAGE = "c_form_language"
         const val C_COLLECT_SERVER_ID = "c_collect_server_id"
         const val C_COLLECT_FORM_INSTANCE_ID = "c_collect_form_instance_id"
 
@@ -292,6 +293,7 @@ object D {
     @JvmField val C_FORM_DEF = Columns.C_FORM_DEF
     @JvmField val C_FORM_NAME = Columns.C_FORM_NAME
     @JvmField val C_FORM_PART_STATUS = Columns.C_FORM_PART_STATUS
+    @JvmField val C_FORM_LANGUAGE = Columns.C_FORM_LANGUAGE
     @JvmField val C_COLLECT_SERVER_ID = Columns.C_COLLECT_SERVER_ID
     @JvmField val C_COLLECT_FORM_INSTANCE_ID = Columns.C_COLLECT_FORM_INSTANCE_ID
     @JvmField val C_REPORT_SERVER_ID = Columns.C_REPORT_SERVER_ID

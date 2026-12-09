@@ -43,8 +43,10 @@ class OpenRosaRepository : IOpenRosaRepository {
      * @param server CollectServer from which we fetch the forms.
      */
     override fun formList(server: CollectServer): Single<ListFormResult> {
-        return OpenRosaService.newInstance(server.username, server.password)
-            .services.formList(null, StringUtils.append('/', server.url, FORM_LIST_PATH))
+        return Single.defer {
+            OpenRosaService.newInstance(server.username, server.password)
+                .services.formList(null, StringUtils.append('/', server.url, FORM_LIST_PATH))
+        }
             .subscribeOn(Schedulers.io())
             .observeOn(AndroidSchedulers.mainThread())
             .map { formsEntity: XFormsEntity ->
@@ -73,15 +75,17 @@ class OpenRosaRepository : IOpenRosaRepository {
      * @param form CollectForm for which we retrieve the FormDef.
      */
     override fun getFormDef(server: CollectServer, form: CollectForm): Single<FormDef> {
-        return OpenRosaService.newInstance(server.username, server.password)
-            .services.getFormDef(null, form.form.downloadUrl)
+        return Single.defer {
+            OpenRosaService.newInstance(server.username, server.password)
+                .services.getFormDef(null, form.form.downloadUrl)
+        }
             .subscribeOn(Schedulers.io())
-            .observeOn(AndroidSchedulers.mainThread())
             .map { response: ResponseBody? ->
                 OpenRosaDataMapper().transform(
                     response
                 )
             }
+            .observeOn(AndroidSchedulers.mainThread())
             .onErrorResumeNext { throwable: Throwable? ->
                 val errorBundle = XErrorBundle(throwable)
                 Single.error(errorBundle)

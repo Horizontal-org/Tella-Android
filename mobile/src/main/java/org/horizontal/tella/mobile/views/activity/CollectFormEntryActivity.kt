@@ -23,6 +23,7 @@ import com.hzontal.tella_vault.VaultFile
 import dagger.hilt.android.AndroidEntryPoint
 import org.horizontal.tella.mobile.MyApplication
 import org.horizontal.tella.mobile.R
+import org.horizontal.tella.mobile.odk.FormController
 import org.horizontal.tella.mobile.bus.EventObserver
 import org.horizontal.tella.mobile.bus.event.AudioRecordEvent
 import org.horizontal.tella.mobile.bus.event.LocationPermissionRequiredEvent
@@ -48,7 +49,9 @@ import org.horizontal.tella.mobile.views.activity.camera.CameraActivity
 import org.horizontal.tella.mobile.views.activity.camera.CameraActivity.Companion.VAULT_CURRENT_ROOT_PARENT
 import org.horizontal.tella.mobile.views.collect.CollectFormEndView
 import org.horizontal.tella.mobile.views.collect.CollectFormView
+import org.horizontal.tella.mobile.views.dialog.collect.CollectFormLanguageDialogFragment
 import org.horizontal.tella.mobile.views.fragment.forms.QuestionAttachmentModel
+import org.horizontal.tella.mobile.views.fragment.forms.SharedFormsViewModel
 import org.horizontal.tella.mobile.views.fragment.forms.SubmitFormsViewModel
 import org.horizontal.tella.mobile.views.fragment.forms.viewpager.OUTBOX_LIST_PAGE_INDEX
 import org.horizontal.tella.mobile.views.fragment.recorder.COLLECT_ENTRY
@@ -79,7 +82,8 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
     IMainNavigationInterface,
     IFormParserContract.IView,
     IFormSaverContract.IView,
-    VerificationWorkStatusCallback {
+    VerificationWorkStatusCallback,
+    CollectFormLanguageDialogFragment.CollectFormLanguageDialogHandler {
     private var upNavigationIcon: Drawable? = null
     private var currentScreenView: View? = null
 
@@ -99,9 +103,13 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
 
     private val viewModel: SubmitFormsViewModel by viewModels()
     private val attachmentModel: QuestionAttachmentModel by viewModels()
+    private val sharedFormsViewModel: SharedFormsViewModel by viewModels()
+
+    private var languagePromptShown = false
 
     public override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        languagePromptShown = savedInstanceState != null
         binding = ActivityCollectFormEntryBinding.inflate(layoutInflater)
         setContentView(binding.root)
         applyEdgeToEdge(binding.root)
@@ -138,6 +146,10 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
         menuItem = menu.findItem(R.id.saveForLaterMenuItem)
         menuItem.isVisible = forLater
         menuItem.isEnabled = forLater
+        val multiLanguage = formParser?.hasMultipleLanguages() == true && !forLater
+        menuItem = menu.findItem(R.id.changeLanguageMenuItem)
+        menuItem.isVisible = multiLanguage
+        menuItem.isEnabled = multiLanguage
         return true
     }
 
@@ -156,6 +168,10 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
         }
         if (id == R.id.deleteFormMenuItem) {
             deleteFormInstance()
+            return true
+        }
+        if (id == R.id.changeLanguageMenuItem) {
+            showChangeLanguageDialog()
             return true
         }
         if (id == android.R.id.home) {
@@ -533,6 +549,13 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
         formTitle = title
         setTitle(formTitle)
         formParser!!.stepToNextScreen()
+        invalidateOptionsMenu()
+        if (!languagePromptShown) {
+            languagePromptShown = true
+            if (FormController.getActive()?.collectFormInstance?.id == 0L) {
+                showChangeLanguageDialog()
+            }
+        }
     }
 
     override fun formEnd(instance: CollectFormInstance) {
@@ -821,6 +844,24 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
             )
         }
         alertDialog!!.show()
+    }
+
+    private fun showChangeLanguageDialog() {
+        val parser = formParser ?: return
+        val languages = parser.languages ?: return
+        if (languages.size < 2) return
+        if (supportFragmentManager.findFragmentByTag(CollectFormLanguageDialogFragment.TAG) != null) return
+
+        CollectFormLanguageDialogFragment.newInstance(languages, parser.language)
+            .show(supportFragmentManager, CollectFormLanguageDialogFragment.TAG)
+    }
+
+    override fun onFormLanguageSelected(language: String) {
+        saveCurrentScreen(false)
+        formParser?.setLanguage(language)
+        val instance = FormController.getActive()?.collectFormInstance ?: return
+        instance.formLanguage = language
+        instance.formID?.let { sharedFormsViewModel.saveFormLanguage(it, language) }
     }
 
     private fun formAttachmentsChanged() {

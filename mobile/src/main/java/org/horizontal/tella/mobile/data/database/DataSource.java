@@ -313,6 +313,16 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
                 .compose(applySchedulers());
     }
 
+    public Maybe<String> getCollectFormLanguage(final String formId) {
+        return Maybe.fromCallable(() -> dataSource.getBlankFormLanguage(formId))
+                .compose(applyMaybeSchedulers());
+    }
+
+    public Completable setCollectFormLanguage(final String formId, final String language) {
+        return Completable.fromAction(() -> dataSource.updateBlankFormLanguage(formId, language))
+                .compose(applyCompletableSchedulers());
+    }
+
     @Override
     public Maybe<FormDef> getBlankFormDef(final CollectForm form) {
         return Maybe.fromCallable(() -> getCollectFormDef(form))
@@ -1076,6 +1086,27 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
         // todo: mark them with updated num, delete everyone not updated..
     }
 
+    @Nullable
+    private String getBlankFormLanguage(String formId) {
+        try (Cursor cursor = database.query(
+                D.T_COLLECT_BLANK_FORM,
+                new String[]{D.C_FORM_LANGUAGE},
+                D.C_FORM_ID + " = ?",
+                new String[]{formId},
+                null, null, null, null)) {
+            if (cursor.moveToFirst()) {
+                return cursor.getString(cursor.getColumnIndexOrThrow(D.C_FORM_LANGUAGE));
+            }
+        }
+        return null;
+    }
+
+    private void updateBlankFormLanguage(String formId, String language) {
+        ContentValues values = new ContentValues();
+        values.put(D.C_FORM_LANGUAGE, language);
+        database.update(D.T_COLLECT_BLANK_FORM, values, D.C_FORM_ID + " = ?", new String[]{formId});
+    }
+
     private CollectForm toggleFavoriteCollectForm(CollectForm form) {
         ContentValues values = new ContentValues();
         values.put(D.C_FAVORITE, !form.isPinned());
@@ -1597,6 +1628,7 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
                             D.C_INSTANCE_NAME,
                             D.C_FORM_DEF,
                             D.C_FORM_PART_STATUS,
+                            cn(D.T_COLLECT_FORM_INSTANCE, D.C_FORM_LANGUAGE, D.C_FORM_LANGUAGE),
                             cn(D.T_COLLECT_SERVER, D.C_NAME, D.A_SERVER_NAME),
                             cn(D.T_COLLECT_SERVER, D.C_USERNAME, D.A_SERVER_USERNAME)},
                     cn(D.T_COLLECT_FORM_INSTANCE, D.C_ID) + "= ?",
@@ -2126,6 +2158,7 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
                             D.C_INSTANCE_NAME,
                             D.C_FORM_DEF,
                             D.C_FORM_PART_STATUS,
+                            cn(D.T_COLLECT_FORM_INSTANCE, D.C_FORM_LANGUAGE, D.C_FORM_LANGUAGE),
                             cn(D.T_COLLECT_SERVER, D.C_NAME, D.A_SERVER_NAME),
                             cn(D.T_COLLECT_SERVER, D.C_USERNAME, D.A_SERVER_USERNAME)},
                     D.C_STATUS + " IN " + selection,
@@ -2175,6 +2208,7 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
             values.put(D.C_UPDATED, Util.currentTimestamp());
             values.put(D.C_INSTANCE_NAME, instance.getInstanceName());
             values.put(D.C_FORM_PART_STATUS, instance.getFormPartStatus().ordinal());
+            values.put(D.C_FORM_LANGUAGE, instance.getFormLanguage());
 
             if (instance.getStatus() == CollectFormInstanceStatus.UNKNOWN) {
                 statusOrdinal = CollectFormInstanceStatus.DRAFT.ordinal();
@@ -2465,6 +2499,7 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
         instance.setInstanceName(cursor.getString(cursor.getColumnIndexOrThrow(D.C_INSTANCE_NAME)));
         int formPartStatusOrdinal = cursor.getInt(cursor.getColumnIndexOrThrow(D.C_FORM_PART_STATUS));
         instance.setFormPartStatus(FormMediaFileStatus.values()[formPartStatusOrdinal]);
+        instance.setFormLanguage(cursor.getString(cursor.getColumnIndexOrThrow(D.C_FORM_LANGUAGE)));
         return instance;
     }
 

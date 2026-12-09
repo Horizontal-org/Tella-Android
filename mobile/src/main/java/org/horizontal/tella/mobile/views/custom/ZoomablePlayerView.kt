@@ -3,6 +3,8 @@ package org.horizontal.tella.mobile.views.custom
 import android.animation.ValueAnimator
 import android.annotation.SuppressLint
 import android.content.Context
+import android.graphics.Rect
+import android.graphics.RectF
 import android.util.AttributeSet
 import android.view.GestureDetector
 import android.view.MotionEvent
@@ -28,6 +30,14 @@ class ZoomablePlayerView @JvmOverloads constructor(
 
     val isZoomed: Boolean
         get() = scale > MIN_SCALE
+
+    val displayedContentRect: RectF?
+        get() {
+            val frame = contentFrame?.takeIf { it.width > 0 && it.height > 0 } ?: return null
+            val rect = Rect(0, 0, frame.width, frame.height)
+            offsetDescendantRectToMyCoords(frame, rect)
+            return RectF(rect)
+        }
 
     private val scaleDetector = ScaleGestureDetector(
         context,
