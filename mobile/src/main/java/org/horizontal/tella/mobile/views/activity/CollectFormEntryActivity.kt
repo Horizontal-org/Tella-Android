@@ -23,6 +23,7 @@ import com.hzontal.tella_vault.VaultFile
 import dagger.hilt.android.AndroidEntryPoint
 import org.horizontal.tella.mobile.MyApplication
 import org.horizontal.tella.mobile.R
+import org.horizontal.tella.mobile.odk.FormController
 import org.horizontal.tella.mobile.bus.EventObserver
 import org.horizontal.tella.mobile.bus.event.AudioRecordEvent
 import org.horizontal.tella.mobile.bus.event.LocationPermissionRequiredEvent
@@ -102,8 +103,11 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
     private val viewModel: SubmitFormsViewModel by viewModels()
     private val attachmentModel: QuestionAttachmentModel by viewModels()
 
+    private var languagePromptShown = false
+
     public override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        languagePromptShown = savedInstanceState != null
         binding = ActivityCollectFormEntryBinding.inflate(layoutInflater)
         setContentView(binding.root)
         applyEdgeToEdge(binding.root)
@@ -543,6 +547,13 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
         formTitle = title
         setTitle(formTitle)
         formParser!!.stepToNextScreen()
+        invalidateOptionsMenu()
+        if (!languagePromptShown) {
+            languagePromptShown = true
+            if (FormController.getActive()?.collectFormInstance?.id == 0L) {
+                showChangeLanguageDialog()
+            }
+        }
     }
 
     override fun formEnd(instance: CollectFormInstance) {

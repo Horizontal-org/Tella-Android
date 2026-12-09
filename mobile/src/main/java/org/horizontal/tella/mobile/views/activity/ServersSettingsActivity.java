@@ -55,7 +55,6 @@ import org.horizontal.tella.mobile.domain.entity.reports.TellaReportServer;
 import org.horizontal.tella.mobile.views.base_ui.BaseLockActivity;
 import org.horizontal.tella.mobile.views.dialog.CollectServerDialogFragment;
 import org.horizontal.tella.mobile.views.dialog.UwaziServerLanguageDialogFragment;
-import org.horizontal.tella.mobile.views.dialog.collect.CollectServerLanguageDialogFragment;
 import org.horizontal.tella.mobile.views.dialog.nextcloud.NextCloudLoginFlowActivity;
 import org.horizontal.tella.mobile.views.dialog.dropbox.DropBoxConnectFlowActivity;
 import org.horizontal.tella.mobile.views.dialog.googledrive.GoogleDriveConnectFlowActivity;
@@ -390,7 +389,6 @@ public class ServersSettingsActivity extends BaseLockActivity implements Collect
 
         if (MyApplication.isConnectedToInternet(this)) {
             collectBlankFormListRefreshViewModel.refreshBlankForms();
-            CollectServerLanguageDialogFragment.show(getSupportFragmentManager(), server);
         }
     }
 
@@ -402,10 +400,6 @@ public class ServersSettingsActivity extends BaseLockActivity implements Collect
             binding.collectServersList.removeViewAt(i);
             binding.collectServersList.addView(getServerItem(server), i);
             DialogUtils.showBottomMessage(this, getString(R.string.settings_docu_toast_server_updated), false);
-
-            if (MyApplication.isConnectedToInternet(this)) {
-                CollectServerLanguageDialogFragment.show(getSupportFragmentManager(), server);
-            }
         }
     }
 

@@ -12,12 +12,6 @@ object OdkLanguages {
     }
 
     @JvmStatic
-    fun key(label: String): String {
-        val (name, code) = splitLabel(label)
-        return (code.ifEmpty { name }).lowercase(Locale.ROOT)
-    }
-
-    @JvmStatic
     @JvmOverloads
     fun displayNames(label: String, appLocale: Locale = Locale.getDefault()): Pair<String, String> {
         val (name, code) = splitLabel(label)
@@ -55,10 +49,4 @@ object OdkLanguages {
     private fun nameOf(locale: Locale, displayLocale: Locale): String =
         locale.getDisplayName(displayLocale)
             .replaceFirstChar { if (it.isLowerCase()) it.titlecase(displayLocale) else it.toString() }
-
-    @JvmStatic
-    fun findLanguage(formLanguages: Array<String>?, languageKey: String?): String? {
-        if (formLanguages == null || languageKey == null) return null
-        return formLanguages.firstOrNull { key(it) == languageKey }
-    }
 }

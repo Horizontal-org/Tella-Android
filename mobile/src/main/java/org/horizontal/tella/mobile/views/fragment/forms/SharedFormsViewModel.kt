@@ -27,7 +27,6 @@ import org.horizontal.tella.mobile.domain.entity.collect.ListFormResult
 import org.horizontal.tella.mobile.domain.exception.NoConnectivityException
 import org.horizontal.tella.mobile.domain.repository.IOpenRosaRepository
 import org.horizontal.tella.mobile.odk.FormController
-import org.horizontal.tella.mobile.odk.OdkLanguages
 import org.javarosa.core.model.FormDef
 import org.javarosa.core.model.instance.InstanceInitializationFactory
 import org.javarosa.core.reference.ReferenceManager
@@ -112,10 +111,7 @@ class SharedFormsViewModel @Inject constructor(
         formDef.initialize(true, InstanceInitializationFactory())
 
         val formLanguage = instance.formID?.let { Preferences.getCollectFormLanguage(it) }
-        val serverLanguage = OdkLanguages.findLanguage(
-            fc.languages, Preferences.getCollectServerLanguage(instance.serverId)
-        )
-        fc.applyPreferredLanguage(formLanguage ?: serverLanguage)
+        fc.applyPreferredLanguage(formLanguage)
 
         // Remove previous forms
         // ReferenceManager.`__`().clearSession()

@@ -9,10 +9,9 @@ import android.view.Window
 import androidx.appcompat.app.AppCompatDialogFragment
 import androidx.core.content.ContextCompat
 import androidx.core.os.bundleOf
-import androidx.core.view.isVisible
 import androidx.recyclerview.widget.LinearLayoutManager
 import org.horizontal.tella.mobile.R
-import org.horizontal.tella.mobile.databinding.DialogUwaziServerLanguageBinding
+import org.horizontal.tella.mobile.databinding.DialogCollectFormLanguageBinding
 import org.horizontal.tella.mobile.odk.OdkLanguages
 import org.horizontal.tella.mobile.views.adapters.uwazi.LanguageSelectorAdapter
 import org.horizontal.tella.mobile.views.adapters.uwazi.ViewLanguageItem
@@ -23,8 +22,8 @@ class CollectFormLanguageDialogFragment : AppCompatDialogFragment() {
         fun onFormLanguageSelected(language: String)
     }
 
-    private lateinit var binding: DialogUwaziServerLanguageBinding
-    private val languageSelectorAdapter by lazy { LanguageSelectorAdapter() }
+    private lateinit var binding: DialogCollectFormLanguageBinding
+    private val languageSelectorAdapter by lazy { LanguageSelectorAdapter(compact = true) }
     private var selectedLanguage: String? = null
 
     companion object {
@@ -44,7 +43,7 @@ class CollectFormLanguageDialogFragment : AppCompatDialogFragment() {
         container: ViewGroup?,
         savedInstanceState: Bundle?
     ): View {
-        binding = DialogUwaziServerLanguageBinding.inflate(inflater, container, false)
+        binding = DialogCollectFormLanguageBinding.inflate(inflater, container, false)
         return binding.root
     }
 
@@ -74,8 +73,6 @@ class CollectFormLanguageDialogFragment : AppCompatDialogFragment() {
         val current = requireArguments().getString(SELECTED_KEY)
 
         with(binding) {
-            progressCircular.isVisible = false
-            tvDescription.setText(R.string.collect_form_dialog_expl_change_language)
             languageRecyclerView.layoutManager = LinearLayoutManager(requireContext())
             languageRecyclerView.adapter = languageSelectorAdapter
             toolbar.backClickListener = { dismiss() }
@@ -83,7 +80,7 @@ class CollectFormLanguageDialogFragment : AppCompatDialogFragment() {
             nextBtn.setOnClickListener {
                 val language = selectedLanguage
                 dismiss()
-                if (language != null && language != current) {
+                if (language != null) {
                     (activity as? CollectFormLanguageDialogHandler)?.onFormLanguageSelected(language)
                 }
             }

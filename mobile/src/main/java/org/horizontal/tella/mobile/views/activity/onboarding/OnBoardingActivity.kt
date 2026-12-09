@@ -17,7 +17,6 @@ import androidx.viewpager2.widget.ViewPager2
 import com.hzontal.tella_locking_ui.IS_FROM_SETTINGS
 import com.hzontal.tella_locking_ui.IS_ONBOARD_LOCK_SET
 import dagger.hilt.android.AndroidEntryPoint
-import org.horizontal.tella.mobile.MyApplication
 import org.horizontal.tella.mobile.R
 import org.horizontal.tella.mobile.data.sharedpref.Preferences
 import org.horizontal.tella.mobile.databinding.ActivityOnboardingBinding
@@ -26,7 +25,6 @@ import org.horizontal.tella.mobile.domain.entity.collect.CollectServer
 import org.horizontal.tella.mobile.domain.entity.reports.TellaReportServer
 import org.horizontal.tella.mobile.views.base_ui.BaseActivity
 import org.horizontal.tella.mobile.views.dialog.CollectServerDialogFragment
-import org.horizontal.tella.mobile.views.dialog.collect.CollectServerLanguageDialogFragment
 import org.horizontal.tella.mobile.views.dialog.SharedLiveData.createReportsServer
 import org.horizontal.tella.mobile.views.dialog.SharedLiveData.createServer
 import org.horizontal.tella.mobile.views.dialog.TellaUploadServerDialogHandler
@@ -343,9 +341,6 @@ class OnBoardingActivity : BaseActivity(), OnBoardActivityInterface,
 
     override fun onCreatedServer(server: CollectServer?) {
         addFragment(OnBoardConnectedFragment(), R.id.rootOnboard)
-        if (server != null && MyApplication.isConnectedToInternet(this)) {
-            CollectServerLanguageDialogFragment.show(supportFragmentManager, server)
-        }
     }
 
     override fun onCreatedUwaziServer(server: UWaziUploadServer?) {

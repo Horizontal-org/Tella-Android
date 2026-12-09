@@ -411,15 +411,6 @@ public class Preferences {
         setString(SharedPrefs.COLLECT_FORM_LANGUAGE_PREFIX + formId, null);
     }
 
-    @Nullable
-    public static String getCollectServerLanguage(long serverId) {
-        return getString(SharedPrefs.COLLECT_SERVER_LANGUAGE_PREFIX + serverId, null);
-    }
-
-    public static void setCollectServerLanguage(long serverId, @NonNull String languageKey) {
-        setString(SharedPrefs.COLLECT_SERVER_LANGUAGE_PREFIX + serverId, languageKey);
-    }
-
     public static void setMetadataAutoUpload(boolean value) {
         setBoolean(SharedPrefs.METADATA_AUTO_UPLOAD, value);
     }
