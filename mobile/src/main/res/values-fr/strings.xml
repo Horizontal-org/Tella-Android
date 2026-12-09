@@ -374,7 +374,7 @@
     <string name="settings.docu_add.server_dialog.select_tella_web">Tella Web</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Uwazi</string>
     <string name="collect.outbox_tab.title">Boîte d\'envoi</string>
-    <string name="Collect_RemoveForm_SheetTitle">Supprimer le formulaire ?</string>
+    <string name="Collect_RemoveForm_SheetTitle">Supprimer le formulaire ?</string>
     <string name="fragment_uwazi">Uwazi</string>
     <string name="Uwazi_Dowload_Temapltes_Header_Title">Ajouter des modèles</string>
     <string name="Uwazi_RemoveTemplate_SheetTitle">Supprimer de l\'appareil</string>
