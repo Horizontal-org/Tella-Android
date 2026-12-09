@@ -56,6 +56,8 @@ public class FormsDatabaseModule implements DatabaseModule {
 
         addColumnIfMissing(db, D.T_COLLECT_BLANK_FORM, D.C_FORM_LANGUAGE,
                 alterTableCollectBlankFormAddLanguage());
+        addColumnIfMissing(db, D.T_COLLECT_FORM_INSTANCE, D.C_FORM_LANGUAGE,
+                alterTableCollectFormInstanceAddLanguage());
     }
 
     @Override
@@ -77,6 +79,8 @@ public class FormsDatabaseModule implements DatabaseModule {
         if (oldVersion < 19) {
             addColumnIfMissing(db, D.T_COLLECT_BLANK_FORM, D.C_FORM_LANGUAGE,
                     alterTableCollectBlankFormAddLanguage());
+            addColumnIfMissing(db, D.T_COLLECT_FORM_INSTANCE, D.C_FORM_LANGUAGE,
+                    alterTableCollectFormInstanceAddLanguage());
         }
     }
 
@@ -171,6 +175,11 @@ public class FormsDatabaseModule implements DatabaseModule {
 
     private String alterTableCollectBlankFormAddLanguage() {
         return "ALTER TABLE " + sq(D.T_COLLECT_BLANK_FORM) + " ADD COLUMN " +
+                cddl(D.C_FORM_LANGUAGE, D.TEXT);
+    }
+
+    private String alterTableCollectFormInstanceAddLanguage() {
+        return "ALTER TABLE " + sq(D.T_COLLECT_FORM_INSTANCE) + " ADD COLUMN " +
                 cddl(D.C_FORM_LANGUAGE, D.TEXT);
     }
 }

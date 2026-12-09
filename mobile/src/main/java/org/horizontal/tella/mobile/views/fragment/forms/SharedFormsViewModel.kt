@@ -105,8 +105,8 @@ class SharedFormsViewModel @Inject constructor(
 
     private fun createFormControllerWithLanguage(instance: CollectFormInstance, formDef: FormDef?) {
         val formId = instance.formID
-        if (formId == null) {
-            postFormController(instance, formDef, null)
+        if (instance.formLanguage != null || formId == null) {
+            postFormController(instance, formDef, instance.formLanguage)
             return
         }
         disposables.add(
@@ -145,6 +145,7 @@ class SharedFormsViewModel @Inject constructor(
         formDef.initialize(true, InstanceInitializationFactory())
 
         fc.applyPreferredLanguage(formLanguage)
+        instance.formLanguage = fc.language
 
         // Remove previous forms
         // ReferenceManager.`__`().clearSession()

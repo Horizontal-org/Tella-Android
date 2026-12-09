@@ -859,9 +859,9 @@ class CollectFormEntryActivity : MetadataActivity(), ICollectEntryInterface,
     override fun onFormLanguageSelected(language: String) {
         saveCurrentScreen(false)
         formParser?.setLanguage(language)
-        FormController.getActive()?.collectFormInstance?.formID?.let {
-            sharedFormsViewModel.saveFormLanguage(it, language)
-        }
+        val instance = FormController.getActive()?.collectFormInstance ?: return
+        instance.formLanguage = language
+        instance.formID?.let { sharedFormsViewModel.saveFormLanguage(it, language) }
     }
 
     private fun formAttachmentsChanged() {

@@ -1628,6 +1628,7 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
                             D.C_INSTANCE_NAME,
                             D.C_FORM_DEF,
                             D.C_FORM_PART_STATUS,
+                            cn(D.T_COLLECT_FORM_INSTANCE, D.C_FORM_LANGUAGE, D.C_FORM_LANGUAGE),
                             cn(D.T_COLLECT_SERVER, D.C_NAME, D.A_SERVER_NAME),
                             cn(D.T_COLLECT_SERVER, D.C_USERNAME, D.A_SERVER_USERNAME)},
                     cn(D.T_COLLECT_FORM_INSTANCE, D.C_ID) + "= ?",
@@ -2157,6 +2158,7 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
                             D.C_INSTANCE_NAME,
                             D.C_FORM_DEF,
                             D.C_FORM_PART_STATUS,
+                            cn(D.T_COLLECT_FORM_INSTANCE, D.C_FORM_LANGUAGE, D.C_FORM_LANGUAGE),
                             cn(D.T_COLLECT_SERVER, D.C_NAME, D.A_SERVER_NAME),
                             cn(D.T_COLLECT_SERVER, D.C_USERNAME, D.A_SERVER_USERNAME)},
                     D.C_STATUS + " IN " + selection,
@@ -2206,6 +2208,7 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
             values.put(D.C_UPDATED, Util.currentTimestamp());
             values.put(D.C_INSTANCE_NAME, instance.getInstanceName());
             values.put(D.C_FORM_PART_STATUS, instance.getFormPartStatus().ordinal());
+            values.put(D.C_FORM_LANGUAGE, instance.getFormLanguage());
 
             if (instance.getStatus() == CollectFormInstanceStatus.UNKNOWN) {
                 statusOrdinal = CollectFormInstanceStatus.DRAFT.ordinal();
@@ -2496,6 +2499,7 @@ public class DataSource implements IServersRepository, ITellaUploadServersReposi
         instance.setInstanceName(cursor.getString(cursor.getColumnIndexOrThrow(D.C_INSTANCE_NAME)));
         int formPartStatusOrdinal = cursor.getInt(cursor.getColumnIndexOrThrow(D.C_FORM_PART_STATUS));
         instance.setFormPartStatus(FormMediaFileStatus.values()[formPartStatusOrdinal]);
+        instance.setFormLanguage(cursor.getString(cursor.getColumnIndexOrThrow(D.C_FORM_LANGUAGE)));
         return instance;
     }
 
