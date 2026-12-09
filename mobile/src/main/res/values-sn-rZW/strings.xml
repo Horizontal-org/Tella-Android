@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">Kuthola</string>
     <string name="settings_text_empty.field">Pandiwani kugala passina chiro.</string>
     <string name="home_toast_back.exit">Keta pa batani lo viha surre kuti umbunde pa albamu.</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">Pane swaitika swakashata pa kutola mudjeke. Ndapota mbindaswe.</string>
     <string name="settings.docu_toast_fail.create.server">Pane swaitika swakashata pa kuvhuka mudjeke. Ndapota mbindaswe.</string>
     <string name="settings.docu_toast_fail.update.server">Pane swaitika swakashata pa ku seti mudjeke. Ndapota mbindaswe.</string>
     <string name="settings.docu_toast_fail.delete.server">Pane swaitika pa kulassa ma seti ho mudjeke. Ndapota mbindaswe.</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">Ngwandja lo mudjeke.</string>
     <string name="collect.sent_tab.title">Kuthumira.</string>
     <string name="home_expl_cancel.quick.delete">Keta pamueni no pamueni kuti uemesse.</string>
-    <string name="recorder_app.bar">Kuthepa</string>
     <string name="settings.docu_field_username">Zina remushandisi.</string>
     <string name="collect.draft_meta_date.updated">Kuvhissaswispwa: %1$s</string>
     <string name="settings.about_app.version">Chipani</string>
@@ -73,25 +71,20 @@
     <string name="action_share">Kutumira</string>
     <string name="collect_toast_fail.submission.unauthorized">Unotenderwa kuthumira ndau igi kana weona kuti indambudjiko</string>
     <string name="gallery_toast_fail.importing.file">Pane swaitika swakashata pa kuvhissa chikwama. Ndapota mbidhaswe.</string>
-    <string name="collect.end_heading">Kupera ku ndau djo mashoko.</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">Auto kubhathana no mujeke ho intaneti. Mbindaswe kana wabhata nomudjeke.</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">Ndau ndjimueni aginto kutumirwa. Unochokwadhi kuti unodha kugilassa?</string>
     <string name="action_discard">Kulassa</string>
     <string name="collect.end_action_submit">Kutumira</string>
     <string name="gallery_toast_fail.exporting.to.device">Pane swashata pa kuendessa swikwama. Ndapota mbidhaswe.</string>
-    <string name="permission_dialog.expl_device.storage">Kuti uvhisse swikwama pa Tella unodhiwa kutetessa kuti hithepe mazwi no kumalonguedja pa foni.</string>
     <string name="gallery_toast_fail.deleting.files">Pane swaitika pakulassa swikwama. Ndapota mbidhaswe.</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="one">%1$d file saved to the device</item>
         <item quantity="other">%1$d files saved to the device</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">Kulassa chikwama?</string>
-    <string name="gallery_delete.files_dialog.expl">Chikwama swaketwa swinozolaswa swachosse pa albamu ho foni hako.</string>
     <string name="gallery_save.to.device_dialog.title">Kuvhiga pa albamu ho foni.</string>
     <string name="gallery_save.to.device_dialog.expl">Swinoita kuti swikwama swako swe onekwe pambherere po Tella, kana kuti albamu ho foni hako kana pa albamu djimueni.</string>
     <string name="gallery_dialog.expl_encrypting">Savhiga</string>
     <string name="gallery_save.to.device_dialog.progress.expl">Kussavhiga</string>
-    <string name="gallery_toast_fail.import">Pane swaitika swakashata kuvula albamu pa kuvissa swikwama. Ndapota mbindaswe.</string>
     <string name="gallery_toast_fail.saving.file">Pane swaitika swakashata pa kutola swikwama. Ndapota mbindaswe.</string>
     <string name="collect_toast_fail.attaching.file.to.form">Pane swaitika swakashata pa kutola swikwama. Ndapota mbindaswe.</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">Pane swaitika swakashata pa kutola ndau djo mashoko. Ndapota paneswaitika.</string>
@@ -136,12 +129,10 @@
     <string name="collect.form_dialog.action_dont.add.group">Ussaissa</string>
     <string name="collect.form_select.attachment_app.bar">Keta chikwama</string>
     <string name="collect.form_geopoint_app.bar">Pauri pabhatika swakanaka kudharika swo kare</string>
-    <string name="collect.form_geopoint_marker_content.desc">Pauri pabatika</string>
     <string name="collect.form_geopoint_meta_latitude">Ndivi pa mita imue: %1$s</string>
     <string name="collect.form_geopoint_meta_longitude">Kuita ndambo kapo mita imue: %1$s</string>
     <string name="collect.form_geopoint_meta_altitude">Kuremba kapo mita imue: %1$s m</string>
     <string name="collect.form_geopoint_meta_accuracy">Paunobhatika swostret mita imue: %1$s m</string>
-    <string name="collect.form_attachment_meta_file.name">Zina lo chikwama: %s</string>
     <string name="collect.form_meta_file.size">kukula ko chikwama: %s</string>
     <string name="collect.form_toast_fail.load.attachment">Paneswaitika paku tola iswi. Ndapota mbindaswe.</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">Baya pamueni no pamueni ko musseswa mutatu kuti uone paswiri.</string>
@@ -200,15 +191,10 @@
     <string name="collect_toast_fail.connection.too.weak">Kubhathana kako no mudjeke kakaremba kuti kungatumira mashoko. Ndapota mbindaswe.</string>
     <string name="gallery_toast_file.encrypted">Chikwama chagwarirwa.</string>
     <string name="settings.docu_toast_disconnect.servers.delete">Ndau ndjesse no mudjeke swalaswa.</string>
-    <string name="collect.help_expl_not.connected.to.server">Kuti mugamuchire mafomu uye mutumire data, munofanira kutanga mabatanidza kumasevha. Bvunzai sangano renyu ruzivo rwesevha uye mugadzire sevha.</string>
-    <string name="collect.help_expl_odk">Kana ukadha kuvhuka ndau djako <a href="https://hzontal.org/contact/">spwake </a> kana shandhissa <a href="https://opendatakit.org/help/help-for-hire/"> mbhassa resse rinomaererano no mashoko lakavurwa (ODK).</a></string>
-    <string name="collect.help_expl_no.internet">Kana ussina kubhathana no mudjeke ho intaneti. Unokwanissa kulamba we nhola ndau djako djo mashoko ukazotumira mbaibai paunonga wa batana no mudjeke.</string>
     <string name="collect_toast_fail.data.too.large">Ndau djo mashoko agingatumirwi kokuti swiwaketa swakakurississa. Ndapoda keta swikwama swindako.</string>
     <string name="collect.end_heading_submitting">Makombedjero.</string>
     <string name="collect.end_exit_dialog.expl">Ukabhudha swino kutumira kunovarwa assi unokwanissa swe kuthumira swikwama mbaimbai.</string>
-    <string name="collect.end_subheading.expl_unchecked.items">Swichiro swaketwa swinozovigwa kuti switumirwe mbaimbai.</string>
     <string name="collect_toast_form.saved.for.later.submission">Ndau ndjivigwa kuti djizotumirwa mbaimbai.</string>
-    <string name="collect.blank_action_unpin">Kuvhissa pa ndenga</string>
     <string name="collect.blank_action_pin">Kukomera pa ndenga</string>
     <string name="verification.prompt_dialog.expl">Kuonessessa kakavhura asi GPS inikombindja ndau iuri ya kavarwa. Vula GPS kuti utole ndau hauri.</string>
     <string name="verification.prompt_action_ignore">Kussiaswakandalo.</string>
@@ -266,8 +252,6 @@
     <string name="action_upload">Kuthwala</string>
     <string name="collect.blank_action.desc_more.options">Swimueni swikaketwa</string>
     <string name="action_next">Pambheri</string>
-    <string name="meter">%f m</string>
-    <string name="meter_per_second">%f m/s</string>
     <string name="tella">Tella</string>
     <string name="intro_document_protect">Swinhole no ku swagarire</string>
     <string name="onboard_setup_lock">Unganda kuvhula sei Tella hako?</string>
@@ -287,7 +271,6 @@
     <string name="settings.servers.title_server.settings">Mudjeke.</string>
     <string name="settings.servers.add_server.expl">Kubhathana no mudjeke kuti u tole no ku tumira mashoko kuno bato lako.</string>
     <string name="settings.servers_auto.upload_action">Kuthola mashoko chiriporipocho pa mudjeke.</string>
-    <string name="settings.servers_auto.upload_action.expl">Thuala swikwama swako kendessa pa mudjeke ho chipanguidjiro pa swino nonga djatorwa (mupikija bassikopo no mazwi kana) kutumira la Tella.</string>
     <string name="settings.servers_auto.delete_action.expl">Kana ha ka vurika Tella inozo lassa chiriporipocho swikwama swa thuarwa ka kuthola mashoko kukapera.</string>
     <string name="settings.servers_auto.upload.server.selection">Mudjeke ho kuthola mashoko chiriporipocho.</string>
     <string name="settings.servers_add.server.forms">Ndau djo kunhola mashoko.</string>
@@ -323,17 +306,10 @@
     <string name="settings.servers_remove.camouflage.method">Kuvhissa kuvhiga.</string>
     <string name="settings.servers_hide_tella_title">Kuvhiga Tella.</string>
     <string name="settings.servers_hide_tella_desc">Keta mandire unodha kuvhiga Tella hako.</string>
-    <string name="settings.servers_setup_camouflage_title">Kuseta kuvhiga.</string>
-    <string name="settings.servers_setup_camouflage_description">Kuno kuvhigwa kuvhiri. Kokutanga kunokassika assi a kuthembessi, kochipiri kunonoka assi kunothembessa.</string>
-    <string name="settings.servers_setup_change_camouflage_title">Kuchinja zina lo albamu.</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">Tella inozovia pa scrim no zina rimueni lo albamu yo pa foni.</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">Swivige serre ko albamu inoshanda swo streti.</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">Swinotembessa kuvhiga Tella pa albamu yo foni inoshanda.</string>
     <string name="settings.servers_setup_change_name_icon_title">Kuchinja albamu.</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b>aithembeke manigi</b>Tella inozovia pa scrimu Pa nowanika albamu wakassiana keta ispwa kuti uvure Tella.</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">Swivigue surre ko chokutaka maconta.</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b>Ngueni inothembeka </b>viga Tella surre ko chokutaka maconta chirikushanda swochokwandi. Issa cod hako pa chokutaka maconta kuti o vure Tella.</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">Kuvhiguika ko chokutaka maconta kunoitika kana ewe ukachandisa kuvula ngo cod<font color="#D6933B"><b>. Chinja kuvala apa</b></font></string>
     <string name="settings.sec_change_lock_type_warning">Kuvhissa mavharire kuvhiga kunozo varika</string>
     <string name="action_continue">Kuenda mberi</string>
     <string name="settings.camo_icamera">Camera yo mudjeke</string>
@@ -351,7 +327,6 @@
     <string name="settings.camo_time">Nguva</string>
     <string name="settings.camo_stopwatch">Chokuverengera</string>
     <string name="fragment_mic">Microfoni</string>
-    <string name="mic_recording">Kuthepa</string>
     <string name="mic_rename_recording">Chinja zita zina swathepwa</string>
     <string name="recorder_toast_recording.saved">Mazwi a thepwa a vigwa pa swikwama pa Tella</string>
     <string name="onboard.intro_title">Wavia swakanaka pa Tella</string>
@@ -376,13 +351,11 @@
     <string name="onboard.default_btn_title_hide_tella">Kulamba heoneka tella’s.</string>
     <string name="onboard.default_btn_subtitle_hide_tella">Tella inolomba yeoneka pa scrim yokutanga.</string>
     <string name="onboard.title_advanced_complete">Chiemo chaunodha chopamberimberi!</string>
-    <string name="onboard.expl_advanced_complete">Unokwanissa kuchinja swaunonda pa seti.</string>
     <string name="onboard.title_connected_server">Kubhathana no mudjeke pa mueya.</string>
     <string name="onboard.expl_connected_server">Watatana no mudjeke swakanaka Tella pa mueye unokwanissa kutumira mashoko hako.</string>
     <string name="onboard.expl_hide_tella_set">Kuvhiguika kaitika unokwanissa kuchinja nguva imueni noimueni pa seti.</string>
     <string name="onboard.hide_behind_calculator_not_possible">Kuvhiguika ka chokutaka maconta kunoitika kana vaswandissa cod hako.</string>
     <string name="onboard.calculator_button">Keta chokutaka maconta.</string>
-    <string name="onboard.calculator_expl">Tella ichavanzwa kuseri kweapp yeKarukuleita inoshanda. Vhura Tella nekupinda PIN yako pakarukuleita woisa = mushure.</string>
     <string name="settings.general_recent_files_switch_title">Swikhama swispwa.</string>
     <string name="settings.general_recent_files_switch_expl">Kombidja gwandja pa swikwama swispwa pa Tella yo kutanga.</string>
     <string name="settings.general_favorite_forms_switch_title">Mafomu anodiwa</string>
@@ -391,36 +364,13 @@
     <string name="settings.sec_confirm_camouflage_desc">Kuti uvhula Tella swaga %s pa foni hako.</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">Kuti umbeule swe pa Tella swanga chokutaka maconta vulo Tella hako pakunkanda cod hako \"=\".</string>
     <string name="settings.sec_confirm_exit_tella">Kubhudha pa Tella.</string>
-    <string name="Vault_Move_AppBar">kuvhissa \"%s\"</string>
     <string name="Vault_CreateFolder_SheetAction">Kuvhaka</string>
-    <string name="ServerSettings_ServerName_ToolTip">Ipa sevha yako zita kuti uizive kana ukawedzera masevha akawanda gare gare. Rinogona kunge riri zita resangano, zita reprojekti, zvichingodaro.</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="one">file imported</item>
         <item quantity="other">files imported</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">Kuvhissa no kuvhiguississa</string>
-    <string name="Rec_Exit_SheetTitle">Kuvhiga swatepwa/rekhodingi?</string>
-    <string name="Rec_Exit_SheetText">Rekhodingi yako hauna kurerwa. Unodha kurerera usati wabhudha here?</string>
-    <string name="Vault_AudioRecordings_AppBar">Kurekodha kwemazwi.</string>
-    <string name="Vault_Encryting_SheetText">%d% Kupedjessa kassa</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">Kuela kuvhiguississa no kilassa chikwana</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">Ukaema swikwama swako swinolassua</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">KUVHIGUISSASWE</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">Kulassa swikwama</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">Kutchinja mavhurire no kuvhissa kuviga muvhudjo?</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">Kuvanda kwako kweKarukuleita kwazvino kunongowirirana nekukiya nePIN chete. Kana ukachinja maitiro ako ekukiya, Tella haichazovandika uye ichaonekwa pachidzitiro chemusha cherunhare rwako.</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">Kuvhissa kuvhiga.</string>
-    <string name="SettingsCamo_EnterLock_Password">Issa codhi hako kuti uchinje mavhiguire</string>
-    <string name="settings.gen_select_about">Maererano no kumbessua</string>
     <string name="settings.gen_select_language">Ndhimu</string>
-    <string name="home_action.desc_quick.exit">Kuphinda</string>
-    <string name="settings.camo_camera4">Camera lo vhissa pikija</string>
-    <string name="settings.camo_camera3">Camera lomberimberi</string>
-    <string name="settings.camo_camera2">Camera lo lomberimberi</string>
-    <string name="settings.camo_camera1">Camera lo mumesso</string>
-    <string name="settings.camo_weather3">Kuvha swino</string>
-    <string name="settings.camo_weather2">Kuvha swino</string>
-    <string name="settings.camo_weather1">Nguvha</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">Panotorwa mashoko pa Tella Web</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Panovhigwa mashoko nokumagwarira</string>
     <string name="collect.outbox_tab.title">Kubhudha</string>
@@ -431,7 +381,6 @@
     <string name="Uwazi_Action_FillEntity">Kuvhaka zina</string>
     <string name="Uwazi_Action_RemoveTemplate">Kulassa mufananidjo</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">Unochokwadhi kuti unodha kuvissa mufananidjo igi?</string>
-    <string name="UWAZI_Language_Header_Title">Ndimu yo pane vigwa mashoko</string>
     <string name="Uwazi_Language_Screen_Description">Swiketwa swi swe panevigwa mashoko swiripo ngo ndimu djakawanda. Keta ndimu yo unodha kushandissa</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">Kombidja gwandja lo mufananidjo jako ja unodissisa pa Tella yo kuthanga.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">Mufananidjo nji nondissiswa</string>
@@ -441,10 +390,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">Uno chipanguidjiro cha sala</string>
     <string name="Uwazi_Action_Save_Draft">Kuvhiga swassala</string>
     <string name="Uwazi_Subtitle_RemoveDraft">Unochokwadhi kuti unodha kuvissa swassala swi?</string>
-    <string name="Uwazi_Form_MediaHeader">Chikwama chaenguedjerwa</string>
     <string name="Uwazi_EntryInstance_SavedInfo">Chipanguindjiro chavigwa inga swassala</string>
     <string name="Uwazi_Action_EditDraft">Kunhoressa swassala</string>
-    <string name="Uwazi_Action_RemoveDraft">Kuvhissa swasala</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">Chigwagwa</string>
     <string name="Uwazi_Action_ViewEntity">Kukombidja chipanguidjiro</string>
     <string name="Uwazi_Action_DeleteEntity">Kulassa chipanguindjiro</string>
@@ -465,7 +412,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">Kuvhiga swikama</string>
     <string name="Uwazi_MiltiFileWidget_Help">Keta swikwama swaunodha</string>
     <string name="Uwazi_WidgetMedia_Select_Text">Kuketa chikwama cho mazui</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">Kuketa mupikija</string>
     <string name="Uwazi_WidgetMedia_Description_Text">Kuendjera chikwama cho bassikopo no mazuwi</string>
     <string name="Uwazi_WidgetImage_Select_Text">Kuenguedjera chikwama jo mupikija</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">Kuenguedjera mashoko ho ndimu</string>
@@ -473,7 +419,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">Kuthola mupikidja ngo camera</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">Keta swikwama pa Tella</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">Keta foni hako</string>
-    <string name="Uwazi_Widget_Sheet_Description">Keta mandire aunodha kuenguedjera swikwama</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">Ndau ihi inokohomedjeswa</string>
     <string name="Uwazi_Server_Title">Mudjeke</string>
     <string name="Uwazi_Template_Title">Mufananidjo</string>
@@ -485,12 +430,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">Keta mashoko ho Pdf</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">Mapepa akutanga</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">Enguedjera swikama swaunodha</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">Keta mandire aunodha kuenguedjera swikwama</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">Swikwama swokumbessa</string>
     <string name="Uwazi_Drafts_Header_Text">Iswi ndiswo swissito kutumirwa. Keta mamueni no mamueni kuti ulambe weswichanda</string>
     <string name="Uwazi_Outbox_Header_Text">Iswi indiswo swa naka kuti utumire kana kuti swambopera</string>
     <string name="Uwazi_Submitted_Header_Text">Iswi ndiswo swa watumira</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">Keta mandire aunodha kuenguedjera swikwama</string>
     <string-array name="Uwazi_Language_Array">
         <item>Chi ngesi</item>
         <item>Chi arabe</item>
@@ -570,64 +513,15 @@
     <string name="settings.serv_add.server.selection_dialog.description">Kana usina chokwadi, ndapota bvunza sangano renyu.</string>
     <string name="Timeout_Warning_Title">Chizivisso/Nyevero</string>
     <string name="Timeout_Warning_Description">Kuti uite ichi chiito, Tella ichagara yakavhurika kwemaminitsi matatu.</string>
-    <string name="onboard_setup_text">Munodha kumisa Tella sei?</string>
-    <string name="onboard_full_setup">Kuseta kapera</string>
-    <string name="onboard_quick_setup">Seti hokukassika</string>
-    <string name="onboard_setup_explore_custom">Ongorora ugadzirise zvizere app yacho.</string>
-    <string name="onboard_setup_start">Misa khiya wotanga ipapo ipapo</string>
-    <string name="onboard_setup_customization">Pane kodi/chikwama chinomaererano naheye?</string>
     <string name="settings.camo_clock">Wachi</string>
     <string name="onboard.intro_organization_code">Ndina kodhi kubvha kusangano rangu</string>
-    <string name="onboard.customization_title">Maitiro ekugadzirisa</string>
-    <string name="onboard.customization_subtitle">Pinda kodhi yako yekugadzirisa.</string>
-    <string name="onboard.customization_expl">Sangano renyu rinogona kukupa kodhi yekuti umise Tella zvichienderana nezvirongwa zvaro.</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">Pakava nechikanganiso pakutsvaga mashoko ekusimbisa faira. Ndapota edzai zvakare!</string>
-    <string name="upload_toast.fail.finding.file.to.upload">Pakava nechikanganiso pakutsvaga faira rekukwidziridza. Ndapota edzai zvakare.</string>
-    <string name="gallery_app.bar">Albamu</string>
-    <string name="home_gallery.button">Albamu</string>
-    <string name="onboarding_action_create.pattern">Kuvhaka gwanja lo kuvhula scrim foni</string>
-    <string name="permission_dialog.expl_mic">Kuti utole mazwi, Tella inodha ruvumo rwako kuti ibatane no mucrofoni.</string>
-    <string name="home_action.expl_camera">Keta pamueni no pamueni kuti uvhure camera</string>
-    <string name="gallery_toast_file.imported.from.device">Chikwama chaketwa albamu</string>
     <string name="permission_dialog.expl_camera.mic">Kuti utole swikwama swo mupikija, bassikopo ka maizwi enda pa Tella uende pa camerano no mucrofoni</string>
-    <string name="permission_dialog.expl_camera">Kuvhissa mupikija, bassikopo no mazwi, Tella inodha kubhathana no camerano mucrofoni.</string>
-    <string name="gallery_subheading_show">Chirogwa</string>
-    <string name="gallery_list.item_show.all.files">Swesse</string>
-    <string name="gallery_list.items_show.only.photos">Mupikija</string>
-    <string name="gallery_list.items_show.only.videos">Bassikopo.</string>
-    <string name="gallery_list.items_show.only.audio">Kurekodha kwemazwi.</string>
-    <string name="onboard.camo_heading">Kuvhiga</string>
-    <string name="settings.camo_calculator1">Kota njakachipa</string>
-    <string name="settings.docu_dialog.action_hide">Kuvhiga</string>
-    <string name="settings.docu_auto.upload.server.selection_select">Mudjeke</string>
-    <string name="upload_dialog.title_select.server">Kuketa mudjeke</string>
-    <string name="settings.docu_connect.to.servers_enable_action">Kubhatana no mudjeke.</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">Kwarira kubhatana kako no mudjeke kuti utumire mashoko.</string>
-    <string name="settings.docu_disable.servers_dialog.title">Kussiana no mudjeke</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">Unodha kulassa swachosse kubhathana ko mudjeke kana kuvhiga mbhassi mividjo uho? kuvhiga kunocia mashoko aripo pa mueia kuetera kuti uzo tumira swe mashoko swakachipa.</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">Ukavhissa mudjeke uhu swikwama swako aswizo twarwi</string>
-    <string name="settings.docu_auto.upload_action">Kutola chiriporipo</string>
-    <string name="settings.docu_auto.delete_action.expl">Tella inozolassa chiriporipocho swikwama pa foni yako pa chinotwarwa pa mudjeke</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">Aungaiti kuti utole swikama swimueni ma mudjeke uhu</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="one">One file</item>
         <item quantity="other">%d files</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">%d/%dNdau jo pa mueya jirikudwarwa</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="one">%d file uploaded</item>
-        <item quantity="other">%d files uploaded</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="one">%d minute left</item>
-        <item quantity="other">%d minutes left</item>
-    </plurals>
     <string name="settings.select_customization">Maitiro ekugadzirisa</string>
-    <string name="Uwazi_Send_Header_Title">Kupera kaswo</string>
-    <string name="Uwazi_Send_Entity_Title">Kupera kaswo</string>
     <string name="action_yes_in">YES, I’M IN!</string>
-    <string name="clean_insights.signed_for_days">You have signed up to share your data.</string>
-    <string name="Javarosa_Upgrade_Warning_Description">Ta vhissa swimueni pa Tella tinondJikana tola nokuvhiga ndau njimueni</string>
     <string name="Javarosa_Upgrade_Toast">Emera tiri kunacidjira ndau jo kunhola</string>
     <string name="Settings_Reports_Choose_Credentials">Unalo zina riunochandhissa no pass?</string>
     <string name="Server_Connect_Icon">Mufananidjo ho mudjeke</string>
@@ -641,8 +535,6 @@
     <string name="Setting_Reports_Share_Information_Description">Pedjessa swiri maererano no foni hako kugombidja ndau pa kuthumira mashoko hako, kuti mashoko ako aoneke swakanaka.</string>
     <string name="Setting_Reports_Background_Upload">Kutumira kuri kuitika seri kwechidzitiro</string>
     <string name="Setting_Reports_Background_Upload_Description">Lamba we twala mashoko apa wita mabhassa amueni ka ukabhudah pa Tella. KUZIVISSA: kana ya twarwa Tella unolamba wakadjima kuswikira mashoko ako esse ha twarwa.</string>
-    <string name="Setting_Reports_Settings_Completed">Seti hopamberimberi yanaka.</string>
-    <string name="Setting_Reports_Settings_Completed_Description">Unogona nguva dzese kushandura zvaunoda pamusoro pe mishumo mu zvirongwa zveTella.</string>
     <string name="Drafts_Reports_Empty_Message">Zvinyorwa zvako zvisati zvatumirwa parizvino azvina chinhu. Mishumo yamusa kutumira ichazoonekwa pano.</string>
     <string name="Outbox_Reports_Empty_Message">Bokissi lokubhudha arina chiro. Mashoko ako anaka kuti atumirwe anozowanika apa.</string>
     <string name="Submitted_Reports_Empty_Message">Auna mashoko atumua</string>
@@ -660,7 +552,6 @@
     <string name="File_Uploaded_on">Kuthala pa.</string>
     <string name="File_Uploaded">Kuthala.</string>
     <string name="Delete_Report_Confirmation">Unochokwadhi kuti unodha kuvhissa mashoko aya?</string>
-    <string name="Delete_Submitted_Report_Confirmation">Unochokwadhi kuti unodha kulassa mashoko aya atumirwa pauri?</string>
     <string name="View_Report">Swaoneka/Maonero</string>
     <string name="Delete_Report">Kulassa/Bvisa</string>
     <string name="Paused_Report">Kuema</string>
@@ -701,7 +592,6 @@
     <string name="action_open_bottom_sheet">Mbempha lo passi lakavurika.</string>
     <string name="action_add">Kuenguedjera.</string>
     <string name="action_go_next">Enda pa mberi.</string>
-    <string name="action_move">Kunukudja.</string>
     <string name="action_favorite">Swinondissiswa.</string>
     <string name="action_unfavorite">Swissingandissiswi.</string>
     <string name="action_select">Kuketa.</string>
@@ -741,15 +631,11 @@
     <string name="Settings_Ten_Attempts">Waeja kuno kwana 10</string>
     <string name="Settings_Twenty_Attempts">Waeja kuno kwana 20</string>
     <string name="Settings_Off">Kujimika</string>
-    <string name="Settings_On">Pane</string>
     <string name="Settings_Disabled">Swavarika</string>
-    <string name="Settings_remaining_attempts_before_deletion">Pa chidzitiro chekuvhura, ratidza nhamba yasara yemiedzo yekukundika kuvhura kusati zvinhu zvese zviri muTella zvabviswa​.</string>
     <string name="Settings_failed_unlock_message_template">Mashoko ako pa Tella anozo lassua kukandarika kumbinda %1$dkamue kakashata.</string>
     <string name="Settings_feature_not_available_camouflage">Chinhu chino achishandi ne kamufuraji ye kalkuleta. Shandura kamufuraji yako kuti ugone kushandisa chinhu chino.</string>
-    <string name="Auto_Upload_Report">Swikwama Swatorwa chiriporipocho sengue mashoko.</string>
     <string name="Auto_Upload_Media_Report">Mupikicha no bassikopo swawatola swa twarwa chiriporipocho sengue mashoko.</string>
     <string name="Auto_Upload_Recording_Report">Rekhodhingi yawakaita yakatumirwa yega se ripoti/mashoko.</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">Mafaira/mashoko awakatora waisa akakwidziridzwa semushumo uye abviswa otomatiki.</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">Mupikija no bassikopo swawatola swatorwa sengue mashoko noku lassua chiriporipocho</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">Rekhodingi yawakaita yakatumirwa se ripoti uye yabviswa yega.</string>
     <string name="Report_Available_in_Outbox">Mashoko ako ari pa bokissi lo kubhuda</string>
@@ -790,13 +676,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">Idji ndi muvunjo dji dhavhiwe.</string>
     <string name="background_activities">Mabassa arikuhamba chipassipassi.</string>
     <string name="current_background_activities">Aya ndiwo mabassa arikuhamba chipassipassi wari.</string>
-    <string name="file_encryption_in_progress">Thiri kuvhiguississa chikwana.</string>
     <string name="no_background_activity">Pari svino apana mbassa riri kuhamba pa chikamu cho chipiri.</string>
     <string name="encryption_in_progress">Thiri kuvhiguississa chikwana.</string>
     <string name="encryption_exit_prompt">Chiripo chikwama chirigwarirwa pa chikamu cho chipiri. Unodha kubhudha chilassike chikwama?</string>
     <string name="exit_discard_files">Bhudhai wolassa chikwama</string>
-    <string name="exit_and_discard_files">Bhudhai wolassa chikwama</string>
-    <string name="files_being_encrypted_message">Chiripo chikwama chirigwarirwa pa chikamu cho chipiri. Unodha kubhudha chilassike chikwama?</string>
     <string name="Home_BottomNav_Resources">Magwaro anobatsira</string>
     <string name="Resources_DownloadedTitle">Arikutorwa mashoko.</string>
     <string name="Resources_DownloadedEmptyMessage">Aphana cha watola. Taka pakazwi \"kutola \" Ngondivi ko passi kuti utongue.</string>
@@ -809,15 +692,12 @@
     <string name="Resources_DialogTitle_StopDownload">Hima kutola mashoko, budhai?</string>
     <string name="Resources_DialogMsg_StopDownload">Kuhamba kokunduala mashoko kunozolasuwa. Ungazovia mbaibai kuzo tola swe mashoko.</string>
     <string name="Resources_KeepDownloading">LAMBAI WEITORA MASHOKO</string>
-    <string name="Resources_Exit">BHUDHAI</string>
     <string name="Error_DownloadFailed">Pane saitika swissito kunaka pa kutola mashoko.</string>
     <string name="exit_and_discard_verification_info">Bhudhai, lassai mashoko haoniwha</string>
     <string name="recording_in_progress_exit_warning">Tella issiri kukopa mashoko homaererano no chimuchini chako pachinobatikira. Ukabudha chikwama chako a chizowaniki.</string>
     <string name="exit_and_discard_info">BHUDHAI, LASSAI MASHOKO</string>
     <string name="back">KUWHIIRIRA</string>
     <string name="encrypting">Kuvhiguississa.</string>
-    <string name="Sensitive_Chnage_Title">Kutchintcha pachipani chitswa.</string>
-    <string name="Sensitive_Chnage_Description">Shanduro inotevera yaTella (iyo inozobudiswa pa 15 Julho 2024) inozobatanidza magadzirirwo makuru etekinoroji. Shanduko idzi dzinounza ngozi diki yokuti mafaira amweni angarasika pakukwidziridza ku shanduro itsva. Kudari munochengeta mafaira anokosha muTella, tinokurairai kuti muakope ku ndau yakachengeteka kunze kweTella musati mekwidziridza. Dzvanya ‘Jijira zhinji’ pazasi kuti uwane mamwe mashoko pamusoro pe shanduko dziri kuuya uye ndhungamiro yekuti ungatumira sei mafaira ese kubva kuTella.</string>
     <string name="Learn_More">Ziva swimueni/Jijira zhinji</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="one">%1$d entity selected</item>
@@ -830,7 +710,6 @@
     <string name="Analytics_contribute_more_info2">Tivhakajire pa pegi.</string>
     <string name="Analytics_contribute_title">Ungadha kubhessa?</string>
     <string name="Analytics_contribute_description">Unokwanissa kussanda kupinda panguwa hesse ngokuceta.</string>
-    <string name="Analytics_contribute_info_link">Kuwana mamwe mashoko ngo pamusoro pe maitiro atinoshandisa pakutora mashoko, enda kuno pheji rino.</string>
     <string name="Analytics_how_works_title">Inoshandissa kudini.</string>
     <string name="Analytics_how_works_description">Tinoshandissa Divviup, sistimo yokuona ino remekeja swauri. Tinotola mashoko anotoreka paringaswesse. Mashoko esse akafishikana azombatanijwi naewe.</string>
     <string name="Analytics_questions_title">Muvundjo uri dairet.</string>
@@ -884,8 +763,6 @@
     <string name="NextCloud">Kore rimueni.</string>
     <string name="NextCloud_Create_New_Folder">Ku vhaka mukhama muswa</string>
     <string name="NextCloud_Create_New_Folder_Description">Mashoko hako anozotumirwa pa mukhama muswa pa Nextcloud. Keta zina lo kudhainja ndilona.</string>
-    <string name="NextCloud_Folder_Name">Zina lo mukhama.</string>
-    <string name="Error_Connecting_To_Server_Msg">Pane svaitika pakupinda pa mujeke. Ndapota phinda ko chipiri.</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -913,9 +790,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">Endai pa Nextcloud</string>
     <string name="google_drive_create_folder_description">Mashoko hako anozotumirwa pa cont yako pa Google Drive. Keta zina launodha kichipa chikwama echi.</string>
     <string name="folder_name">Zina lo mukhama.</string>
@@ -929,7 +803,6 @@
     <string name="Collect_MediaWidget_Attach_File">Kuisa gwaro mapwepo</string>
     <string name="form_successfully_submitted">%1$s successfully submitted</string>
     <string name="error_file_not_found">The file you are trying to import is no longer available. Please try again.</string>
-    <string name="select_file_picker">Select a file manager</string>
     <string name="gallery_toast_fail_import_no_file_manager">No file manager app found. Please install a file manager app (like Google Files, Fossify File Manager, or any other file manager) to import files.</string>
     <string name="onboard_lock_warning_title">Don\'t lose your files</string>
     <string name="onboard_lock_warning_message">Your lock is the only way to access your Tella files.</string>
@@ -944,8 +817,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">Delete entity?</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">Unochokwandi kuti unodha kulassa ndau igi pa foni hako? ona kuti djikatumwa djinossala pa mudjeke ho bato lako.</string>
     <string name="Uwazi_Entity_Deleted_Toast">\"%1$s\" has been deleted.</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">Create a new Google Drive folder</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella no longer supports shared drives. To continue submitting reports to Google Drive, please create a new personal folder.</string>
     <string name="google_drive_reconnect_sheet_title">Reconnect Google Drive</string>
     <string name="google_drive_reconnect_sheet_message">This folder is no longer accessible. To continue submitting reports, please create a new folder or reconnect your account.</string>
     <string name="onboard.nearby_sharing_expl">Share files with devices near you, without an Internet connection.</string>
@@ -957,21 +828,16 @@
     <string name="connect_manually">Connect manually</string>
     <string name="show_device_information">Show your device information</string>
     <string name="device_connection_instructions">The sender needs to input the following to connect to your device.</string>
-    <string name="connect_code">Connect code</string>
     <string name="pin">Codi</string>
     <string name="port">Port</string>
     <string name="verification">Verification</string>
-    <string name="verify_sequence_match">Make sure that this sequence matches what is shown on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_sender">To ensure that the connection is safe, make sure that the sequence of numbers above matches what is shown on the recipient’s device.</string>
     <string name="nearbySharing_verifyConnection_recipient">To ensure the connection is safe, make sure the sequence of characters above matches the sequence on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_warning">If the sequences do not match, the connection may not be secure and should be discarded.</string>
     <string name="confirm_and_connect">Confirm and connect</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">Get connected</string>
-    <string name="wifi_connection_instruction">Make sure both devices are connected to the same Wi-Fi network</string>
     <string name="tips_to_connect_title">Nearby Sharing help</string>
-    <string name="tips_to_connect_body">1. The Wi-Fi network does not need to be connected to the internet. 2. You can create your own Wi-Fi network using your phone’s hotspot feature. 3. Disable any VPN connections.</string>
-    <string name="current_wifi_network">Current Wifi network</string>
     <string name="same_wifi_text">Yes, we are on the same Wi-Fi network</string>
     <string name="NearBySharing">Nearby Sharing</string>
     <string name="share_files_description">Share files with nearby devices without needing an Internet connection.</string>
@@ -982,8 +848,6 @@
     <string name="how_it_works">Nearby Sharing</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">Enter the recipient’s device information to find it on the network</string>
-    <string name="make_sure_sequence_matches">Make sure that this sequence matches what is shown on the sender’s device.</string>
-    <string name="make_sure_sequence_matches_recipient">Make sure that this sequence matches what is shown on the recipient’s device.</string>
     <string name="discard_and_start_over">Discard and start over</string>
     <string name="waiting_for_the_sender_to_share_files">Waiting for the sender to share files</string>
     <string name="prepare_upload_message">The sender is trying to send you %1$d files</string>
@@ -994,13 +858,10 @@
     <string name="your_progress_will_be_lost">Your progress will be lost.</string>
     <string name="ip_address">IP address</string>
     <string name="sender_files_rejected">Sender\'s files rejected.</string>
-    <string name="the_receiver_accepted_the_files_transfer">"The receiver accepted the files transfer "</string>
     <string name="recipient_rejected_the_files">Recipient rejected the files.</string>
     <string name="receiving_and_encrypting_files">Receiving and encrypting files</string>
     <string name="sending_files">Sending files</string>
     <string name="send_files_title">Send files</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">Location permission is required to get WiFi SSID.</string>
-    <string name="failed_to_open_location_settings">Failed to open location settings.</string>
     <string name="try_again">Kuitaswe ko chipiri</string>
     <string name="stop_sharing_files">Stop sharing files?</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">Nearby Sharing will be stopped. The recipient will not have access to files that were not fully transferred.</string>
@@ -1046,15 +907,10 @@
     <string name="prepare_upload_question">Would you like to accept them?</string>
     <string name="peer_to_peer_missing_file_hash">Some files are missing a checksum and can\'t be sent. Try again later or re-add the files.</string>
     <string name="nearby_sharing_sender_transfer_content_too_large">Transfer is too large. Remove some files or shrink file sizes and try again.</string>
-    <string name="peer_to_peer_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
-    <string name="peer_to_peer_invalid_pin">Invalid PIN.</string>
     <string name="peer_to_peer_invalid_request_format">Invalid request format.</string>
     <string name="peer_to_peer_active_session_exists">A session is already active on the other device. Try again later.</string>
     <string name="peer_to_peer_server_error_try_later">Server error. Try again later.</string>
     <string name="peer_to_peer_receiver_rejected_registration">The recipient rejected the connection.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Could not start the transfer. Check your files and try again.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Another transfer may be active. Try again later.</string>
-    <string name="peer_to_peer_upload_interrupted">The transfer could not be completed. Try again later.</string>
     <string name="transfer_interrupted_title">Transfer interrupted</string>
     <string name="no_file_selected">No file selected</string>
     <string name="nearby_sharing_connection_successful">Success! Connected to device</string>
@@ -1074,19 +930,13 @@
     <string name="collect_form_geopoint_first_load_message">Please wait until the map finishes loading before selecting a location.</string>
     <string name="verification.prompt_dialog.media.file.expl">In verification mode, GPS is required to record geolocation information. Turn on GPS so Tella can record the geolocation of your media file.</string>
     <string name="collect.form_geopoint_enable_gps_dialog.expl">Enable GPS to get your location on the map.</string>
-    <string name="camera_shutter_dnd_dialog_expl">To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” mode for the Tella app.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">For added security, you can silence the shutter sound on Tella’s camera. To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” for the Tella app.</string>
-    <string name="camera_shutter_dnd_enable_action">Enable</string>
-    <string name="camera_shutter_dnd_disable_action">Kuemessa</string>
     <string name="Show_Project_Url_Sheet_Title">Show project URL in settings?</string>
     <string name="Show_Project_Url_Sheet_Description">For increased security, you can hide the project URL in the Tella settings.</string>
     <string name="Show_Project_Url_Sheet_Hide_Url">Hide URL</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Show URL</string>
-    <string name="action_go_to_settings">go to settings</string>
     <string name="Show_Project_Url_Sheet_Description_Warning">WARNING: This setting is permanent. To change it, you will have to delete this Connection and start over.</string>
     <string name="qr_code_sender_show_instruction">Step 1: Show this QR code for the recipient to scan</string>
     <string name="qr_code_recipient_show_instruction">Step 2: Show this QR code for the sender to scan</string>
-    <string name="scan_recipient_qr_code">Scan recipient QR code</string>
     <string name="continue_to_step_2">Continue to step 2</string>
     <string name="qr_code_scan_sender_instruction">Step 1: Scan the sender’s QR code</string>
     <string name="connection_failed">Connection failed</string>
@@ -1170,4 +1020,36 @@
     <string name="verification_location_recorded_at">Location recorded at</string>
     <string name="verification_file_folder_help">Where the file is located in the Tella directory</string>
     <string name="verification_file_hash_help">A unique number generated from the content of the file</string>
+    <string name="collect.form_action_change.language">Change language</string>
+    <string name="collect.form_dialog.expl_change.language">Please select the language you’d like to use for viewing and submitting this form.</string>
+    <string name="camera_flash_title">Flash</string>
+    <string name="camera_grid_title">Grid</string>
+    <string name="camera_aspect_ratio_title">Aspect</string>
+    <string name="camera_aspect_ratio_settings">Choose photo aspect ratio</string>
+    <string name="camera_aspect_ratio_selected">Photo aspect ratio %1$s selected</string>
+    <string name="camera_aspect_ratio_full">Full</string>
+    <string name="camera_flash_off">Off</string>
+    <string name="camera_flash_on">On</string>
+    <string name="camera_flash_auto">Auto</string>
+    <string name="camera_more_options">More camera options</string>
+    <string name="camera_flash_settings">Choose flash mode</string>
+    <string name="camera_back_to_more_options">Back to camera options</string>
+    <string name="camera_dismiss_options">Close camera options</string>
+    <string name="camera_flash_off_description">Flash off</string>
+    <string name="camera_flash_on_description">Flash on</string>
+    <string name="camera_flash_auto_description">Automatic flash</string>
+    <string name="camera_grid_on_feedback">GRID ON</string>
+    <string name="camera_grid_off_feedback">GRID OFF</string>
+    <string name="camera_flash_off_feedback">FLASH OFF</string>
+    <string name="camera_flash_on_feedback">FLASH ON</string>
+    <string name="camera_flash_auto_feedback">FLASH AUTO</string>
+    <string name="camera_error_unavailable">Unable to start the camera. Try opening it again.</string>
+    <string name="camera_error_capture">Unable to take the photo. Please try again.</string>
+    <string name="camera_error_recording">Unable to save the recording. Please try again.</string>
+    <string name="camera_error_control">Unable to apply this camera setting. Please try again.</string>
+    <string name="camera_stop_recording">Stop recording</string>
+    <string name="camera_recording">Recording</string>
+    <string name="camera_starting_recording">Starting recording</string>
+    <string name="camera_stopping_recording">Saving recording</string>
+    <string name="camera_take_photo_while_recording">Take photo while recording</string>
 </resources>

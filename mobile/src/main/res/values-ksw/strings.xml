@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">ဟံးန့ၢ်ပာ်ဃာ်</string>
     <string name="settings_text_empty.field">တၢ်လီၢ်တတီၤအံၤတၢ်ပာ် အိၣ်ကလီအီၤတသ့ဘၣ်န့ၣ်လီၤ.</string>
     <string name="home_toast_back.exit">စံၣ်လီၤဖဲ \"Back\" လံာ်ဖျၢၣ်အလိၤအသီတဘျီ လၢတၢ်ဟးထီၣ်ဖဲအဲး(ပ်)ပူၤအဂီၢ်န့ၣ်တက့ၢ်</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲဖဲ တၢ်အိးထီၣ်ကွၢ်ဝဲ အ့ထၢၣ်နဲးသန့အမံၤစရီအကတီၢ်န့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်ကဒီးအသီတဘျီ</string>
     <string name="settings.docu_toast_fail.create.server">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲဖဲ တၢ်တ့ထီၣ်ဝဲဒၣ် အ့ထၢၣ်နဲးသန့အတၢ်ဆီလီၤပာ်လီၤအံၤ အကတီၢ်န့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်ကဒီးအသီတဘျီ</string>
     <string name="settings.docu_toast_fail.update.server">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲ ဖဲတၢ်မၤသီထီၣ်ဝဲဒၣ် အ့ထၢၣ်နဲးသန့အတၢ်ဆီလီၤပာ်လီၤအံၤအကတီၢ်န့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်ကဒီးအသီတဘျီ</string>
     <string name="settings.docu_toast_fail.delete.server">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲဖဲ တၢ်ထုးသံကွံာ်ဝဲဒၣ် အ့ထၢၣ်နဲးသန့အတၢ်ဆီလီၤပာ်လီၤအံၤအကတီၢ်န့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်ကဒီးအသီတဘျီ</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">အ့ထၢၣ်နဲးသန့အကျိၤ အ URL</string>
     <string name="collect.sent_tab.title">ဆှၢထီၣ်ဝံၤလံ</string>
     <string name="home_expl_cancel.quick.delete">စံၣ်လီၤဖဲတၢ်လီၢ်တတီၤတီၤအလိၤ လၢတၢ်ဆိကတီၢ်ကွံာ်တၢ်အဂီၢ်</string>
-    <string name="recorder_app.bar">စဲးဖီၣ်တၢ်ကလုၢ်</string>
     <string name="settings.docu_field_username">ပှၤစူးကါတၢ်အမံၤ</string>
     <string name="collect.draft_meta_date.updated">တၢ်မၤဂ့ၤထီၣ်တၢ်: %1$s</string>
     <string name="settings.about_app.version">အကတြူၢ်</string>
@@ -73,25 +71,20 @@
     <string name="action_share">ဟ့ၣ်နီၤလီၤ</string>
     <string name="collect_toast_fail.submission.unauthorized">တၢ်တပျဲဟ့ၣ်နၤအခွဲးလၢနကဆှၢထီၣ်ဝဲဒၣ်လံာ်ကွီၣ်ဒိအံၤဘၣ်န့ၣ်လီၤ. နမ့ၢ်ဆိကမိၣ်လၢတၢ်အံၤမ့ၢ်အကမၣ်န့ၣ်ဒီး, ဝံသးစူၤဆဲးကျိးနတၢ်ကရၢကရိတက့ၢ်</string>
     <string name="gallery_toast_fail.importing.file">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲ ဖဲတၢ်ဆှၢနုာ်လီၤဝဲဒၣ်လံာ်တြံ၁်အခါန့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်ကဒီးအသီတဘျီ</string>
-    <string name="collect.end_heading">လံာ်ကွီၣ်ဒိအကတၢၢ်</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">နတဘျးစဲဝဲဒီးအ့ထၢၣ်နဲးဘၣ်. မၤကွၢ်ကဒီးအသီတဘျီဖဲလၢအဘျးစဲသးဒီးအ့ထၢၣ်နဲးအခါန့ၣ်တက့ၢ်</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">လံာ်ကွီၣ်ဒိအက့ၢ်အဂီၤတနီၤ (မ့တမ့ၢ်) လံာ်ကွီၣ်ဒိတဖၣ် အတဘၣ်တၢ်ဆှၢထီၣ်အီၤခဲလၢာ်ဒံးဘၣ်န့ၣ်လီၤ. နလီၤတံၢ်လၢနကစူးကွံာ်တၢၤကွံာ်အီၤဧါ?</string>
     <string name="action_discard">တၢ်စူးကွံာ်တၢၤကွံာ်</string>
     <string name="collect.end_action_submit">ဆှၢထီၣ်</string>
     <string name="gallery_toast_fail.exporting.to.device">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲ ဖဲတၢ်ဆှၢထီၣ်ဝဲဒၣ်လံာ်တြံာ်တဖၣ်အခါန့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်ကဒီးအသီတဘျီတက့ၢ်.</string>
-    <string name="permission_dialog.expl_device.storage">လၢတၢ်ကဆှၢထီၣ်ဝဲဒၣ်လံာ်တြံ၁်တဖၣ်ကန့ၢ်ဝဲအဂီၢ်, Tella လိၣ်ဘၣ်ဝဲဒၣ်တၢ်ဟ့ၣ်တၢ်ပျဲအခွဲးလၢ တၢ်ဲကကွဲးလီၤတၢ်ဖဲ စဲးဖီကဟၣ်ပီးလီအတၢ်ပာ်ကီၤဃာ်အလီၢ်အပူၤအံၤန့ၣ်လီၤ.</string>
     <string name="gallery_toast_fail.deleting.files">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲ ဖဲတၢ်ထုးသံဝဲဒၣ်လံာ်တြံ၁်တဖၣ်အခါန့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်ကဒီးအသီတဘျီတက့ၢ်.</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="one">%1$d file saved to the device</item>
         <item quantity="other">%1$d files saved to the device</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">ကထူးသံကွံ၁်လံ၁်တြံ၁်အံၤဧါ?</string>
-    <string name="gallery_delete.files_dialog.expl">လံာ်တြံာ်လၢနဃုထၢထီၣ်အီၤအံၤ အကဘၣ်တၢ်ထူးသံကွံာ်အီၣ်တစိၤသးလၢ နတၢ်ပာ်ကီၤတၢ်ဂီၤအတၢ်လီၢ်ပူၤအံၤန့ၣ်လီၤ.</string>
     <string name="gallery_save.to.device_dialog.title">ကပာ်ကီၤအီၤဆူစဲးဖီကဟၣ်ပီးလီအတၢ်ပ၁်တၢ်ဂီၤအလီၢ်အပူၤန့ၣ်ဧါ?</string>
     <string name="gallery_save.to.device_dialog.expl">တၢ်အံၤကပျဲဒုးနုာ်လီၤမၤန့ၢ်ဝဲ နလံာ်တြံာ်လၢ Tella အချၢတကပၤ, လၢအအိၣ်လၢနစဲးဖီကဟၣ်ပီးလီ အတၢ်ဂီၤအိၣ်အလီၢ်ဒီး အဲး(ပ်)အဂၤတဖၣ်အအိၣ်န့ၣ်လီၤ.</string>
     <string name="gallery_dialog.expl_encrypting">တၢ်ပာ်ခူသူၣ်ကွံာ်လံာ်တြံာ်တဖၣ်</string>
     <string name="gallery_save.to.device_dialog.progress.expl">တၢ်ဆီတလဲနီၣ်ဂံၢ်ခူသူၣ်ဆူလံာ်ဖျၢၣ်ခူသူၣ်</string>
-    <string name="gallery_toast_fail.import">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲ ဖဲတၢ်အိးထီၣ် တၢ်ပ၁်တၢ်ဂီၤအလီၢ် လၢတၢ်ကဆှၢနုာ်လီၤ လံာ်တြံာ်အဂီၢ်အခါန့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်ကဒီးအသီတဘျီ</string>
     <string name="gallery_toast_fail.saving.file">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲ ဖဲတၢ်ပာ်ကီၤဝဲဒၣ်လံာ်တြူာ်အခါန့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်ကဒီးအသီတဘျီ</string>
     <string name="collect_toast_fail.attaching.file.to.form">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲဖဲတၢ်ဘျးစဲလီၤဝဲလံာ်တြံ၁်အကတီၢ်န့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်အသီတဘျီ</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲဖဲတၢ်ထုးထီၣ်ဟံးန့ၢ်လံာ်ကွီၣ်ဒိအကတီၢ်န့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်အသီတဘျီ</string>
@@ -136,12 +129,10 @@
     <string name="collect.form_dialog.action_dont.add.group">တဘၣ်ထၢနုာ်အါထီၣ်တဂ့ၤ</string>
     <string name="collect.form_select.attachment_app.bar">ဃုထၢလံာ်တြံ၁်</string>
     <string name="collect.form_geopoint_app.bar">တၢ်အလီၢ်အကျဲ လၢတၢ်မၤနီၣ်ဃာ်အီၤ</string>
-    <string name="collect.form_geopoint_marker_content.desc">တၢ်အလီၢ်လၤ လၢတၢ်မၤနီၣ်ဃာ်အီၤ</string>
     <string name="collect.form_geopoint_meta_latitude">လးထံးခၠူး (Latitude)-%1$s</string>
     <string name="collect.form_geopoint_meta_longitude">လီကၠံၢ်ခၠူး (Longitude)-%1$s</string>
     <string name="collect.form_geopoint_meta_altitude">တၢ်အကစီၤထီၣ်ထီ- %1$s m</string>
     <string name="collect.form_geopoint_meta_accuracy">တၢ်လီၤတံၢ်လီၤဆဲး- %1$s m</string>
-    <string name="collect.form_attachment_meta_file.name">လံာ်တြံ၁်အမံၤ%s</string>
     <string name="collect.form_meta_file.size">လံ၁်တြံ၁်အဒိၣ်အလဲၢ်%s</string>
     <string name="collect.form_toast_fail.load.attachment">တၢ်ကမၣ်အိၣ်ထီၣ်ဝဲ ဖဲတၢ်ထုးထီၣ်ဟံးန့ၢ်လံာ်ဘျးစဲအကတီၢ်န့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်အသီတဘျီ</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">ထိးလီၤတပူၤလၢ်လၢ် တုၤအယံာ်ဝဲဒၣ် 3 စဲးကးဖိ လၢတၢ်ကမၤနီၣ်မၤဃါတၢ်လီၢ်တၢ်ကျဲအဂီၢ်န့ၣ်တက့ၢ်.</string>
@@ -200,15 +191,10 @@
     <string name="collect_toast_fail.connection.too.weak">နအ့ထၢၣ်နဲးအတၢ်ဘျးစဲအံၤ အဂံၢ်စၢ်ကဲၣ်ဆိးလၢ တၢ်ဆှၢဟးထီၣ်လံာ်ကွီၣ်ဒိအဂီၢ်န့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်ကဒီးအသီတဘျီ</string>
     <string name="gallery_toast_file.encrypted">တၢ်ဆီတလဲပာ်ခူသူၣ်ကွံာ်လံာ်တြံာ်အံၤလံ</string>
     <string name="settings.docu_toast_disconnect.servers.delete">လံာ်ကွီၣ်ဒိဒီး အ့ထၢၣ်နဲးပှာ်ယဲၤသန့အကျိၤတဖၣ် အဘၣ်တၢ်ထုးသံကွံာ်အီၤခဲလၢာ်လံ</string>
-    <string name="collect.help_expl_not.connected.to.server">လၢတၢ်ကဒိးန့ၢ်လံာ်ကွီၣ်ဒိအဂီၢ်ဒီးတၢ်ဆှၢထီၣ်တၢ်ဂ့ၢ်တၢ်ကျိၤအဂီၢ်, အဆိကတၢၢ်နကဘၣ်ဘျးစဲဒီး အ့ထၢၣ်နဲးသန့အကျိၤန့ၣ်လီၤ. သံကွၢ်နတၢ်ကရၢကရိဘၣ်ဃး အ့ထၢၣ်နဲးပှာ်ယဲၤသန့ အတၢ်ဂ့ၢ်အကျိၤဝံၤဒီး ကျဲၤလီၤပာ်လီၤဘၣ် အ့ထၢၣ်နဲးသန့န့ၣ်တက့ၢ်</string>
-    <string name="collect.help_expl_odk">နမ့ၢ်အဲၣ်ဒိးဒုးအိၣ်ထီၣ်နနီၢ်ကစၢ်အလံာ်ကွီၣ်ဒိန့ၣ်ဒီး, <a href="https://hzontal.org/contact/">ဆဲးကျိးဒီးပှၤ</a> မ့တမ့ၢ် စူးကါဘၣ် <a href="https://opendatakit.org/help/help-for-hire/">တၢ်မၤစၢၤအဂၤတမံၤလၢ်လၢ်လၢအဒိးသန့ၤထီၣ်သးလၢ Open Data Kit (ODK) </a></string>
-    <string name="collect.help_expl_no.internet">နဘျးစဲဒီးအ့ထၢၣ်နဲးမ့ၢ်တန့ၢ်ဘၣ်သန၁်က့, နထၢနုာ်ပှဲၤဝဲလံာ်ကွီၣ်ဒိသ့ဝဲဒၣ်ဒံးန့ၣ်လီၤ. တၢ်ကဆှၢထီၣ်တၢ်ဂ့ၢ်တၢ်ကျိၤလၢအဆိအချ့ဖဲနဒိးန့ၢ်အ့ထၢၣ်နဲးအခါန့ၣ်လီၤ.</string>
     <string name="collect_toast_fail.data.too.large">နလံာ်ကွီၣ်ဒိအံၤတၢ်ဆှၢထီၣ်အီၤတန့ၢ်ဝဲဘၣ် မ့ၢ်လၢလံာ်တြံာ်လၢတၢ်ဘျးစဲဃုာ်ဃာ်အီၤတဖၣ်အံၤ အဒိၣ်တလၢအဃိန့ၣ်လီၤ. ဝံသးစူၤဘျးစဲလံာ်တြံ၁်လၢအဆံးတဖၣ်န့ၣ်တက့ၢ်.</string>
     <string name="collect.end_heading_submitting">တၢ်ဆှၢထီၣ်အဖၢမုၢ်</string>
     <string name="collect.end_exit_dialog.expl">နမ့ၢ်ဟးထီၣ်ခဲအံၤန့ၣ်, တၢ်ဆှၢထီၣ်တၢ်အတၢ်မၤအံၤ အကအိၣ်ပတုာ်ဝဲအသး ဘၣ်ဆၣ်နဆှၢကဒါက့ၤလံာ်တြံ၁်လၢအအိၣ်တ့ၢ်ဒံးတဖၣ်လၢခံလၢလာ်သ့ဝဲန့ၣ်လီၤ.</string>
-    <string name="collect.end_subheading.expl_unchecked.items">တၢ်ဖိတၢ်လံၤလၢတၢ်တမၤနီၣ်ဃာ်အီၤတဖၣ်အံၤ ကဘၣ်တၢ်ပာ်ဃာ်အီၤလၢ တၢ်ကဆှၢထီၣ်ဝဲ လၢခံလၢလာ်အဂီၢ်န့ၣ်လီၤ.</string>
     <string name="collect_toast_form.saved.for.later.submission">တၢ်ပာ်ကီၤဃာ်လံာ်ကွီၣ်ဒိအံၤ လၢတၢ်ကဆှၢထီၣ်လၢခံလၢလာ်အဂီၢ်</string>
-    <string name="collect.blank_action_unpin">ဘ့ၣ်လီၤကွံာ်အီၤလၢ တၢ်ဖီခိၣ်ကတၢၢ်အလီၢ်</string>
     <string name="collect.blank_action_pin">ဆဲးတံၢ်ပာ်ဃာ်ဆူအဖီခိၣ်ကတၢၢ်</string>
     <string name="verification.prompt_dialog.expl">တၢ်ပာ်ဂၢၢ်ပာ်ကျၢၤအကျိၤကျဲအံၤအအိးထီၣ်ဃာ်အသး ဘၣ်ဆၣ် GPS အံၤအပံးတံာ်ဃာ်အသးန့ၣ်လီၤ. အိးထီၣ်ဘၣ် GPS လၢ တၢ်ကမၤနီၣ်မၤဃါဝဲဒၣ် နတၢ်အုၣ်သးအိၣ်အလီၢ်အဂီၢ်န့ၣ်တက့ၢ်.</string>
     <string name="verification.prompt_action_ignore">တကနၣ်ဃုာ်</string>
@@ -266,8 +252,6 @@
     <string name="action_upload">တီၣ်ထီၣ်</string>
     <string name="collect.blank_action.desc_more.options">တၢ်ဃုထၢအဂုၤအဂၤ</string>
     <string name="action_next">ဆူညါတခါ</string>
-    <string name="meter">%f m</string>
-    <string name="meter_per_second">%f m/s</string>
     <string name="tella">Tella</string>
     <string name="intro_document_protect">လံာ်တီလံာ်မီဒီးတၢ်ဒီသဒၢ</string>
     <string name="onboard_setup_lock">မ့ၢ်နကအဲၣ်ဒိးဝံာ်တံာ်ဃာ်န Tella လၢကျဲဒ်လဲၣ်?</string>
@@ -287,7 +271,6 @@
     <string name="settings.servers.title_server.settings">အ့ထၢၣ်နဲးပှာ်ယဲၤသန့အကျိၤတဖၣ်</string>
     <string name="settings.servers.add_server.expl">ဘျးစဲဒီး အ့ထၢၣ်နဲးပှာ်ယဲၤသန့အကျိၤတဖၣ် လၢတၢ်ကထၢဖှိၣ်ဝဲဒီးတၢ်ကဆှၢထီၣ်ဝဲ တၢ်ဂ့ၢ်တၢ်ကျိၤဆူနတၢ်ကရၢကရိအအိၣ်အဂီၢ်န့ၣ်တက့ၢ်</string>
     <string name="settings.servers_auto.upload_action">တၢ်တီၣ်ထီၣ်ဒၣ်အတၢ်တဘျီဃီဆူ အ့ထၢၣ်နဲးအပှာ်ယဲၤသန့အလိၤ</string>
-    <string name="settings.servers_auto.upload_action.expl">တီၣ်ထီၣ်နလံာ်တြံ၁်တဖၣ် ဆူနလံာ်ပာ်ဖျါအိၣ်အလီၢ်သန့အပူၤတဘျီဃီလၢအဆိအချ့ ဖဲလၢတၢ်သ့ၣ်တဖၣ်အံၤ (တၢ်ဂီၤ, တၢ်ဂီၤမူ, မ့တမ့ၢ် တၢ်ဖီၣ်တၢ်ကလုၢ်တဖၣ်) အဘၣ်တၢ်မၤနီၣ်ဃာ်အီၤဝံၤ မ့တမ့ၢ် အဘၣ်တၢ်ဆှၢနုာ်လီၤအီၤဆူ Tella အပူၤဝံၤတဘျီဃီအခါန့ၣ်တက့ၢ်.</string>
     <string name="settings.servers_auto.delete_action.expl">တၢ်မ့ၢ်အိးထီၣ်စူးကါဝဲတၢ်အံၤန့ၣ်ဒီး, Tellaအံၤ ကထုးသံကွံာ်ဝဲဒၣ် လံာ်တြံ၁်လၢတၢ်တီၣ်ထီၣ်ဃာ်အီၤတဖၣ် ဒၣ်အတၢ်လၢအဆိအချ့ဖဲ တၢ်တီၣ်ထီၣ်အီၤဝံၤအခါန့ၣ်လီၤ.</string>
     <string name="settings.servers_auto.upload.server.selection">အ့ထၢၣ်နဲးသန့အကျိၤတၢ်ကသူဝဲလၢ တၢ်ကတီၣ်ထီၣ် ဒၣ်အတၢ်တဘျီဃီအဂီၢ်</string>
     <string name="settings.servers_add.server.forms">လံာ်ကွီၣ်ဒိတဖၣ်</string>
@@ -323,17 +306,10 @@
     <string name="settings.servers_remove.camouflage.method">သုးကွံာ် တၢ်မၤလီၤဂာ်လီၤဘၢတၢ်</string>
     <string name="settings.servers_hide_tella_title">ပာ်သဒၢ Tella</string>
     <string name="settings.servers_hide_tella_desc">ဃုထၢဘၣ် ကျိၤကျဲလၢနဘၣ်သးအီၤတခါလၢတၢ်ကပာ်ခူသူၣ်ဃာ် Tella အဂီၢ်န့ၣ်တက့ၢ်</string>
-    <string name="settings.servers_setup_camouflage_title">ဆီလီၤပာ်လီၤတၢ်မၤလီၤဂာ်လီၤဘၢတၢ်</string>
-    <string name="settings.servers_setup_camouflage_description">တၢ်မၤလီၤဂာ်လီၤဘၢတၢ်အကလုာ်အိၣ်ဝဲ ခံကလုာ်လၢတၢ်ကဃုထၢအီၤအဂီၢ်န့ၣ်လီၤ. အခီၣ်ထံးတကလုာ်အံၤ အချ့ဝဲဘၣ်ဆၣ်အတၢ်ဘံၣ်တၢ်ဘၢအဂံၢ်စၢ်ဝဲ ဒီး ခံကလုာ်တကလုာ်အံၤ အတချ့တညီဝဲဘၣ်ဆၣ် အတၢ်ဘံၣ်တၢ်ဘၢအဂံၢ်ဆူၣ်ဝဲဒၣ်န့ၣ်လီၤ.</string>
-    <string name="settings.servers_setup_change_camouflage_title">ဆီတလဲအမံၤဒီးတၢ်ပနီၣ်</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">Tella ကအိၣ်ဖျါထီၣ်ဖဲသန့ထံးအမဲာ်သၣ်လိၤ ဒ်အဲး(ပ်)အမံၤလီၤဆီဒီးတၢ်ပနီၣ်လီၤဆီအသိး</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">တၢ်ပာ်သဒၢအီၤလၢ အဲး(ပ်)နီၢ်နီၢ်အလီၢ်ခံ</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">တၢ်ဃုထၢလၢအဘံၣ်ဘၢကတၢၢ်- တၢ်မၤလီၤဂာ်လီၤဘၢကွံာ်Tellaအံၤ ဖဲအဲး(ပ်)လၢအမၤတၢ်နီၢ်နီၢ်အချၢတပၤ</string>
     <string name="settings.servers_setup_change_name_icon_title">ဆီတလဲအမံၤဒီးတၢ်ပနီၣ်</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b>တၢ်ဘံၣ်တၢ်ဘၢစှၤ-</b> Tella ကအိၣ်ဖျါထီၣ်ဖဲပီးလီအမဲာ်သၣ်ခီၣ်ထံးလိၤ ဒ်အဲး(ပ်)အမံၤလီၤဆီတခါအသိး ဒီးတၢ်ပနီၣ်လီၤဆီတခါအသိးန့ၣ်လီၤ. စံၣ်လီၤဘၣ်တၢ်ပနီၣ်အသီအံၤဒ်သိးနကအိးထီၣ် Tella နီၢ်ကီၢ်အဂီၢ်န့ၣ်တက့ၢ်</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">စဲးဒွးနီၣ်ဂံၢ်အအဲး(ပ်)</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b>တၢ်ဘံၣ်တၢ်ဘၢအါထီၣ်-</b>Tella ကအိၣ်သဒၢသးဖဲ စဲးဒွးနီၣ်ဂံၢ် အအဲး(ပ်)လၢအမၤတၢ်နီၢ်နီၢ်အလီၢ်ခံတပၤန့ၣ်လီၤ. ထၢနုာ်လီၤန PIN နီၣ်ဂံၢ်ဖဲ စဲးဒွးနီၣ်ဂံၢ် အပူၤလၢ တၢ်ကအိးထီၣ် Tella အဂီၢ်တက့ၢ်.</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">The Calculator camouflage is only possible if you use a PIN lock.<font color="#D6933B"><b> Change lock here</b></font></string>
     <string name="settings.sec_change_lock_type_warning">နမ့ၢ်ဆီတလဲနနီၣ်ဝံာ်တံာ်အကျိၤအကျဲန့ၣ်, တၢ်မၤလီၤဂာ်လီၤဘၢတၢ်အံၤ အကဘၣ်တၢ်မၤကတၢၢ်ကွံာ်အီၤန့ၣ်လီၤ</string>
     <string name="action_continue">ဆဲးကွၢ်ဆူညါ</string>
     <string name="settings.camo_icamera">iCamera</string>
@@ -351,7 +327,6 @@
     <string name="settings.camo_time">တၢ်ဆၢကတီၢ်</string>
     <string name="settings.camo_stopwatch">နၣ်ရံၣ်ဖီၣ်တၢ်ဆၢကတီၢ်</string>
     <string name="fragment_mic">Microphone</string>
-    <string name="mic_recording">တၢ်ဖီၣ်ဃာ်တၢ်ကလုၢ်</string>
     <string name="mic_rename_recording">ကယုၢ်န့ၢ်က့ၤ တၢ်ဖီၣ်ဃာ်တၢ်ကလုၢ်အမံၤအံၤလၢအသီ</string>
     <string name="recorder_toast_recording.saved">တၢ်ကလုၢ်လၢတၢ်ဖီၣ်ဃာ်အီၤအံၤ အဘၣ်တၢ်ပာ်ကီၤဃာ်ဝဲဖဲန Tella အလံာ်တြံာ်တဖၣ်အပူၤလီၤ</string>
     <string name="onboard.intro_title">တူၢ်လိာ်မုာ်နၤဆူ Tella</string>
@@ -376,13 +351,11 @@
     <string name="onboard.default_btn_title_hide_tella">KEEP tella’s default look</string>
     <string name="onboard.default_btn_subtitle_hide_tella">Tella ကအိၣ်ဖျါဒံးဝဲဖဲနတၢ်ပီးတၢ်လီအမဲာ်သၣ်ဂံၢ်ထံးအပူၤန့ၣ်လီၤ</string>
     <string name="onboard.title_advanced_complete">တၢ်ဆီတလဲမၤထီထီၣ်တၢ်ဒ်နီၢ်ကစၢ်အတၢ်ဘၣ်သးအသိး ဝံၤဝဲဒၣ်လံ.</string>
-    <string name="onboard.expl_advanced_complete">နဆီတလဲဝဲဒၣ် နတၢ်ဘၣ်သးဖဲ Tella အတၢ်ဆီလီၤပာ်လီၤအလီၢ်အပူၤန့ၢ်ထီဘိန့ၣ်လီၤ.</string>
     <string name="onboard.title_connected_server">အဘျးစဲဒီးအ့ထၢၣ်နဲးအကျိၤလံလီၤ</string>
     <string name="onboard.expl_connected_server">နဘျးစဲဝဲဒၣ် အ့ထၢၣ်နဲးအကျိၤန့ၢ်ဝဲဒၣ်ဂ့ၤဂ့ၤဘၣ်ဘၣ်လံဒီး နဟ့ၣ်နီၤလီၤနတၢ်ဂ့ၢ်တၢ်ကျိၤကသ့ဝဲန့ၣ်လီၤ.</string>
     <string name="onboard.expl_hide_tella_set">Tella ကအိၣ်သဒၢသးဖဲ စဲးဒွးနီၣ်ဂံၢ်အအဲး(ပ်)လၢအမၤတၢ်နီၢ်နီၢ်အလီၢ်ခံတပၤန့ၣ်လီၤ. အိးထီၣ်ဘၣ် Tellaအံၤခီဖျိ တၢ်ထၢနုာ်လီၤန PIN နီၣ်ဂံၢ်လၢစဲးဒွးနီၣ်ဂံၢ်အလိၤပိာ်ထွဲထီၣ်ဒီး = တၢ်ပနီၣ်</string>
     <string name="onboard.hide_behind_calculator_not_possible">တၢ်မၤလီၤဘၢ စဲးဒွးနီၣ်ဂံၢ်ကဲထီၣ်သးသ့ဝဲဖဲနမ့ၢ်စူးကါဝဲဒၣ် PIN အနီၣ်ဝံာ်ဒၢအခါန့ၣ်လီၤ.</string>
     <string name="onboard.calculator_button">ဃုထၢစဲးဒွးနီၣ်ဂံၢ်</string>
-    <string name="onboard.calculator_expl">Tellaအံၤ ကအိၣ်သဒၢသးဖဲ စဲးဒွးနီၣ်ဂံၢ်အအဲး(ပ်)လၢအမၤတၢ်နီၢ်နီၢ်အလီၢ်ခံတပၤန့ၣ်လီၤ. ထၢနုာ်လီၤနနီၣ်ဂံၢ်ခူသူၣ် PIN နီၣ်ဂံၢ်ဖဲ စဲးဒွးနီၣ်ဂံၢ်အပူၤလၢတၢ်ကဝံာ်အိးထီၣ် Tella အဂီၢ်န့ၣ်တက့ၢ်.</string>
     <string name="settings.general_recent_files_switch_title">လံာ်တြံ၁်လၢအတယံ၁်ဒံးဘၣ်တဖၣ်</string>
     <string name="settings.general_recent_files_switch_expl">ပာ်ဖျါထီၣ်ဘၣ် လံာ်တြံာ်လၢတၢ်သူအီၤတယံာ်တမီၢ်ဒံးဘၣ်တဖၣ် ဒီး တၢ်ပနီၣ်လၢအလဲၤဝဲချ့ချ့ဆူ လံာ်တြံာ်လၢတၢ်သူအီၤဖဲတယံာ်တမီၢ်ဘၣ်တဖၣ်အအိၣ်အံၤ လၢTella အမဲာ်သၣ်ခီၣ်ထံးအဖီခိၣ်န့ၣ်တက့ၢ်.</string>
     <string name="settings.general_favorite_forms_switch_title">လံာ်ကွီၣ်ဒိလၢ အလီၤသးစဲတဖၣ်</string>
@@ -391,36 +364,13 @@
     <string name="settings.sec_confirm_camouflage_desc">လၢတၢ်အိးထီၣ်ကဒါက့ၤ Tella အဂီၢ်, ဃုကွၢ် %s အအဲး(ပ်)တၢ်ပနီၣ်ဖဲနအဲး(ပ်)တဖၣ်အသိးအကျါတက့ၢ်.</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">လၢတၢ်အိးထီၣ်ကဒါက့ၤ Tella အဂီၢ်, ဃုကွၢ် စဲးဒွးနီၣ်ဂံၢ် အအဲး(ပ်)တၢ်ပနီၣ် ဖဲနအဲး(ပ်)တဖၣ်အသိးအကျါတက့ၢ်. အိးထီၣ် Tellaအံၤ ခီဖျိတၢ်ထၢနုာ်လီၤန PIN အနီၣ်ဂံၢ်ဖဲ စဲးဒွးနီၣ်ဂံၢ်အပူၤမ့ၢ်ဝံၤအပိာ်ထွဲထီၣ်ဒီး “=” တၢ်ပနီၣ်န့ၣ်တက့ၢ်.</string>
     <string name="settings.sec_confirm_exit_tella">ဟးထီၣ်လၢ Tella ပူၤ</string>
-    <string name="Vault_Move_AppBar">သုးကွံ၁်\"%s\"</string>
     <string name="Vault_CreateFolder_SheetAction">တ့ထီၣ်</string>
-    <string name="ServerSettings_ServerName_ToolTip">ယုာ်န့ၢ်နအ့ထၢၣ်နဲးအပှာ်ယဲၤသန့အမံၤ ဒ်သိးတၢ်ကွၢ်နီၣ်အီၤကဘၣ်ဝဲလၢခံ ဖဲလၢနထၢနုာ်လီၤအါထီၣ် အ့ထၢၣ်နဲးအပှာ်ယဲၤသန့အခါန့ၣ်တက့ၢ်ႋ တၢ်အံၤကမ့ၢ်၀ဲဒၣ် တၢ်ကရၢကရိအမံၤ ပရီကၠဲးအမံၤ ဒီး တၢ်အဂုအၤဂၤ သ့ဝဲန့ၣ်လီၤႋ</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="one">file imported</item>
         <item quantity="other">files imported</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">တၢ်ဆှၢနုာ်လီၤတၢ်ဒီးတၢ်ဆီတလဲကွံာ်ဆူတၢ်ခူသူၣ်</string>
-    <string name="Rec_Exit_SheetTitle">ကပာ်ကီၤဃာ်တၢ်ကလုၢ်လၢတၢ်ဖီၣ်ဃာ်အီၤအံၤဧါ?</string>
-    <string name="Rec_Exit_SheetText">နတၢ်ဖီၣ်တၢ်ကလုၢ်အံၤ အတဘၣ်တၢ်ပာ်ဃာ်အီၤဒံးဘၣ်ႋ မ့ၢ်နအဲၣ်ဒိးပာ်ကီၤအီၤ ဖဲတချုးနဟးထီၣ်ကွံာ်န့ၣ်ဧါ?</string>
-    <string name="Vault_AudioRecordings_AppBar">တၢ်ကလုၢ်လၢတၢ်ဖီၣ်ဃာ်အီၤတဖၣ်</string>
-    <string name="Vault_Encryting_SheetText">ပှဲၤထီၣ် %d%</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">ကဆိကတီၢ်ကွံ၁် တၢ်ဆီတလဲက့ၤဆူတၢ်ခူသူၣ်တၢ်မၤအံၤဧါဒီး ကထုးသံကွံာ်လံာ်တြံ၁်ဧါ?</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">နမ့ၢ်ဆိကတီၢ်ကွံာ်န့ၣ်ဒီး, နလံာ်တြံ၁်ကလီၤမၢ်ကွံ၁်၀ဲဒၣ်လီၤ.</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">အိးထီၣ်ကဒါက့ၤ တၢ်ဆီတလဲက့ၤတၢ်ဆူတၢ်ခူသူၣ်အံၤတက့ၢ်</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">ထူးသံကွံာ်လံာ်တြံ၁်</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">ဆီတလဲကွံာ်နီၣ်ဝံာ်တံာ်ကျိၤကျဲဒီး ကသုးကွံာ်တၢ်မၤလီၤဂာ်လီၤဘၢတၢ်အံၤဧါ?</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">အကတီၢ်ခဲအံၤ စဲးဒွးနီၣ်ဂံၢ်လၢအမၤလီၤဂာ်လီၤဘၢတၢ်အံၤ နအိးထီၣ်အီၤသ့ ထဲဒၣ်ဒီး PIN နီၣ်ဂံၢ်န့ၣ်လီၤႋ နမ့ၢ်ဆီတလဲကွံာ် နနီၣ်ဝံာ်တံာ်အကျိၤအကျဲန့ၣ်ဒီး Tella အံၤတအိၣ်လီၤဂာ်ဘၢကွံာ်သးလၢၤဘၣ်ဒီးတၢ်ထံၣ်အီၤကသ့ဝဲလၢ နလီတဲစိအမဲာ်သၣ်လိၤန့ၣ်လီၤႋ</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">သုးကွံာ် တၢ်မၤလီၤဂာ်လီၤဘၢတၢ်</string>
-    <string name="SettingsCamo_EnterLock_Password">ထၢနုာ်လီၤနလံာ်ဖျၢၣ်ခူသူၣ်လၢ တၢ်ကဆီၣ်တလဲကွံာ် တၢ်မၤလီၤဂာ်လီၤဘၢတၢ်အကျိၤအကျဲ အဂီၢ်န့ၣ်တက့ၢ်.</string>
-    <string name="settings.gen_select_about">တၢ်အဂ့ၢ်အကျိၤဒီးတၢ်မၤစၢၤ</string>
     <string name="settings.gen_select_language">ကျိာ်</string>
-    <string name="home_action.desc_quick.exit">ဟးထီၣ်</string>
-    <string name="settings.camo_camera4">ခဲမရၢ်</string>
-    <string name="settings.camo_camera3">ပရိၣ်ခဲမရၢ်</string>
-    <string name="settings.camo_camera2">စူပၣ်ခဲမရၢ်</string>
-    <string name="settings.camo_camera1">အံစံခဲမရၢ်</string>
-    <string name="settings.camo_weather3">အခဲအံၤမူခိၣ်ကလံၤတၢ်အိၣ်သး</string>
-    <string name="settings.camo_weather2">ကီၢ်ပူၤမူခိၣ်ကလံၤသီၣ်ဂီၤ</string>
-    <string name="settings.camo_weather1">မူခိၣ်ကလံၤသီၣ်ဂီၤ</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">Tella ပှာ်ယဲၤသန့</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Uwazi</string>
     <string name="collect.outbox_tab.title">Outbox</string>
@@ -431,7 +381,6 @@
     <string name="Uwazi_Action_FillEntity">ကတ့ထီၣ် entity တခါလီၤ</string>
     <string name="Uwazi_Action_RemoveTemplate">ကထုးသံကွံာ် တၢ်ကဘျၣ်ဒိတခါအံၤလီၤ</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">မ့ၢ်နလီၤတံၢ်လၢနကအဲၣ်ဒိးသုးကွံာ် တၢ်ကဘျၣ်ဒိတခါအံၤဧါ?</string>
-    <string name="UWAZI_Language_Header_Title">Uwazi တၢ်ကတိၤကျိာ်</string>
     <string name="Uwazi_Language_Screen_Description">တၢ်ပာ်ဖှိၣ်တဖၣ်အအိၣ်လၢ Uwaziပူၤအံၤ နသူအီၤဒီး ကျိာ်အါမံၤအါကလုာ်သ့ဝဲန့ၣ်လီၤ. ဃုထၢဘၣ် ကျိာ်တခါခါနကသူဝဲလၢ တၢ်ကဘျၣ်ဒိလၢနအဲၣ်ဒိးဟံးန့ၢ်ပာ်ဖှိၣ်ဝဲအပူၤန့ၣ်တက့ၢ်</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">လၢTella အမဲာ်သၣ်ဂံၢ်ထံးအဖီခိၣ်အံၤ ပာ်ဖျါထီၣ်တၢ်ပနီၣ်တခါလၢအကဆှၢနၤချ့ချ့ဆူ တၢ်ကဘျၣ်အဒိလၢနဘၣ်သူၣ်ဘၣ်သးအီၤတဖၣ်အအိၣ်န့ၣ်တက့ၢ်</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">တၢ်ကဘျၣ်ဒိလၢယဘၣ်သးအီၤတဖၣ်</string>
@@ -441,10 +390,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">နEntity အပတြီာ် တအိၣ်နီတခါဘၣ်</string>
     <string name="Uwazi_Action_Save_Draft">ကပာ်ဃာ် လံာ်အပတြီာ်တခါအံၤလီၤ</string>
     <string name="Uwazi_Subtitle_RemoveDraft">မ့ၢ်နလီၤတံၢ်လၢ နကအဲၣ်ဒိးသုးကွံာ်ဝဲလံာ်အပတြီာ်တခါအံၤဧါ?</string>
-    <string name="Uwazi_Form_MediaHeader">လံာ်တြံာ်လၢ တၢ်ဘျးစဲဃာ်အီၤ</string>
     <string name="Uwazi_EntryInstance_SavedInfo">Entity တခါအံၤအဘၣ်တၢ်ပာ်ဃာ်အီၤဒ် တၢ်အပတြီာ်အသိးန့ၣ်လီၤ</string>
     <string name="Uwazi_Action_EditDraft">ကဘှီဘၣ်က့ၤ တၢ်အပတြီာ်အံၤလီၤ</string>
-    <string name="Uwazi_Action_RemoveDraft">ကသုးကွံာ် တၢ်အပတြီာ်အံၤလီၤ</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">တၢ်ဂ့ၢ်ကျၢၢ်တံၢ်</string>
     <string name="Uwazi_Action_ViewEntity">ကကွၢ်ကီ Entity</string>
     <string name="Uwazi_Action_DeleteEntity">ကထူးသံကွံာ် Entity</string>
@@ -465,7 +412,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">ကပာ်သဒၢကွံာ် လံာ်တြံာ်တဖၣ်</string>
     <string name="Uwazi_MiltiFileWidget_Help">ဃုထၢဖၣ် လံာ်တြံာ်တဖၣ်အါအါဂီၢ်ဂီၢ်ဒ်နအဲၣ်ဒိးအီၤအသိးန့ၣ်တက့ၢ်</string>
     <string name="Uwazi_WidgetMedia_Select_Text">ဃုထၢ တၢ်ကလုၢ် (မ့တမ့ၢ်) တၢ်ဂီၤမူ</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">ဃုထၢ တၢ်ဂီၤတဖၣ်</string>
     <string name="Uwazi_WidgetMedia_Description_Text">ကဘျးစဲလီၤ တၢ်ဂီၤမူ (မ့တမ့ၢ်) တၢ်ကလုၢ်ဒၢ</string>
     <string name="Uwazi_WidgetImage_Select_Text">ဃုထၢဘၣ် တၢ်ဂီၤလံာ်တြံာ်</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">ကဘျးစဲလီၤ တၢ်ဂီၤလံာ်တြံာ်တခါအံၤ</string>
@@ -473,7 +419,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">ဒိတၢ်ဂီၤဒီး ခဲမရၢ်</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">ဃုထၢအီၤလၢ Tella လံာ်တြံာ်တဖၣ်အပူၤ</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">ဃုထၢအီၤလၢ နစဲးဖီကဟၣ်ပီးလီအပူၤ</string>
-    <string name="Uwazi_Widget_Sheet_Description">မ့ၢ်နအဲၣ်ဒိးထၢနုာ်လီၤအါထီၣ်လံာ်တြံာ်တဖၣ်လၢကျဲဒ်လဲၣ်န့ၣ်ဃုထၢဘၣ်အီၤတက့ၢ်</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">တၢ်လီၢ်တတီၤအံၤ တၢ်ကဘၣ်မၤပှဲၤအီၤသပှၢ်ကတၢၢ်န့ၣ်လီၤ</string>
     <string name="Uwazi_Server_Title">အ့ထၢၣ်နဲးကျိၤ</string>
     <string name="Uwazi_Template_Title">တၢ်ကဘျၣ်ဒိလၢအအိၣ်ဃာ်တဖၣ်</string>
@@ -485,12 +430,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">ဃုထၢဘၣ် PDF လံာ်တြံ၁်တဖၣ်</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">ဂံၢ်ခီၣ်ထံးလံာ်တီလံာ်မီတဖၣ်</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">ဘျးစဲဒီးတွဲဃုာ် PDF လံာ်တြံာ်တဖၣ်အါအါဂီၢ်ဂီၢ်ဒ်နအဲၣ်ဒိးအီၤအသိးန့ၣ်တက့ၢ်</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">မ့ၢ်နအဲၣ်ဒိးထၢနုာ်လီၤအါထီၣ် PDF လံာ်တြံာ်တဖၣ်လၢကျဲဒ်လဲၣ်န့ၣ်ဃုထၢဘၣ်အီၤတက့ၢ်</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">တၢ်ဆီၣ်ထွဲလံာ်တြံာ်တဖၣ်</string>
     <string name="Uwazi_Drafts_Header_Text">တၢ်သ့ၣ်တဖၣ်အံၤမ့ၢ်ဝဲ Entity သ့ၣ်တဖၣ်လၢ အတဘၣ်တၢ်ဆှၢထီၣ်အီၤဒံးဘၣ်သ့ၣ်တဖၣ်န့ၣ်လီၤ. နမ့ၢ်ကဆဲးစူးကါမၤအီၤဒံးဆူညါဒံးန့ၣ်ဒီး စံၣ်လီၤဘၣ် Entity န့ၣ်တက့ၢ်</string>
     <string name="Uwazi_Outbox_Header_Text">တၢ်သ့ၣ်တဖၣ်အံၤမ့ၢ်ဝဲ Entity သ့ၣ်တဖၣ်လၢအအိၣ်ကတဲာ်ကတီၤပာ်အသးလၢတၢ်ကဆှၢအီၤအဂီၢ် (မ့တမ့ၢ်) အဘၣ်တၢ်ဆှၢဃာ်အီၤတနီၤသ့ၣ်တဖၣ်န့ၣ်လီၤ.</string>
     <string name="Uwazi_Submitted_Header_Text">တၢ်သ့ၣ်တဖၣ်အံၤမ့ၢ်ဝဲEntity လၢနဆှၢနုာ်လီၤဃာ်အီၤတဖၣ်န့ၣ်လီၤ</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">မ့ၢ်နအဲၣ်ဒိးထၢနုာ်လီၤအါထီၣ်လံာ်တြံာ်တဖၣ်လၢကျဲဒ်လဲၣ်န့ၣ်ဃုထၢဘၣ်အီၤတက့ၢ်</string>
     <string-array name="Uwazi_Language_Array">
         <item>English</item>
         <item>عربي</item>
@@ -570,64 +513,15 @@
     <string name="settings.serv_add.server.selection_dialog.description">နမ့ၢ်တလီၤတံၢ်ဘၣ်န့ၣ်ဒီး, ဝံၤသးစူၤသံကွၢ်ဘၣ်နတၢ်ကရၢကရိန့ၣ်တက့ၢ်.</string>
     <string name="Timeout_Warning_Title">တၢ်ဟ့ၣ်ပလီၢ်</string>
     <string name="Timeout_Warning_Description">ဒ်သိးနကရဲၣ်ကျဲၤမၤဝဲ တၢ်ဟူးတၢ်ဂဲၤအဝဲအံၤအဂီၢ်,Tella အံၤကအိးထီၣ်ဃာ်အသး ၃ မံးနံးဖိလီၤ.</string>
-    <string name="onboard_setup_text">မ့ၢ်နကအဲၣ်ဒိး ကျဲလီၤပာ်လီၤTella ဒ်လဲၣ်?</string>
-    <string name="onboard_full_setup">တၢ်ကျဲလီၤပာ်လီၤအလၢအပှဲၤ</string>
-    <string name="onboard_quick_setup">တၢ်ကျဲလီၤပာ်လီၤလၢအချ့</string>
-    <string name="onboard_setup_explore_custom">ဃုသ့ၣ်ညါ အဲးပ်တခါအံၤအဂ့ၢ်ဒီး ဆီလီၤပာ်လီၤအီၤဒ်နတၢ်အဲၣ်ဒိးအသိး</string>
-    <string name="onboard_setup_start">ကျဲလီၤပာ်လီၤနီၣ်ဝံာ်တံာ် ဒီးစးထီၣ်အိးထီၣ်အီၤတဘျီဃီ</string>
-    <string name="onboard_setup_customization">နီၣ်ဂံၢ်/လံာ်တြံာ် လၢနနီၢ်ကစၢ်အဲၣ်ဒိးဆီလီၤပာ်လီၤအီၤ အိၣ်ဝဲဒၣ်လံဧါ?</string>
     <string name="settings.camo_clock">နၣ်ရံၣ်</string>
     <string name="onboard.intro_organization_code">ယအိၣ်ဒီး နီၣ်ဂံၢ်လၢတၢ်ကရၢကရိဟ့ၣ်ယၤလံန့ၣ်လီၤ.</string>
-    <string name="onboard.customization_title">တၢ်ဆီလီၤပာ်လီၤဒ်နီၢ်ကစၢ်အတၢ်ဘၣ်သး</string>
-    <string name="onboard.customization_subtitle">ထၢနုာ်လီၤဘၣ် နီၣ်ဂံၢ်လၢနအဲၣ်ဒိးအီၤ</string>
-    <string name="onboard.customization_expl">လၢတၢ်ကတ့ထီၣ် Tella တၢ်ဂ့ၢ်တၢ်ကျိၤအဂီၢ် တၢ်ကရၢကရိ ကဟ့ၣ်နၤနီၣ်ဂံၢ်ခူသူၣ်တခါဒ်အဝဲသ့ၣ်အတၢ်ဆီလီၤပာ်လီၤအိၣ်ဝဲအသိးန့ၣ်လီၤ.</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">တၢ်ကမၣ်အိၣ်ဝဲတခါခါဖဲ တၢ်ဃုကွၢ်ဝဲ တၢ်ပာ်ဂၢၢ်ပာ်ကျၢၤလံာ်တြံာ်အဂ့ၢ်အကျိၤအိၣ်အလီၢ်န့ၣ်လီၤ. ဝံသးစူၤမၤကွၢ်အသီတဘျီ</string>
-    <string name="upload_toast.fail.finding.file.to.upload">လၢတၢ်ကတီၣ်ထီၣ်လံာ်တြံာ်အဂီၢ် တၢ်ဃုကွၢ်ဝဲလံာ်တြံာ်အိၣ်အလီၢ် တန့ၢ်ဝဲဘၣ်.ဝံသးစူၤမၤကွၢ်အသီတဘျီ</string>
-    <string name="gallery_app.bar">တၢ်ပ၁်တၢ်ဂီၤအလီၢ်</string>
-    <string name="home_gallery.button">တၢ်ပ၁်တၢ်ဂီၤအလီၢ်</string>
-    <string name="onboarding_action_create.pattern">တၢ်တ့ထီၣ်တၢ်ဒဲးကံၣ်ဒဲးဝ့ၤက့ၢ်ဂီၤ</string>
-    <string name="permission_dialog.expl_mic">ဒ်သိးလၢ တၢ်ဖီၣ်ဃာ်ဝဲ တၢ်ကလုၢ်ကန့ၢ်ဝဲအဂီၢ်, Tella လိၣ်ဘၣ်နတၢ်ဟ့ၣ်အခွဲးလၢ အကသူဝဲနတၢ်ကလုၢ်ဒၢန့ၣ်လီၤ.</string>
-    <string name="home_action.expl_camera">စံၣ်လီၤဖဲတၢ်လီၢ်တပူၤလၢ်လၢ် လၢတၢ်ကအိးထီၣ်ဝဲခဲမရၢ်အဂီၢ်န့ၣ်တက့ၢ်</string>
-    <string name="gallery_toast_file.imported.from.device">လံာ်တြံာ်အံၤ အဘၣ်တၢ်ထၢနုာ်လီၤအီၤလၢ တၢ်ပာ်ဖှိၣ်ဃာ်တၢ်ဂီၤအိၣ်အလီၢ်ပူၤလံန့ၣ်လီၤ.</string>
     <string name="permission_dialog.expl_camera.mic">ဒ်သိးလၢ တၢ်ကဖီၣ်ဃာ်ဝဲ တၢ်ဂီၤ, တၢ်ဂီၤမူ, ဒီး တၢ်ကလုၢ်အဂီၢ်, Tella အံၤလိၣ်ဘၣ်နတၢ်ဟ့ၣ်အခွဲးလၢ အကသူဝဲ နခဲမရၢ်ဒီးတၢ်ကလုၢ်ဒၢန့ၣ်လီၤ.</string>
-    <string name="permission_dialog.expl_camera">ဒ်သိးလၢ တၢ်ကဒိဝဲ တၢ်ဂီၤဒီးတၢ်ဂီၤမူတဖၣ်အဂီၢ်, Tella အံၤလိၣ်ဘၣ် နတၢ်ဟ့ၣ်အခွဲး လၢအကသူဝဲနခဲမရၢ်န့ၣ်လီၤ.</string>
-    <string name="gallery_subheading_show">ကဒုးနဲၣ်ဖျါထီၣ်</string>
-    <string name="gallery_list.item_show.all.files">ခဲလၢာ်ခဲဆ့</string>
-    <string name="gallery_list.items_show.only.photos">တၢ်ဂီၤတဖၣ်</string>
-    <string name="gallery_list.items_show.only.videos">တၢ်ဂီၤမူတဖၣ်</string>
-    <string name="gallery_list.items_show.only.audio">တၢ်ကလုၢ်လၢတၢ်ဖီၣ်ဃာ်အီၤတဖၣ်</string>
-    <string name="onboard.camo_heading">တၢ်မၤလီၤဂာ်လီၤဘၢတၢ်</string>
-    <string name="settings.camo_calculator1">တၢ်ထိၣ်တၢ်ဒွးလၢအညီ</string>
-    <string name="settings.docu_dialog.action_hide">ပာ်သဒၢကွံာ်အီၤ</string>
-    <string name="settings.docu_auto.upload.server.selection_select">အ့ထၢၣ်နဲးသန့အကျိၤ</string>
-    <string name="upload_dialog.title_select.server">တၢ်ဃုထၢထီၣ်အ့ထၢၣ်နဲးသန့အကျိၤ</string>
-    <string name="settings.docu_connect.to.servers_enable_action">ကဘျးစဲဒီးအ့ထၢၣ်နဲးသန့အကျိၤတဖၣ်န့ၣ်လီၤ</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">ရဲၣ်ကျဲလီၤ နတၢ်ဘျးစဲတဖၣ်အံၤဆူအ့ထၢၣ်နဲးသန့အကျိၤအလိၤလၢတၢ်ကဆှၢထီၣ်တၢ်ဂ့ၢ်တၢ်ကျိၤအဂီၢ်န့ၣ်တက့ၢ်</string>
-    <string name="settings.docu_disable.servers_dialog.title">တဒုးဘျးစဲဒီးအ့ထၢၣ်နဲးသန့အကျိၤလၢၤဘၣ်</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">မ့ၢ်နကအဲၣ်ဒိးထူးသံကွံာ် နအ့ထၢၣ်နဲးသန့အတၢ်ဘျးစဲအကျိၤတခါအံၤခဲလၢာ်ဧါ (မ့တမ့ၢ်) နကပာ်ခူသူၣ်ဃာ်အီၤဧါ? နမ့ၢ်ပာ်ခူသူၣ်အီၤန့ၣ်ဒီး အ့ထၢၣ်နဲးသန့အဂ့ၢ်အကျိၤတဖၣ်ကဘၣ်တၢ်ပာ်ဃာ်အီၤလၢ တၢ်မၤနီၣ်အပူၤအဃိဒီး နက့ၤဘျးစဲက့ၤတၢ်သ့ဝဲညီညီဒီး တီၣ်ထီၣ်က့ၤတၢ်ဂ့ၢ်တၢ်ကျိၤတဖၣ်ဆူအ့ထၢၣ်နဲးသန့အကျိၤအလိၤသ့ဝဲညီညီဖိန့ၣ်လီၤ.</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">နမ့ၢ်ထူးသံကွံာ် အ့ထၢၣ်နဲးသန့အကျိၤတခါအံၤန့ၣ်ဒီး, နလံာ်တြံာ်တဖၣ်တမ့ၢ်လၢအကတီၣ်ထီၣ်အသးဒၣ်အတၢ်တဘျီဃီလၢၤဘၣ်</string>
-    <string name="settings.docu_auto.upload_action">တၢ်တီၣ်ထီၣ်တၢ်ဂ့ၢ်တၢ်ကျိၤဒၣ်အတၢ်တဘျီဃီ</string>
-    <string name="settings.docu_auto.delete_action.expl">Tella ကထူးသံကွံာ်လံာ်တြံာ်လၢနတၢ်ပီးတၢ်လီအပူၤတဘျီဃီဖဲလၢတၢ်သ့ၣ်တဖၣ်အံၤတၢ်တီၣ်ထီၣ်အီၤဆူအ့ထၢၣ်နဲးသန့အကျိၤပူၤဝံၤဝဲအဆၢကတီၢ်န့ၣ်လီၤ</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">နတီၣ်ထီၣ်ဝဲ လံာ်တြာ်တဖၣ်အံၤလၢ အ့ထၢၣ်နဲးအကျိၤတခါအံၤအပူၤတန့ၢ်တသ့ဝဲလၢၤဘၣ်</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="one">One file</item>
         <item quantity="other">%d files</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">%d/%d MB အတီၣ်ထီၣ်ဃၣ်အသးဝံၤလံ</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="one">%d file uploaded</item>
-        <item quantity="other">%d files uploaded</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="one">%d minute left</item>
-        <item quantity="other">%d minutes left</item>
-    </plurals>
     <string name="settings.select_customization">တၢ်ဆီလီၤပာ်လီၤဒ်နီၢ်ကစၢ်အတၢ်ဘၣ်သး</string>
-    <string name="Uwazi_Send_Header_Title">Entity အကတၢၢ်</string>
-    <string name="Uwazi_Send_Entity_Title">Entity အကတၢၢ်</string>
     <string name="action_yes_in">YES, I’M IN!</string>
-    <string name="clean_insights.signed_for_days">You have signed up to share your data.</string>
-    <string name="Javarosa_Upgrade_Warning_Description">ပမၤဂ့ၤမၤထီထီၣ်Tellaအလံာ်ရိဒၢးအံၤဝံၤဝဲလံန့ၣ်လီၤ. ပကဘၣ်ဟံးန့ၢ်ပာ်ဖှိၣ်ကဒါက့ၤ လံာ်ကွီၣ်ဒိတဖၣ်န့ၣ်လီၤ.</string>
     <string name="Javarosa_Upgrade_Toast">ဝံၤသးစူၤအိၣ်ခိးဘၣ်တစိာ်ဖိ ဖဲလၢပမၤဂ့ၤထီၣ်လံာ်ကွီၣ်ဒိ အဖၢမုၢ်န့ၣ်တက့ၢ်</string>
     <string name="Settings_Reports_Choose_Credentials">မ့ၢ်နအိၣ်ဒီး ပှၤစူးကါတၢ်ဖိအမံၤအသၣ် ဒီး နီၢ်ကစၢ်လံာ်ဖျၢၣ်ခူသူၣ် လံဧါ?</string>
     <string name="Server_Connect_Icon">တၢ်ဘျးစဲဒီးအ့ထၢၣ်နဲးအကျိၤအဂီၤ</string>
@@ -641,8 +535,6 @@
     <string name="Setting_Reports_Share_Information_Description">ဒ်သိးတၢ်ကပာ်ဂၢၢ်ပာ်ကျၢၤဝဲလၢ တၢ်အံၤမ့ၢ်နတၢ်ဂ့ၢ်တၢ်ကျိၤအလံာ်တြံာ်အဂီၢ်န့ၣ် ဖဲလၢနဆှၢထီၣ်ဝဲဒၣ်လံာ်ပာ်ဖျါအဆၢကတီၢ် ထၢနုာ်လီၤဘၣ် နစဲးဖီကဟၣ်ပီးလီလၢနသုအီၤအဂ့ၢ်အကျိၤ ဒီး အတၢ်လီၢ်တၢ်ကျဲ န့ၣ်တက့ၢ်.</string>
     <string name="Setting_Reports_Background_Upload">တၢ်တီၣ်ထီၣ် တၢ်အလွဲၢ်ဒီးတၢ်တ့ဖျါလၢတၢ်လီၢ်ခံတကပၤ</string>
     <string name="Setting_Reports_Background_Upload_Description">Continue uploading reports while doing other tasks or if you exit Tella. WARNING: If enabled, Tella will remain unlocked until all reports are fully uploaded.</string>
-    <string name="Setting_Reports_Settings_Completed">တၢ်ပာ်ပနီၣ် တၢ်ဆီလီၤပာ်လီၤလၢအပတီၢ်ထီဝံၤဝဲဒၣ်လံန့ၣ်လီၤ.</string>
-    <string name="Setting_Reports_Settings_Completed_Description">နဆီတလဲဝဲဒၣ်လံာ်ပာ်ဖျါအကလုာ်လၢနဘၣ်သးအီၤတဖၣ်အံၤသ့ဝဲထီဘိလၢ Tella အတၢ်ဆီလီၤပာ်လီၤအပူၤန့ၣ်လီၤ.</string>
     <string name="Drafts_Reports_Empty_Message">လၢတၢ်အပတြီာ်အလီၢ်အပူၤအံၤ တၢ်တအိၣ်နီတမံၤဘၣ်. လံာ်ပာ်ဖျါလၢ အတတီၣ်ထီၣ်ဃာ်အသးသ့ၣ်တဖၣ် ကဟဲဖျါထီၣ်ဝဲဒၣ်ဖဲအံၤန့ၣ်လီၤ.</string>
     <string name="Outbox_Reports_Empty_Message">အခဲအံၤ လၢန Outboxပူၤ တၢ်တအိၣ်နီတမံၤဘၣ်. လံာ်ပာ်ဖျါလၢအအိၣ်ကတဲာ်ကတီၤအသးလံတဖၣ် ကဟဲဖျါထီၣ်ဝဲဒၣ်ဖဲအံၤန့ၣ်လီၤ.</string>
     <string name="Submitted_Reports_Empty_Message">လံာ်ပာ်ဖျါလၢ နတီၣ်ထီၣ်ဃာ်အီၤဝံၤတဖၣ် တအိၣ်နီတခါဘၣ်</string>
@@ -660,7 +552,6 @@
     <string name="File_Uploaded_on">တၢ်လီၢ်လၢတၢ်တီၣ်ထီၣ်ဃာ် တၢ်ဂ့ၢ်တၢ်ကျိၤအံၤမ့ၢ်ဝဲဖဲ</string>
     <string name="File_Uploaded">တၢ်ဂ့ၢ်တၢ်ကျိၤအံၤတီၣ်ထီၣ်အသးဝံၤဝဲလံန့ၣ်လီၤ</string>
     <string name="Delete_Report_Confirmation">မ့ၢ်နလီၤတံၢ်လၢ နကအဲၣ်ဒိး ထူးသံကွံာ် လံာ်ပာ်ဖျါတခါအံၤန့ၣ်ဧါ?</string>
-    <string name="Delete_Submitted_Report_Confirmation">မ့ၢ်နလီၤတံၢ်လၢ နကအဲၣ်ဒိး ထူးသံကွံာ် လံာ်ပာ်ဖျါလၢအဆှၢတ့ၢ်လံအသးလၢ နတၢ်ပာ်ကီၤဃာ်တၢ်ဂ့ၢ်တၢ်ကျိၤအပူၤအံၤန့ၣ်ဧါ?</string>
     <string name="View_Report">ကကွၢ်ကီတၢ်</string>
     <string name="Delete_Report">ထူးသံကွံာ်</string>
     <string name="Paused_Report">အိၣ်ပတုာ်ဃာ်အသးလီၤ</string>
@@ -701,7 +592,6 @@
     <string name="action_open_bottom_sheet">အိးထီၣ်ကဘျံးပာ်အဖီလာ်ကတၢၢ်</string>
     <string name="action_add">ထၢနုာ်အါထီၣ်</string>
     <string name="action_go_next">လဲၤဆူညါတတီၤ</string>
-    <string name="action_move">သုးကွံာ်အီၤ</string>
     <string name="action_favorite">တၢ်လၢယဘၣ်သူၣ်ဘၣ်သး</string>
     <string name="action_unfavorite">ဃ့ၣ်လီၤကွံာ်အီၤလၢ တၢ်လၢယဘၣ်သးတဖၣ်အပူၤ</string>
     <string name="action_select">ဃုထၢထီၣ်</string>
@@ -741,15 +631,11 @@
     <string name="Settings_Ten_Attempts">ကမၤကွၢ်အဘျီ ၁၀</string>
     <string name="Settings_Twenty_Attempts">ကမၤကွၢ်အဘျီ ၂၀</string>
     <string name="Settings_Off">ပံးတံာ်</string>
-    <string name="Settings_On">အိးထီၣ်</string>
     <string name="Settings_Disabled">တၢ်တြီဃာ်တၢ်အံၤလံန့ၣ်လီၤ.</string>
-    <string name="Settings_remaining_attempts_before_deletion">တချုးလၢတၢ်ကထူးသံကွံာ်တၢ်ဂ့ၢ်တၢ်ကျိၤလၢ Tellaအဲးပ်ပူၤအံၤဒံးဘၣ်န့ၣ်, တၢ်နုာ်လီၤအိးထီၣ်တၢ်ဂ့ၢ်တၢ်ကျိၤ ကမၣ်န့ၢ်ဝဲပှဲၤဘျီလဲၣ်န့ၣ် ပာ်ဖျါထီၣ်ဘၣ်အီၤလၢ စခရံၣ်န်အမဲာ်ဖံးခိၣ်လၢအအိးထီၣ်အသး အဖီခိၣ်အံၤန့ၣ်တက့ၢ်.</string>
     <string name="Settings_failed_unlock_message_template">Your Tella data will be deleted after %1$d failed unlock attempts</string>
     <string name="Settings_feature_not_available_camouflage">တၢ်အက့ၢ်အဂီၤတခါအံၤ တၢ်သူအီၤဒီး စဲးဒွးနီၢ်ဂံၢ်အဲးပ်လၢအမၤလီၤဂာ်လီၤဘၢတၢ်အံၤတသ့ဝဲဒၣ်ဘၣ်. ဆီတလဲကွံာ်နတၢ်မၤလီၤဂာ်လီၤဘၢတၢ်အကျိၤအကျဲ ဒ်သိးနကသူဝဲ တၢ်အက့ၢ်အဂီၤတခါအံၤ ကန့ၢ်အဂီၢ်န့ၣ်တက့ၢ်.</string>
-    <string name="Auto_Upload_Report">တၢ်ဂ့ၢ်တၢ်ကျိၤအလံာ်တြံာ်လၢနဆှၢနုာ်လီၤအီၤတဖၣ်အံၤ အဘၣ်တၢ်တီၣ်ထီၣ်အီၤတဘျီဃီဒ် လံာ်ပာ်ဖျါတခါအသိးလံန့ၣ်လီၤ.</string>
     <string name="Auto_Upload_Media_Report">တၢ်ဂီၤ/တၢ်ဂီၤမူလၢ နဒိဃာ်အီၤအံၤ အဘၣ်တၢ်တီၣ်ထီၣ်ကွံာ်အီၤတဘျီဃီ ဒ်လံာ်ပာ်ဖျါတခါအသိးလံန့ၣ်လီၤ.</string>
     <string name="Auto_Upload_Recording_Report">တၢ်ကလုၢ်လၢနဖီၣ်ဃာ်အီၤအတၢ်ဂ့ၢ်တၢ်ကျိၤတဖၣ်အံၤ အဘၣ်တၢ်တီၣ်ထီၣ်အီၤတဘျီဃီ ဒ်လံာ်ပာ်ဖျါတခါအသိးလံန့ၣ်လီၤ.</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">တၢ်ဂ့ၢ်တၢ်ကျိၤအလံာ်တြံာ်လၢနဆှၢနုာ်အီၤအံၤ အဘၣ်တၢ်တီၣ်ထီၣ်ကွံာ်အီၤဒ်လံာ်ပာ်ဖျါတခါအသိးလံဒီး တၢ်ထူးသံကွံာ်အီၤတဘျီဃီလံန့ၣ်လီၤ</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">တၢ်ဂီၤ/တၢ်ဂီၤမူလၢ နဒိဃာ်အီၤအံၤ အဘၣ်တၢ်တီၣ်ထီၣ်ကွံာ်အီၤဒ် လံာ်ပာ်ဖျါတခါအသိးဝံၤလံဒီး တၢ်ထူးသံကွံာ်အီၤတဘျီဃီလံန့ၣ်လီၤ.</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">တၢ်ကလုၢ်လၢနဖီၣ်ဃာ်အီၤ အတၢ်ဂ့ၢ်တၢ်ကျိၤတဖၣ်အံၤအဘၣ်တၢ်တီၣ်ထီၣ်ကွံာ်အီၤဒ်လံာ်ပာ်ဖျါတခါအသိးဝံၤလံဒီး တၢ်ထူးသံကွံာ်အီၤတဘျီဃီလံန့ၣ်လီၤ.</string>
     <string name="Report_Available_in_Outbox">နလံာ်ပာ်ဖျါအံၤ နထံၣ်န့ၢ်အီၤသ့လၢ Outbox အပူၤလီၤ.</string>
@@ -790,13 +676,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">These are empty forms you can fill out.</string>
     <string name="background_activities">Background activities</string>
     <string name="current_background_activities">These are the activities currently ongoing in the background.</string>
-    <string name="file_encryption_in_progress">File encryption in progress</string>
     <string name="no_background_activity">There are currently no ongoing activities in the background.</string>
     <string name="encryption_in_progress">File encryption in progress</string>
     <string name="encryption_exit_prompt">There are files being encrypted in the background. Do you want to exit and lose the files?</string>
     <string name="exit_discard_files">Exit and discard files</string>
-    <string name="exit_and_discard_files">Exit and discard files</string>
-    <string name="files_being_encrypted_message">There are files being encrypted in the background. Do you want to exit and lose the files?</string>
     <string name="Home_BottomNav_Resources">Resources</string>
     <string name="Resources_DownloadedTitle">Downloaded</string>
     <string name="Resources_DownloadedEmptyMessage">You have not downloaded any resources. Tap on the “download” icon next to each resource below to get started.</string>
@@ -809,15 +692,12 @@
     <string name="Resources_DialogTitle_StopDownload">Stop download and exit?</string>
     <string name="Resources_DialogMsg_StopDownload">Your download progress will be lost. You can always come back later to download the resource again.</string>
     <string name="Resources_KeepDownloading">KEEP DOWNLOADING</string>
-    <string name="Resources_Exit">EXIT</string>
     <string name="Error_DownloadFailed">Error: Download failed</string>
     <string name="exit_and_discard_verification_info">Exit and discard verification information</string>
     <string name="recording_in_progress_exit_warning">Tella is still recording information about your device and location. If you exit, your file will not be verifiable.</string>
     <string name="exit_and_discard_info">EXIT AND DISCARD INFORMATION</string>
     <string name="back">BACK</string>
     <string name="encrypting">Encrypting</string>
-    <string name="Sensitive_Chnage_Title">⚠️ Sensitive changes in next release</string>
-    <string name="Sensitive_Chnage_Description">The next version of Tella (to be released on 15 July 2024) will include major technical improvements. These changes carry a small risk that some files are lost when updating to the new version. If you store sensitive files in Tella, we advise you to copy them to a safe place outside of Tella before the update. Tap ‘Learn More’ below for more information on the upcoming changes and guidance on how to export all files from Tella.</string>
     <string name="Learn_More">LEARN MORE</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="one">%1$d entity selected</item>
@@ -830,7 +710,6 @@
     <string name="Analytics_contribute_more_info2">visit this page.</string>
     <string name="Analytics_contribute_title">Would you like to contribute?</string>
     <string name="Analytics_contribute_description">You can opt out anytime by going to Settings.</string>
-    <string name="Analytics_contribute_info_link">For more information on how we collect data, visit this page.</string>
     <string name="Analytics_how_works_title">How it works</string>
     <string name="Analytics_how_works_description">• We use DivviUp, a privacy-respecting system for analytics. • We collect as little data as possible. • All data is anonymous and can never be linked to you.</string>
     <string name="Analytics_questions_title">Specific questions</string>
@@ -884,8 +763,6 @@
     <string name="NextCloud">Nextcloud</string>
     <string name="NextCloud_Create_New_Folder">Create new folder</string>
     <string name="NextCloud_Create_New_Folder_Description">Your reports will be uploaded to a new folder on your Nextcloud. Choose a name for this folder here.</string>
-    <string name="NextCloud_Folder_Name">Folder name</string>
-    <string name="Error_Connecting_To_Server_Msg">Error connecting to server. Please try again.</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -913,9 +790,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">Go to Nextcloud</string>
     <string name="google_drive_create_folder_description">Your reports will be uploaded to a new folder on your Google Drive. Choose a name for this folder here.</string>
     <string name="folder_name">Folder name</string>
@@ -929,7 +803,6 @@
     <string name="Collect_MediaWidget_Attach_File">Attach file</string>
     <string name="form_successfully_submitted">%1$s successfully submitted</string>
     <string name="error_file_not_found">The file you are trying to import is no longer available. Please try again.</string>
-    <string name="select_file_picker">Select a file manager</string>
     <string name="gallery_toast_fail_import_no_file_manager">No file manager app found. Please install a file manager app (like Google Files, Fossify File Manager, or any other file manager) to import files.</string>
     <string name="onboard_lock_warning_title">Don\'t lose your files</string>
     <string name="onboard_lock_warning_message">Your lock is the only way to access your Tella files. If you forget your lock, there is currently no way to recover it. Your data inside Tella will be lost forever.</string>
@@ -944,8 +817,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">Delete entity?</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">မ့ၢ်နလီၤတံၢ်လၢနအဲၣ်ဒိးထူးသံကွံာ်ဝဲဒၣ်လံာ်ကွီၣ်ဒိ ဖဲနစဲးဖီကဟၣ်ပီးလီအပူၤအံၤဧါ? သ့ၣ်ညါဘၣ်လၢ ခီဖျိလၢတၢ်အံၤအဆှၢထီၣ်တ့ၢ်ဃာ်အသးလံအဃိန့ၣ်ဒီး, တၢ်ဂ့ၢ်တၢ်ကျိၤကအိၣ်ဒံးဝဲဖဲနတၢ်ကရၢကရိအအ့ထၢၣ်နဲးပှာ်ယဲၤသန့အပူၤန့ၣ်လီၤ</string>
     <string name="Uwazi_Entity_Deleted_Toast">\"%1$s\" has been deleted.</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">Create a new Google Drive folder</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella no longer supports shared drives. To continue submitting reports to Google Drive, please create a new personal folder.</string>
     <string name="google_drive_reconnect_sheet_title">Reconnect Google Drive</string>
     <string name="google_drive_reconnect_sheet_message">This folder is no longer accessible. To continue submitting reports, please create a new folder or reconnect your account.</string>
     <string name="onboard.nearby_sharing_expl">Share files with devices near you, without an Internet connection.</string>
@@ -957,21 +828,16 @@
     <string name="connect_manually">Connect manually</string>
     <string name="show_device_information">Show your device information</string>
     <string name="device_connection_instructions">The sender needs to input the following to connect to your device.</string>
-    <string name="connect_code">Connect code</string>
     <string name="pin">PIN</string>
     <string name="port">Port</string>
     <string name="verification">Verification</string>
-    <string name="verify_sequence_match">Make sure that this sequence matches what is shown on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_sender">To ensure that the connection is safe, make sure that the sequence of numbers above matches what is shown on the recipient’s device.</string>
     <string name="nearbySharing_verifyConnection_recipient">To ensure the connection is safe, make sure the sequence of characters above matches the sequence on the sender’s device.</string>
     <string name="nearbySharing_verifyConnection_warning">If the sequences do not match, the connection may not be secure and should be discarded.</string>
     <string name="confirm_and_connect">Confirm and connect</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">Get connected</string>
-    <string name="wifi_connection_instruction">Make sure both devices are connected to the same Wi-Fi network</string>
     <string name="tips_to_connect_title">Nearby Sharing help</string>
-    <string name="tips_to_connect_body">1. The Wi-Fi network does not need to be connected to the internet. 2. You can create your own Wi-Fi network using your phone’s hotspot feature. 3. Disable any VPN connections.</string>
-    <string name="current_wifi_network">Current Wifi network</string>
     <string name="same_wifi_text">Yes, we are on the same Wi-Fi network</string>
     <string name="NearBySharing">Nearby Sharing</string>
     <string name="share_files_description">Share files with nearby devices without needing an Internet connection.</string>
@@ -982,8 +848,6 @@
     <string name="how_it_works">Nearby Sharing</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">Enter the recipient’s device information to find it on the network</string>
-    <string name="make_sure_sequence_matches">Make sure that this sequence matches what is shown on the sender’s device.</string>
-    <string name="make_sure_sequence_matches_recipient">Make sure that this sequence matches what is shown on the recipient’s device.</string>
     <string name="discard_and_start_over">Discard and start over</string>
     <string name="waiting_for_the_sender_to_share_files">Waiting for the sender to share files</string>
     <string name="prepare_upload_message">The sender is trying to send you %1$d files</string>
@@ -994,13 +858,10 @@
     <string name="your_progress_will_be_lost">Your progress will be lost.</string>
     <string name="ip_address">IP address</string>
     <string name="sender_files_rejected">Sender\'s files rejected.</string>
-    <string name="the_receiver_accepted_the_files_transfer">"The receiver accepted the files transfer "</string>
     <string name="recipient_rejected_the_files">Recipient rejected the files.</string>
     <string name="receiving_and_encrypting_files">Receiving and encrypting files</string>
     <string name="sending_files">Sending files</string>
     <string name="send_files_title">Send files</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">Location permission is required to get WiFi SSID.</string>
-    <string name="failed_to_open_location_settings">Failed to open location settings.</string>
     <string name="try_again">မၤကွၢ်ကဒီးအသီတဘျီ</string>
     <string name="stop_sharing_files">Stop sharing files?</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">Nearby Sharing will be stopped. The recipient will not have access to files that were not fully transferred.</string>
@@ -1046,15 +907,10 @@
     <string name="prepare_upload_question">Would you like to accept them?</string>
     <string name="peer_to_peer_missing_file_hash">Some files are missing a checksum and can\'t be sent. Try again later or re-add the files.</string>
     <string name="nearby_sharing_sender_transfer_content_too_large">Transfer is too large. Remove some files or shrink file sizes and try again.</string>
-    <string name="peer_to_peer_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
-    <string name="peer_to_peer_invalid_pin">Invalid PIN.</string>
     <string name="peer_to_peer_invalid_request_format">Invalid request format.</string>
     <string name="peer_to_peer_active_session_exists">A session is already active on the other device. Try again later.</string>
     <string name="peer_to_peer_server_error_try_later">Server error. Try again later.</string>
     <string name="peer_to_peer_receiver_rejected_registration">The recipient rejected the connection.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Could not start the transfer. Check your files and try again.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Another transfer may be active. Try again later.</string>
-    <string name="peer_to_peer_upload_interrupted">The transfer could not be completed. Try again later.</string>
     <string name="transfer_interrupted_title">Transfer interrupted</string>
     <string name="no_file_selected">No file selected</string>
     <string name="nearby_sharing_connection_successful">Success! Connected to device</string>
@@ -1074,19 +930,13 @@
     <string name="collect_form_geopoint_first_load_message">Please wait until the map finishes loading before selecting a location.</string>
     <string name="verification.prompt_dialog.media.file.expl">In verification mode, GPS is required to record geolocation information. Turn on GPS so Tella can record the geolocation of your media file.</string>
     <string name="collect.form_geopoint_enable_gps_dialog.expl">Enable GPS to get your location on the map.</string>
-    <string name="camera_shutter_dnd_dialog_expl">To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” mode for the Tella app.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">For added security, you can silence the shutter sound on Tella’s camera. To enable camera silent mode, please go to your device’s settings and turn on “Do Not Disturb” for the Tella app.</string>
-    <string name="camera_shutter_dnd_enable_action">Enable</string>
-    <string name="camera_shutter_dnd_disable_action">ပံးတံာ်ဃာ်</string>
     <string name="Show_Project_Url_Sheet_Title">Show project URL in settings?</string>
     <string name="Show_Project_Url_Sheet_Description">For increased security, you can hide the project URL in the Tella settings.</string>
     <string name="Show_Project_Url_Sheet_Hide_Url">Hide URL</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Show URL</string>
-    <string name="action_go_to_settings">go to settings</string>
     <string name="Show_Project_Url_Sheet_Description_Warning">WARNING: This setting is permanent. To change it, you will have to delete this Connection and start over.</string>
     <string name="qr_code_sender_show_instruction">Step 1: Show this QR code for the recipient to scan</string>
     <string name="qr_code_recipient_show_instruction">Step 2: Show this QR code for the sender to scan</string>
-    <string name="scan_recipient_qr_code">Scan recipient QR code</string>
     <string name="continue_to_step_2">Continue to step 2</string>
     <string name="qr_code_scan_sender_instruction">Step 1: Scan the sender’s QR code</string>
     <string name="connection_failed">Connection failed</string>
@@ -1170,4 +1020,36 @@
     <string name="verification_file_last_modified">Last modified</string>
     <string name="verification_network_not_mobile">The device was not on mobile data</string>
     <string name="verification_network_nearby_cells">Nearby cell towers</string>
+    <string name="collect.form_action_change.language">Change language</string>
+    <string name="collect.form_dialog.expl_change.language">Please select the language you’d like to use for viewing and submitting this form.</string>
+    <string name="camera_flash_title">Flash</string>
+    <string name="camera_grid_title">Grid</string>
+    <string name="camera_aspect_ratio_title">Aspect</string>
+    <string name="camera_aspect_ratio_settings">Choose photo aspect ratio</string>
+    <string name="camera_aspect_ratio_selected">Photo aspect ratio %1$s selected</string>
+    <string name="camera_aspect_ratio_full">Full</string>
+    <string name="camera_flash_off">Off</string>
+    <string name="camera_flash_on">On</string>
+    <string name="camera_flash_auto">Auto</string>
+    <string name="camera_more_options">More camera options</string>
+    <string name="camera_flash_settings">Choose flash mode</string>
+    <string name="camera_back_to_more_options">Back to camera options</string>
+    <string name="camera_dismiss_options">Close camera options</string>
+    <string name="camera_flash_off_description">Flash off</string>
+    <string name="camera_flash_on_description">Flash on</string>
+    <string name="camera_flash_auto_description">Automatic flash</string>
+    <string name="camera_grid_on_feedback">GRID ON</string>
+    <string name="camera_grid_off_feedback">GRID OFF</string>
+    <string name="camera_flash_off_feedback">FLASH OFF</string>
+    <string name="camera_flash_on_feedback">FLASH ON</string>
+    <string name="camera_flash_auto_feedback">FLASH AUTO</string>
+    <string name="camera_error_unavailable">Unable to start the camera. Try opening it again.</string>
+    <string name="camera_error_capture">Unable to take the photo. Please try again.</string>
+    <string name="camera_error_recording">Unable to save the recording. Please try again.</string>
+    <string name="camera_error_control">Unable to apply this camera setting. Please try again.</string>
+    <string name="camera_stop_recording">Stop recording</string>
+    <string name="camera_recording">Recording</string>
+    <string name="camera_starting_recording">Starting recording</string>
+    <string name="camera_stopping_recording">Saving recording</string>
+    <string name="camera_take_photo_while_recording">Take photo while recording</string>
 </resources>

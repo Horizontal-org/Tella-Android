@@ -13,7 +13,6 @@
     <string name="collect.blank_action_download.form">Завантажити</string>
     <string name="settings_text_empty.field">Це поле не може бути порожнім.</string>
     <string name="home_toast_back.exit">Натисніть кнопку \"Назад\" ще раз, щоб вийти з програми</string>
-    <string name="settings.docu_toast_fail.load.list.connected.servers">Виникла помилка під час завантаження списку серверів. Будь ласка, спробуйте ще раз</string>
     <string name="settings.docu_toast_fail.create.server">Виникла помилка під час створення налаштувань сервера. Будь ласка, спробуйте ще раз</string>
     <string name="settings.docu_toast_fail.update.server">Виникла помилка під час оновлення налаштувань сервера. Будь ласка, спробуйте ще раз</string>
     <string name="settings.docu_toast_fail.delete.server">Виникла помилка під час видалення налаштувань сервера. Будь ласка, спробуйте ще раз</string>
@@ -40,7 +39,6 @@
     <string name="settings.docu_field_server.url">URL-адреса сервера</string>
     <string name="collect.sent_tab.title">Надіслані</string>
     <string name="home_expl_cancel.quick.delete">Торкніться будь-де, щоб скасувати</string>
-    <string name="recorder_app.bar">Диктофон</string>
     <string name="settings.docu_field_username">Ім’я користувача</string>
     <string name="collect.draft_meta_date.updated">Оновлено: %1$s</string>
     <string name="settings.about_app.version">Версія</string>
@@ -73,13 +71,11 @@
     <string name="action_share">Поділитися</string>
     <string name="collect_toast_fail.submission.unauthorized">У вас немає прав для надсилання цієї форми. Якщо ви вважаєте, що це помилка, будь ласка, зверніться до своєї організації</string>
     <string name="gallery_toast_fail.importing.file">Виникла помилка під час імпорту файлу. Будь ласка, спробуйте ще раз</string>
-    <string name="collect.end_heading">Кінець форми</string>
     <string name="collect.end_toast_notification.form.not.sent.no.connection">Ви не під’єднані до інтернету. Спробуйте ще раз після під’єднання</string>
     <string name="collect.sent_dialog.expl_discard.unsent.form">Частина форми або вся вона не була надіслана. Ви впевнені, що хочете її відхилити?</string>
     <string name="action_discard">Відхилити</string>
     <string name="collect.end_action_submit">Надіслати</string>
     <string name="gallery_toast_fail.exporting.to.device">Виникла помилка під час експорту файлів. Будь ласка, спробуйте ще раз</string>
-    <string name="permission_dialog.expl_device.storage">Для експорту файлів Tella потребує дозволу на запис у пам’ять пристрою.</string>
     <string name="gallery_toast_fail.deleting.files">Виникла помилка під час видалення файлів. Будь ласка, спробуйте ще раз.</string>
     <plurals name="gallery_toast_files.exported">
         <item quantity="one">%1$d файл збережено на пристрій</item>
@@ -87,13 +83,10 @@
         <item quantity="many">%1$d файлів збережено на пристрій</item>
         <item quantity="other">%1$d файлів збережено на пристрій</item>
     </plurals>
-    <string name="gallery_delete.files_dialog.title">Видалити файл?</string>
-    <string name="gallery_delete.files_dialog.expl">Вибраний файл буде назавжди видалено з вашої галереї.</string>
     <string name="gallery_save.to.device_dialog.title">Зберегти в галерею пристрою?</string>
     <string name="gallery_save.to.device_dialog.expl">Це зробить ваш файл доступним поза межами Tella — у галереї вашого пристрою та для інших програм.</string>
     <string name="gallery_dialog.expl_encrypting">Шифрування</string>
     <string name="gallery_save.to.device_dialog.progress.expl">Розшифрування</string>
-    <string name="gallery_toast_fail.import">Виникла помилка під час відкриття галереї для імпорту файлів. Будь ласка, спробуйте ще раз</string>
     <string name="gallery_toast_fail.saving.file">Виникла помилка під час збереження файлу. Будь ласка, спробуйте ще раз</string>
     <string name="collect_toast_fail.attaching.file.to.form">Виникла помилка під час прикріплення файлу. Будь ласка, спробуйте ще раз</string>
     <string name="collect_toast_fail.fetch.form.from.server.unknown.error">Виникла помилка під час завантаження форми. Будь ласка, спробуйте ще раз</string>
@@ -138,12 +131,10 @@
     <string name="collect.form_dialog.action_dont.add.group">Не додавати</string>
     <string name="collect.form_select.attachment_app.bar">Вибрати файл</string>
     <string name="collect.form_geopoint_app.bar">Записати місцезнаходження</string>
-    <string name="collect.form_geopoint_marker_content.desc">Місцезнаходження записано</string>
     <string name="collect.form_geopoint_meta_latitude">Широта: %1$s</string>
     <string name="collect.form_geopoint_meta_longitude">Довгота: %1$s</string>
     <string name="collect.form_geopoint_meta_altitude">Висота: %1$s м</string>
     <string name="collect.form_geopoint_meta_accuracy">Точність: %1$s м</string>
-    <string name="collect.form_attachment_meta_file.name">Назва файлу: %s</string>
     <string name="collect.form_meta_file.size">Розмір файлу: %s</string>
     <string name="collect.form_toast_fail.load.attachment">Виникла помилка під час завантаження вкладення. Будь ласка, спробуйте ще раз</string>
     <string name="collect.form_geopoint_banner_touch.map.select.location">Утримуйте пальцем у будь-якому місці протягом 3 секунд, щоб записати положення.</string>
@@ -204,15 +195,10 @@
     <string name="collect_toast_fail.connection.too.weak">Ваше інтернет-з’єднання занадто слабке для надсилання форми. Будь ласка, спробуйте ще раз</string>
     <string name="gallery_toast_file.encrypted">Файл зашифровано</string>
     <string name="settings.docu_toast_disconnect.servers.delete">Усі форми та сервери було видалено</string>
-    <string name="collect.help_expl_not.connected.to.server">Щоб отримувати форми та надсилати дані, спочатку потрібно під’єднатися до сервера. Запитайте інформацію про сервер у вашої організації та налаштуйте його.</string>
-    <string name="collect.help_expl_odk">Якщо ви бажаєте створити власні форми, <a href="https://hzontal.org/contact/">зв’яжіться з нами</a> або скористайтеся <a href="https://opendatakit.org/help/help-for-hire/">будь-яким сервісом на базі Open Data Kit (ODK)</a></string>
-    <string name="collect.help_expl_no.internet">Якщо ви не під’єднані до інтернету, ви все одно можете заповнювати форми. Дані будуть надіслані, щойно ви з’явитеся в мережі.</string>
     <string name="collect_toast_fail.data.too.large">Вашу форму неможливо надіслати, оскільки вкладення занадто великі. Будь ласка, прикріпіть файли меншого розміру</string>
     <string name="collect.end_heading_submitting">Надсилання</string>
     <string name="collect.end_exit_dialog.expl">Якщо ви вийдете зараз, надсилання буде зупинено, але ви зможете надіслати решту файлів пізніше.</string>
-    <string name="collect.end_subheading.expl_unchecked.items">Невибрані об’єкти будуть збережені для подальшого надсилання.</string>
     <string name="collect_toast_form.saved.for.later.submission">Форму збережено для подальшого надсилання</string>
-    <string name="collect.blank_action_unpin">Відкріпити зверху</string>
     <string name="collect.blank_action_pin">Закріпити зверху</string>
     <string name="verification.prompt_dialog.expl">Режим перевірки увімкнено, але GPS вимкнено. Увімкніть GPS, щоб зафіксувати місцезнаходження ваших доказів.</string>
     <string name="verification.prompt_action_ignore">Ігнорувати</string>
@@ -270,8 +256,6 @@
     <string name="action_upload">Завантажити</string>
     <string name="collect.blank_action.desc_more.options">Більше опцій</string>
     <string name="action_next">Далі</string>
-    <string name="meter">%f м</string>
-    <string name="meter_per_second">%f м/с</string>
     <string name="tella">Tella</string>
     <string name="intro_document_protect">Документуйте та Захищайте</string>
     <string name="onboard_setup_lock">Як ви хочете заблокувати Tella?</string>
@@ -291,7 +275,6 @@
     <string name="settings.servers.title_server.settings">Сервери</string>
     <string name="settings.servers.add_server.expl">Під’єднуйтеся до серверів, щоб збирати та надсилати дані вашій організації</string>
     <string name="settings.servers_auto.upload_action">Автозавантаження на сервер</string>
-    <string name="settings.servers_auto.upload_action.expl">Завантажуйте свої файли на сервер Звітів, щойно вони будуть зняті (фото, відео, аудіо) або імпортовані в Tella.</string>
     <string name="settings.servers_auto.delete_action.expl">Якщо активовано, Tella автоматично видалятиме завантажені файли, щойно завантаження буде завершено.</string>
     <string name="settings.servers_auto.upload.server.selection">Сервер для автозавантаження</string>
     <string name="settings.servers_add.server.forms">ФОРМИ</string>
@@ -327,17 +310,10 @@
     <string name="settings.servers_remove.camouflage.method">ВИДАЛИТИ МАСКУВАННЯ</string>
     <string name="settings.servers_hide_tella_title">Приховати Tella</string>
     <string name="settings.servers_hide_tella_desc">Виберіть бажаний метод приховування Tella</string>
-    <string name="settings.servers_setup_camouflage_title">Налаштувати маскування</string>
-    <string name="settings.servers_setup_camouflage_description">Доступно два варіанти маскування. Перший — швидший, але менш безпечний; другий — менш зручний, але більш безпечний.</string>
-    <string name="settings.servers_setup_change_camouflage_title">ЗМІНИТИ НАЗВУ ТА ЗНАЧОК</string>
-    <string name="settings.servers_setup_change_camouflage_subtitle">Tella з’явиться на головному екрані з іншою назвою та значком програми</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_title">приховати за реальною програмою</string>
-    <string name="settings.servers_setup_hide_behind_camouflage_subtitle">Найбільш безпечний варіант: маскування Tella під іншу функціонуючу програму</string>
     <string name="settings.servers_setup_change_name_icon_title">ЗМІНИТИ НАЗВУ ТА ЗНАЧОК</string>
     <string name="settings.servers_setup_change_name_icon_subtitle"><b>Менш безпечно:</b> Tella з’явиться на головному екрані з іншою назвою та значком. Натискання на новий значок відкриває справжню Tella.</string>
     <string name="settings.servers_setup_hide_behind_calculator_title">приховати за програмою-калькулятором</string>
     <string name="settings.servers_setup_hide_behind_calculator_subtitle"><b>Більш безпечно:</b> Маскування Tella під реально функціонуючий калькулятор. Введіть свій PIN-код на калькуляторі, щоб розблокувати Tella.</string>
-    <string name="settings.servers_setup_hide_behind_calculator_not_possible">Маскування під Калькулятор можливе лише за умови використання PIN-коду.<font color="#D6933B"><b> Змінити блокування тут</b></font></string>
     <string name="settings.sec_change_lock_type_warning">Якщо ви зміните спосіб блокування, маскування буде вимкнено</string>
     <string name="action_continue">Продовжити</string>
     <string name="settings.camo_icamera">iCamera</string>
@@ -355,7 +331,6 @@
     <string name="settings.camo_time">Час</string>
     <string name="settings.camo_stopwatch">Секундомір</string>
     <string name="fragment_mic">Мікрофон</string>
-    <string name="mic_recording">Запис</string>
     <string name="mic_rename_recording">Перейменувати запис</string>
     <string name="recorder_toast_recording.saved">Аудіозапис збережено у файлах Tella</string>
     <string name="onboard.intro_title">Ласкаво просимо до Tella</string>
@@ -380,13 +355,11 @@
     <string name="onboard.default_btn_title_hide_tella">ЗАЛИШИТИ стандартний вигляд Tella</string>
     <string name="onboard.default_btn_subtitle_hide_tella">Tella залишиться видимою на головному екрані</string>
     <string name="onboard.title_advanced_complete">Розширене налаштування завершено!</string>
-    <string name="onboard.expl_advanced_complete">Ви завжди можете змінити свої вподобання в Налаштуваннях.</string>
     <string name="onboard.title_connected_server">Під’єднано до сервера</string>
     <string name="onboard.expl_connected_server">Ви успішно під’єднали Tella до сервера і зможете ділитися своїми даними.</string>
     <string name="onboard.expl_hide_tella_set">Ваше маскування налаштовано! Ви можете змінити його будь-коли в Налаштуваннях.</string>
     <string name="onboard.hide_behind_calculator_not_possible">Маскування під Калькулятор можливе лише за умови використання PIN-коду.</string>
     <string name="onboard.calculator_button">Вибрати калькулятор</string>
-    <string name="onboard.calculator_expl">Tella буде прихована за функціональною програмою Калькулятор. Розблокуйте Tella, ввівши свій PIN-код на калькуляторі, а потім натиснувши «=»</string>
     <string name="settings.general_recent_files_switch_title">Останні файли</string>
     <string name="settings.general_recent_files_switch_expl">Показувати попередній перегляд та ярлик до нещодавніх файлів на головному екрані Tella.</string>
     <string name="settings.general_favorite_forms_switch_title">Обрані форми</string>
@@ -395,9 +368,7 @@
     <string name="settings.sec_confirm_camouflage_desc">Щоб знову відкрити Tella, шукайте значок програми %s серед ваших програм.</string>
     <string name="settings.sec_confirm_calc_camouflage_desc">Щоб знову відкрити Tella, шукайте значок програми Калькулятор серед ваших програм. Розблокуйте Tella, ввівши свій PIN-код у Калькуляторі, а потім натиснувши «=».</string>
     <string name="settings.sec_confirm_exit_tella">Вийти з Tella</string>
-    <string name="Vault_Move_AppBar">Перемістити \"%s\"</string>
     <string name="Vault_CreateFolder_SheetAction">Створити</string>
-    <string name="ServerSettings_ServerName_ToolTip">Дайте назву вашому серверу, щоб розпізнати його, якщо ви додасте більше серверів пізніше. Це може бути назва організації, назва проєкту тощо.</string>
     <plurals name="Vault_Importing_SheetProgress">
         <item quantity="one">%s файл імпортовано</item>
         <item quantity="few">%s файли імпортовано</item>
@@ -405,28 +376,7 @@
         <item quantity="other">%s файлів імпортовано</item>
     </plurals>
     <string name="Vault_Importing_SheetTitle">Імпортування та шифрування</string>
-    <string name="Rec_Exit_SheetTitle">Зберегти запис?</string>
-    <string name="Rec_Exit_SheetText">Ваш запис не збережено. Бажаєте зберегти його перед виходом?</string>
-    <string name="Vault_AudioRecordings_AppBar">Аудіозаписи</string>
-    <string name="Vault_Encryting_SheetText">%d% завершено</string>
-    <string name="Vault_Encrypting_Cancel_SheetTitle">Скасувати шифрування та видалити файл?</string>
-    <string name="Vault_Encrypting_Cancel_SheetText">Якщо ви скасуєте, ваш файл буде втрачено</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Resume">ПРОДОВЖИТИ ШИФРУВАННЯ</string>
-    <string name="Vault_Encrypting_Cancel_SheetAction_Delete">ВИДАЛИТИ ФАЙЛ</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetTitle">Змінити спосіб блокування та видалити маскування?</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetText">Ваше поточне маскування під Калькулятор сумісне лише з PIN-кодом. Якщо ви зміните спосіб блокування, Tella більше не буде замаскована і стане видимою на головному екрані вашого телефону.</string>
-    <string name="SettingSec_ChangeLock_WarningCalc_SheetAction_Remove">ВИДАЛИТИ МАСКУВАННЯ</string>
-    <string name="SettingsCamo_EnterLock_Password">Введіть пароль, щоб змінити метод маскування</string>
-    <string name="settings.gen_select_about">Про програму та Довідка</string>
     <string name="settings.gen_select_language">Мова</string>
-    <string name="home_action.desc_quick.exit">Вихід</string>
-    <string name="settings.camo_camera4">Камера</string>
-    <string name="settings.camo_camera3">CameraPro</string>
-    <string name="settings.camo_camera2">SuperCam</string>
-    <string name="settings.camo_camera1">EasyCam</string>
-    <string name="settings.camo_weather3">Погода зараз</string>
-    <string name="settings.camo_weather2">Місцева погода</string>
-    <string name="settings.camo_weather1">Погода</string>
     <string name="settings.docu_add.server_dialog.select_tella_web">Tella Web</string>
     <string name="settings.docu_add.server_dialog.select_tella_uwazi">Uwazi</string>
     <string name="collect.outbox_tab.title">Вихідні</string>
@@ -437,7 +387,6 @@
     <string name="Uwazi_Action_FillEntity">Створити сутність</string>
     <string name="Uwazi_Action_RemoveTemplate">Видалити шаблон</string>
     <string name="Uwazi_Subtitle_RemoveTemplate">Ви впевнені, що хочете видалити цей шаблон?</string>
-    <string name="UWAZI_Language_Header_Title">Мова Uwazi</string>
     <string name="Uwazi_Language_Screen_Description">Ця колекція Uwazi доступна кількома мовами. Будь ласка, виберіть мову, якою ви хочете завантажити шаблони.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Expl">Показувати ярлики до ваших обраних шаблонів на головному екрані Tella.</string>
     <string name="Uwazi_General_Favorite_Template_Switch_Title">Обрані шаблони</string>
@@ -447,10 +396,8 @@
     <string name="Uwazi_Draft_Entities_Empty_Description">У вас немає чернеток сутностей.</string>
     <string name="Uwazi_Action_Save_Draft">Зберегти чернетку</string>
     <string name="Uwazi_Subtitle_RemoveDraft">Ви впевнені, що хочете видалити цю чернетку?</string>
-    <string name="Uwazi_Form_MediaHeader">Прикріплений файл</string>
     <string name="Uwazi_EntryInstance_SavedInfo">Сутність збережено як чернетку.</string>
     <string name="Uwazi_Action_EditDraft">Редагувати чернетку</string>
-    <string name="Uwazi_Action_RemoveDraft">Видалити чернетку</string>
     <string name="Uwazi_Submitted_Entity_Header_Title">Підсумок</string>
     <string name="Uwazi_Action_ViewEntity">Переглянути сутність</string>
     <string name="Uwazi_Action_DeleteEntity">Видалити сутність</string>
@@ -471,7 +418,6 @@
     <string name="Uwazi_MiltiFileWidget_Hide">Приховати файли</string>
     <string name="Uwazi_MiltiFileWidget_Help">Виберіть стільки файлів, скільки забажаєте</string>
     <string name="Uwazi_WidgetMedia_Select_Text">Виберіть відео- або аудіофайл</string>
-    <string name="Uwazi_WidgetMedia_Select_Photos_Text">Вибрати фото</string>
     <string name="Uwazi_WidgetMedia_Description_Text">Прикріпити відео- або аудіофайл</string>
     <string name="Uwazi_WidgetImage_Select_Text">Вибрати файл зображення</string>
     <string name="Uwazi_WidgetImage_Select_Description_Text">Прикріпити файл зображення</string>
@@ -479,7 +425,6 @@
     <string name="Uwazi_WidgetMedia_Take_Photo">Зробити фото камерою</string>
     <string name="Uwazi_WidgetMedia_Select_From_Tella">Вибрати з файлів Tella</string>
     <string name="Uwazi_WidgetMedia_Select_From_Device">Вибрати з вашого пристрою</string>
-    <string name="Uwazi_Widget_Sheet_Description">Виберіть, як ви хочете додати файли</string>
     <string name="Uwazi_Entity_Error_Response_Mandatory">Це поле є обов’язковим.</string>
     <string name="Uwazi_Server_Title">Сервер :</string>
     <string name="Uwazi_Template_Title">Шаблон :</string>
@@ -493,12 +438,10 @@
     <string name="Uwazi_MiltiFileWidget_SelectPdfFiles">Вибрати PDF-файли</string>
     <string name="Uwazi_MiltiFileWidget_PrimaryDocuments">Основні документи</string>
     <string name="Uwazi_MiltiFileWidget_AttachMenyPdfFiles">Прикріпіть стільки PDF-файлів, скільки забажаєте</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddPdfFiles">Виберіть, як ви хочете додати PDF-файли</string>
     <string name="Uwazi_MiltiFileWidget_SupportingFiles">Супровідні файли</string>
     <string name="Uwazi_Drafts_Header_Text">Це сутності, які ви ще не надіслали. Натисніть на сутність, щоб продовжити роботу над нею.</string>
     <string name="Uwazi_Outbox_Header_Text">Це сутності, готові до надсилання або надіслані частково.</string>
     <string name="Uwazi_Submitted_Header_Text">Це сутності, які ви вже надіслали.</string>
-    <string name="Uwazi_MiltiFileWidget_ChooseHowToAddFiles">Виберіть, як ви хочете додати файли</string>
     <string-array name="Uwazi_Language_Array">
         <item>Англійська</item>
         <item>العربية</item>
@@ -588,70 +531,17 @@
     <string name="settings.serv_add.server.selection_dialog.description">Якщо ви не впевнені, будь ласка, запитайте у вашій організації.</string>
     <string name="Timeout_Warning_Title">Попередження</string>
     <string name="Timeout_Warning_Description">Для виконання цієї дії Tella залишатиметься розблокованою протягом 3 хвилин.</string>
-    <string name="onboard_setup_text">Як ви хочете налаштувати Tella?</string>
-    <string name="onboard_full_setup">ПОВНЕ НАЛАШТУВАННЯ</string>
-    <string name="onboard_quick_setup">ШВИДКЕ НАЛАШТУВАННЯ</string>
-    <string name="onboard_setup_explore_custom">Вивчити можливості та повністю налаштувати програму під себе</string>
-    <string name="onboard_setup_start">Встановити блокування та розпочати роботу негайно</string>
-    <string name="onboard_setup_customization">Маєте код або файл налаштувань?</string>
     <string name="settings.camo_clock">Годинник</string>
     <string name="onboard.intro_organization_code">Я маю код від моєї організації</string>
-    <string name="onboard.customization_title">Налаштування</string>
-    <string name="onboard.customization_subtitle">Введіть ваш код налаштування</string>
-    <string name="onboard.customization_expl">Ваша організація може надати код для налаштування Tella відповідно до їхніх параметрів.</string>
-    <string name="upload_toast_fail.finding.metadata.to.upload">Виникла помилка під час пошуку інформації для перевірки файлу. Будь ласка, спробуйте ще раз</string>
-    <string name="upload_toast.fail.finding.file.to.upload">Виникла помилка під час пошуку файлу для завантаження. Будь ласка, спробуйте ще раз</string>
-    <string name="gallery_app.bar">Галерея</string>
-    <string name="home_gallery.button">Галерея</string>
-    <string name="onboarding_action_create.pattern">Створити графічний ключ</string>
-    <string name="permission_dialog.expl_mic">Для запису аудіо Tella потрібен дозвіл на доступ до вашого мікрофона.</string>
-    <string name="home_action.expl_camera">Натисніть будь-де, щоб відкрити камеру</string>
-    <string name="gallery_toast_file.imported.from.device">Файл додано до вашої галереї</string>
     <string name="permission_dialog.expl_camera.mic">Для зйомки фото, відео та запису аудіо Tella потрібен доступ до камери та мікрофона.</string>
-    <string name="permission_dialog.expl_camera">Для зйомки фото та відео Tella потрібен дозвіл на доступ до вашої камери.</string>
-    <string name="gallery_subheading_show">Показати</string>
-    <string name="gallery_list.item_show.all.files">Усі</string>
-    <string name="gallery_list.items_show.only.photos">Фото</string>
-    <string name="gallery_list.items_show.only.videos">Відео</string>
-    <string name="gallery_list.items_show.only.audio">Аудіозаписи</string>
-    <string name="onboard.camo_heading">Маскування</string>
-    <string name="settings.camo_calculator1">Проста математика</string>
-    <string name="settings.docu_dialog.action_hide">Приховати</string>
-    <string name="settings.docu_auto.upload.server.selection_select">Сервер</string>
-    <string name="upload_dialog.title_select.server">Вибір сервера</string>
-    <string name="settings.docu_connect.to.servers_enable_action">Під’єднатися до серверів</string>
-    <string name="settings.docu_connect.to.servers_enable_action.expl">Керуйте під’єднанням до серверів для надсилання ваших матеріалів.</string>
-    <string name="settings.docu_disable.servers_dialog.title">Від’єднати сервери</string>
-    <string name="settings.docu_connect.to.servers_disable_dialog.expl">Бажаєте видалити підключення до серверів повністю чи просто приховати їх? Приховування збереже інформацію про сервери у пам\'яті, щоб ви могли легко відновити підключення та надсилати дані на сервери.</string>
-    <string name="settings.docu_delete.auto.server_dialog.expl">Якщо ви видалите цей сервер, ваші файли більше не будуть завантажуватися автоматично.</string>
-    <string name="settings.docu_auto.upload_action">Автозавантаження</string>
-    <string name="settings.docu_auto.delete_action.expl">Tella автоматично видалятиме файли з вашого пристрою, щойно вони будуть завантажені на сервер.</string>
-    <string name="settings.docu_delete.upload.server_dialog.expl">Ви більше не зможете завантажувати файли на цей сервер.</string>
     <plurals name="upload.main_meta_number.of.files">
         <item quantity="one">Один файл</item>
         <item quantity="few">%d файли</item>
         <item quantity="many">%d файлів</item>
         <item quantity="other">%d файлів</item>
     </plurals>
-    <string name="upload.main_meta_number.of.files_with_average" formatted="false">Завантажено %d/%d МБ</string>
-    <plurals name="upload.main_meta_number.of.files.uploaded">
-        <item quantity="one">Завантажено %d файл</item>
-        <item quantity="few">Завантажено %d файли</item>
-        <item quantity="many">Завантажено %d файлів</item>
-        <item quantity="other">Завантажено %d файлів</item>
-    </plurals>
-    <plurals name="upload.main_meta_minutes.left">
-        <item quantity="one">залишилася %d хвилина</item>
-        <item quantity="few">залишилося %d хвилини</item>
-        <item quantity="many">залишилося %d хвилин</item>
-        <item quantity="other">залишилося %d хвилин</item>
-    </plurals>
     <string name="settings.select_customization">Налаштування</string>
-    <string name="Uwazi_Send_Header_Title">Кінець сутності</string>
-    <string name="Uwazi_Send_Entity_Title">Кінець сутності</string>
     <string name="action_yes_in">ТАК, Я З ВАМИ!</string>
-    <string name="clean_insights.signed_for_days">Ви зареєструвалися, щоб поділитися своїми даними..</string>
-    <string name="Javarosa_Upgrade_Warning_Description">Ми оновили деякі бібліотеки Tella, тому нам потрібно повторно завантажити всі форми.</string>
     <string name="Javarosa_Upgrade_Toast">Будь ласка, зачекайте, поки ми оновлюємо Форми.</string>
     <string name="Settings_Reports_Choose_Credentials">Чи є у вас ім’я користувача та пароль?</string>
     <string name="Server_Connect_Icon">зображення під’єднання до сервера</string>
@@ -665,8 +555,6 @@
     <string name="Setting_Reports_Share_Information_Description">Додавайте інформацію про ваш пристрій і місцезнаходження під час надсилання звітів, щоб ваші файли можна було перевірити.</string>
     <string name="Setting_Reports_Background_Upload">Фонове завантаження</string>
     <string name="Setting_Reports_Background_Upload_Description">Продовжуйте завантажувати звіти під час виконання інших завдань або після виходу з Tella. УВАГА: якщо цю функцію увімкнено, Tella залишатиметься розблокованою до повного завершення завантаження всіх звітів.</string>
-    <string name="Setting_Reports_Settings_Completed">Розширені налаштування завершено</string>
-    <string name="Setting_Reports_Settings_Completed_Description">Ви завжди можете змінити параметри Звітів у налаштуваннях Tella.</string>
     <string name="Drafts_Reports_Empty_Message">Ваша скринька Чернетки наразі порожня. Звіти, які ви ще не надіслали, з’являться тут.</string>
     <string name="Outbox_Reports_Empty_Message">Ваша скринька Вихідні наразі порожня. Звіти, готові до надсилання, з’являться тут.</string>
     <string name="Submitted_Reports_Empty_Message">У вас немає надісланих звітів.</string>
@@ -684,7 +572,6 @@
     <string name="File_Uploaded_on">Завантажено:</string>
     <string name="File_Uploaded">завантажено</string>
     <string name="Delete_Report_Confirmation">Ви впевнені, що хочете видалити цей звіт?</string>
-    <string name="Delete_Submitted_Report_Confirmation">Ви впевнені, що хочете видалити цей надісланий звіт зі своїх записів?</string>
     <string name="View_Report">Переглянути</string>
     <string name="Delete_Report">Видалити</string>
     <string name="Paused_Report">Призупинено</string>
@@ -725,7 +612,6 @@
     <string name="action_open_bottom_sheet">відкрити нижню панель</string>
     <string name="action_add">додати</string>
     <string name="action_go_next">йти далі</string>
-    <string name="action_move">перемістити</string>
     <string name="action_favorite">додати в обране</string>
     <string name="action_unfavorite">видалити з обраного</string>
     <string name="action_select">вибрати</string>
@@ -765,15 +651,11 @@
     <string name="Settings_Ten_Attempts">10 спроб</string>
     <string name="Settings_Twenty_Attempts">20 спроб</string>
     <string name="Settings_Off">Вимкнено</string>
-    <string name="Settings_On">Увімкнено</string>
     <string name="Settings_Disabled">Деактивовано</string>
-    <string name="Settings_remaining_attempts_before_deletion">На екрані розблокування показувати кількість невдалих спроб, що залишилися до того, як увесь вміст Tella буде видалено</string>
     <string name="Settings_failed_unlock_message_template">Ваш вміст у Tella буде видалено після %1$d невдалих спроб розблокування</string>
     <string name="Settings_feature_not_available_camouflage">Ця функція недоступна з маскуванням під калькулятор. Змініть маскування, щоб увімкнути цю функцію.</string>
-    <string name="Auto_Upload_Report">Імпортовані файли було автоматично завантажено як звіт.</string>
     <string name="Auto_Upload_Media_Report">Зроблені фото/відео було автоматично завантажено як звіт.</string>
     <string name="Auto_Upload_Recording_Report">Створений запис було автоматично завантажено як звіт.</string>
-    <string name="Auto_Upload_Imported_Report_And_Deleted">Імпортовані файли було завантажено як звіт і автоматично видалено з пристрою.</string>
     <string name="Auto_Upload_Media_Imported_Report_And_Deleted">Зроблені фото/відео було завантажено як звіт і автоматично видалено з пристрою.</string>
     <string name="Auto_Upload_Recording_Imported_Report_And_Deleted">Створений запис було завантажено як звіт і автоматично видалено з пристрою.</string>
     <string name="Report_Available_in_Outbox">Ваш звіт доступний у скриньці Вихідні</string>
@@ -814,13 +696,10 @@
     <string name="Forms_BlankSubheadingDownloadedForms">Це порожні форми, які ви можете заповнити.</string>
     <string name="background_activities">Фонові процеси</string>
     <string name="current_background_activities">Процеси, що наразі виконуються у фоновому режимі.</string>
-    <string name="file_encryption_in_progress">Триває шифрування файлів</string>
     <string name="no_background_activity">Наразі немає активних фонових процесів.</string>
     <string name="encryption_in_progress">Триває шифрування файлів</string>
     <string name="encryption_exit_prompt">Файли шифруються у фоновому режимі. Ви дійсно хочете вийти і втратити ці файли?</string>
     <string name="exit_discard_files">Вийти та видалити файли</string>
-    <string name="exit_and_discard_files">Вийти та видалити файли</string>
-    <string name="files_being_encrypted_message">Файли шифруються у фоновому режимі. Ви дійсно хочете вийти і втратити ці файли?</string>
     <string name="Home_BottomNav_Resources">Ресурси</string>
     <string name="Resources_DownloadedTitle">Завантажено</string>
     <string name="Resources_DownloadedEmptyMessage">Ви ще не завантажили жодного ресурсу. Натисніть на значок Завантажити поруч із ресурсом нижче, щоб розпочати.</string>
@@ -833,15 +712,12 @@
     <string name="Resources_DialogTitle_StopDownload">Зупинити завантаження та вийти?</string>
     <string name="Resources_DialogMsg_StopDownload">Прогрес завантаження буде втрачено. Ви завжди зможете повернутися пізніше, щоб завантажити ресурс знову.</string>
     <string name="Resources_KeepDownloading">ПРОДОВЖИТИ ЗАВАНТАЖЕННЯ</string>
-    <string name="Resources_Exit">ВИЙТИ</string>
     <string name="Error_DownloadFailed">Помилка: завантаження перервано</string>
     <string name="exit_and_discard_verification_info">Вийти та видалити інформацію для перевірки</string>
     <string name="recording_in_progress_exit_warning">Tella все ще записує інформацію про ваш пристрій і місцезнаходження. Якщо ви вийдете, ваш файл неможливо буде перевірити на справжність.</string>
     <string name="exit_and_discard_info">ВИЙТИ ТА ВИДАЛИТИ ІНФОРМАЦІЮ</string>
     <string name="back">НАЗАД</string>
     <string name="encrypting">Шифрування</string>
-    <string name="Sensitive_Chnage_Title">⚠️ Важливі зміни у наступному випуску</string>
-    <string name="Sensitive_Chnage_Description">Наступна версія Tella (реліз 15 липня 2024 року) міститиме суттєві технічні покращення. Ці зміни несуть невеликий ризик втрати деяких файлів під час оновлення. Якщо ви зберігаєте важливі файли в Tella, радимо скопіювати їх у безпечне місце за межами програми перед оновленням. Натисніть «Дізнатися більше» нижче для отримання детальної інформації про майбутні зміни та інструкцій щодо експорту всіх файлів із Tella.</string>
     <string name="Learn_More">ДІЗНАТИСЯ БІЛЬШЕ</string>
     <plurals name="Uwazi_RelationShipWidget_EntitiesAttached">
         <item quantity="one">Вибрано %1$d сутність</item>
@@ -856,7 +732,6 @@
     <string name="Analytics_contribute_more_info2">відвідайте цю сторінку.</string>
     <string name="Analytics_contribute_title">Бажаєте допомогти нам?</string>
     <string name="Analytics_contribute_description">Ви можете відмовитися будь-коли в налаштуваннях.</string>
-    <string name="Analytics_contribute_info_link">Для отримання додаткової інформації про те, як ми збираємо інформацію, відвідайте цю сторінку.</string>
     <string name="Analytics_how_works_title">Як це працює</string>
     <string name="Analytics_how_works_description">• Ми використовуємо DivviUp — систему аналітики, що поважає приватність.• Ми збираємо якомога менше інформації.• Уся інформація анонімна і ніколи не може бути пов’язана з вами.</string>
     <string name="Analytics_questions_title">Специфічні питання</string>
@@ -910,8 +785,6 @@
     <string name="NextCloud">Nextcloud</string>
     <string name="NextCloud_Create_New_Folder">Створити нову папку</string>
     <string name="NextCloud_Create_New_Folder_Description">Ваші звіти будуть завантажені в нову папку на вашому Nextcloud. Виберіть назву для цієї папки тут.</string>
-    <string name="NextCloud_Folder_Name">Назва папки</string>
-    <string name="Error_Connecting_To_Server_Msg">Помилка під’єднання до сервера. Будь ласка, спробуйте ще раз.</string>
     <string name="ssl_validator_reason_cert_not_trusted" translatable="false">- The server certificate is not trusted</string>
     <string name="ssl_validator_reason_cert_expired" translatable="false">- The server certificate expired</string>
     <string name="ssl_validator_reason_cert_not_yet_valid" translatable="false">- The server certificate valid dates are in the future</string>
@@ -939,9 +812,6 @@
     <string name="ssl_validator_null_cert" translatable="false">The certificate could not be shown.</string>
     <string name="ssl_validator_no_info_about_error" translatable="false">- No information about the error</string>
     <string name="ssl_validator_header" translatable="false">The identity of the server could not be verified</string>
-    <string name="login_data_own_scheme" translatable="false">nc</string>
-    <string name="anonymous_account_type" translatable="false">AnonymousAccountType</string>
-    <string name="auth_unsupported_multiaccount" translatable="false">%1$s does not support multiple accounts</string>
     <string name="go_to_nextcloud">Перейти до Nextcloud</string>
     <string name="google_drive_create_folder_description">Ваші звіти будуть завантажені в нову папку на вашому Google Диску. Виберіть назву для цієї папки тут.</string>
     <string name="folder_name">Назва папки</string>
@@ -955,7 +825,6 @@
     <string name="Collect_MediaWidget_Attach_File">Прикріпити файл</string>
     <string name="form_successfully_submitted">%1$s успішно надіслано</string>
     <string name="error_file_not_found">Файл, який ви намагаєтеся імпортувати, більше не доступний. Будь ласка, спробуйте ще раз.</string>
-    <string name="select_file_picker">Виберіть файловий менеджер</string>
     <string name="gallery_toast_fail_import_no_file_manager">Програму файлового менеджера не знайдено. Будь ласка, встановіть файловий менеджер (наприклад, Google Files, Fossify або будь-який інший), щоб імпортувати файли.</string>
     <string name="onboard_lock_warning_title">Не втратьте свої файли</string>
     <string name="onboard_lock_warning_message">Ваше блокування — це єдиний спосіб отримати доступ до ваших файлів Tella.</string>
@@ -970,8 +839,6 @@
     <string name="Uwazi_DeleteEntity_SheetTitle">Видалити сутність?</string>
     <string name="Uwazi_Subtitle_RemoveSubmittedEntity">Ви впевнені, що хочете видалити це зі свого пристрою? Зауважте, що оскільки дані вже надіслано, вони залишаться на сервері вашої організації.</string>
     <string name="Uwazi_Entity_Deleted_Toast">\"%1$s\" видалено.</string>
-    <string name="google_drive_shared_drive_migration_sheet_title">Створіть нову папку на Google Диску</string>
-    <string name="google_drive_shared_drive_migration_sheet_message">Tella більше не підтримує спільні диски. Щоб продовжити надсилання звітів на Google Диск, будь ласка, створіть нову особисту папку.</string>
     <string name="google_drive_reconnect_sheet_title">Повторно під’єднайте Google Диск</string>
     <string name="google_drive_reconnect_sheet_message">Ця папка більше не доступна. Щоб продовжити надсилання звітів, будь ласка, створіть нову папку або перепідключіть свій обліковий запис.</string>
     <string name="onboard.nearby_sharing_expl">За допомогою функції Обмін поблизу надсилайте файли людям поблизу без підключення до Інтернету.</string>
@@ -983,21 +850,16 @@
     <string name="connect_manually">Під’єднатися вручну</string>
     <string name="show_device_information">Показати інформацію про ваш пристрій</string>
     <string name="device_connection_instructions">Відправнику потрібно ввести наступні параметри, щоб під’єднатися до вашого пристрою.</string>
-    <string name="connect_code">Код під’єднання</string>
     <string name="pin">PIN-код</string>
     <string name="port">Порт</string>
     <string name="verification">Перевірка</string>
-    <string name="verify_sequence_match">Переконайтеся, що ця послідовність збігається з тією, що відображається на пристрої відправника.</string>
     <string name="nearbySharing_verifyConnection_sender">Щоб переконатися у безпеці підключення, перевірте, чи збігається наведена вище послідовність чисел із тими, що відображаються на пристрої отримувача.</string>
     <string name="nearbySharing_verifyConnection_recipient">Щоб переконатися у безпеці підключення, перевірте, чи збігається наведена вище послідовність символів із послідовністю на пристрої відправника.</string>
     <string name="nearbySharing_verifyConnection_warning">Якщо послідовності не збігаються, підключення може бути небезпечним і його слід скинути.</string>
     <string name="confirm_and_connect">Підтвердити та підключитися</string>
     <string name="wifi">Wi-Fi</string>
     <string name="get_connected">Підключитися</string>
-    <string name="wifi_connection_instruction">Переконайся, що обидва пристрої підключені до однієї мережі Wi-Fi</string>
     <string name="tips_to_connect_title">Довідка Обмін поблизу</string>
-    <string name="tips_to_connect_body">1. Мережа Wi-Fi не обов’язково повинна мати доступ до інтернету. 2. Ви можете створити власну мережу Wi-Fi, скориставшись функцією точки доступу на вашому телефоні. 3. Вимкніть будь-які VPN-з’єднання.</string>
-    <string name="current_wifi_network">Поточна мережа Wi-Fi</string>
     <string name="same_wifi_text">Так, ми в одній мережі Wi-Fi</string>
     <string name="NearBySharing">Обмін поблизу</string>
     <string name="share_files_description">Діліться файлами з пристроями поблизу без під’єднання до інтернету. 1. Обидва пристрої мають бути в одній мережі Wi-Fi. 2. Переконайтеся, що ви довіряєте особі, з якою ділитеся файлами.</string>
@@ -1008,8 +870,6 @@
     <string name="how_it_works">Обмін поблизу</string>
     <string name="peerToPeer_documentation_url" translatable="false">https://tella-app.org/nearby-sharing/</string>
     <string name="enter_recipient_info">Введіть інформацію про пристрій отримувача, щоб знайти його в мережі</string>
-    <string name="make_sure_sequence_matches">Переконайтеся, що ця послідовність збігається з тією, що відображається на пристрої відправника.</string>
-    <string name="make_sure_sequence_matches_recipient">Переконайтеся, що ця послідовність збігається з тією, що відображається на пристрої отримувача.</string>
     <string name="discard_and_start_over">Скасувати та почати спочатку</string>
     <string name="waiting_for_the_sender_to_share_files">Очікування відправника для передачі файлів</string>
     <string name="prepare_upload_message">Відправник намагається надіслати вам %1$d файл(ів)</string>
@@ -1020,13 +880,10 @@
     <string name="your_progress_will_be_lost">Ваш прогрес буде втрачено.</string>
     <string name="ip_address">IP-адреса</string>
     <string name="sender_files_rejected">Файли відправника відхилено.</string>
-    <string name="the_receiver_accepted_the_files_transfer">"Отримувач підтвердив передачу файлів "</string>
     <string name="recipient_rejected_the_files">Отримувач відхилив файли.</string>
     <string name="receiving_and_encrypting_files">Отримання та шифрування файлів</string>
     <string name="sending_files">Надсилання файлів</string>
     <string name="send_files_title">Надіслати файли</string>
-    <string name="location_permission_is_required_to_get_wifi_ssid">Дозвіл на доступ до місцезнаходження потрібен для отримання назви (SSID) мережі Wi-Fi.</string>
-    <string name="failed_to_open_location_settings">Не вдалося відкрити налаштування місцезнаходження.</string>
     <string name="try_again">Спробувати ще раз</string>
     <string name="stop_sharing_files">Припинити обмін файлами?</string>
     <string name="nearby_sharing_will_be_stopped_the_recipient_will_not_have_access_to_files_that_were_not_fully_transferred">Обмін поблизу буде зупинено. Отримувач не матиме доступу до файлів, які не було передано повністю.</string>
@@ -1078,15 +935,10 @@
     <string name="prepare_upload_question">Бажаєте прийняти їх?</string>
     <string name="peer_to_peer_missing_file_hash">Деякі файли не мають контрольної суми і не можуть бути надіслані. Спробуйте пізніше або додайте файли повторно.</string>
     <string name="nearby_sharing_sender_transfer_content_too_large">Обсяг передачі занадто великий. Вилучіть деякі файли або зменшіть їхній розмір і спробуйте знову.</string>
-    <string name="peer_to_peer_error_too_many_requests">Забагато запитів. Зачекайте трохи та спробуйте знову.</string>
-    <string name="peer_to_peer_invalid_pin">Недійсний PIN-код.</string>
     <string name="peer_to_peer_invalid_request_format">Недійсний формат запиту.</string>
     <string name="peer_to_peer_active_session_exists">Сесія вже активна на іншому пристрої. Спробуйте пізніше.</string>
     <string name="peer_to_peer_server_error_try_later">Помилка сервера. Спробуйте пізніше.</string>
     <string name="peer_to_peer_receiver_rejected_registration">Отримувач відхилив з\'єднання.</string>
-    <string name="peer_to_peer_prepare_invalid_data">Не вдалося розпочати передавання файлів. Перевірте їх і спробуйте знову.</string>
-    <string name="peer_to_peer_prepare_session_conflict">Можливо, зараз виконується інше передавання. Спробуйте пізніше.</string>
-    <string name="peer_to_peer_upload_interrupted">Не вдалося завершити передавання. Спробуйте пізніше.</string>
     <string name="transfer_interrupted_title">Передавання перервано</string>
     <string name="no_file_selected">Файл не вибрано</string>
     <string name="nearby_sharing_connection_successful">Успішно! З\'єднано з пристроєм</string>
@@ -1106,19 +958,13 @@
     <string name="collect_form_geopoint_first_load_message">Зачекайте, поки карта завантажиться, перш ніж вибирати розташування.</string>
     <string name="verification.prompt_dialog.media.file.expl">У режимі перевірки для запису геоданих потрібен GPS. Увімкніть GPS, щоб Tella могла записати місцезнаходження вашого медіафайлу.</string>
     <string name="collect.form_geopoint_enable_gps_dialog.expl">Увімкніть GPS, щоб відобразити ваше місцезнаходження на карті.</string>
-    <string name="camera_shutter_dnd_dialog_expl">Щоб увімкнути беззвучний режим камери, перейдіть у налаштування пристрою та увімкніть режим «Не турбувати» для додатка Tella.</string>
-    <string name="camera_shutter_dnd_camera_dialog_expl">Для додаткової безпеки ви можете вимкнути звук клацання камери в Tella. Щоб перевести камеру в беззвучний режим, перейдіть у налаштування пристрою та увімкніть «Не турбувати» для додатка Tella.</string>
-    <string name="camera_shutter_dnd_enable_action">Увімкнути</string>
-    <string name="camera_shutter_dnd_disable_action">Вимкнути</string>
     <string name="Show_Project_Url_Sheet_Title">Показувати URL-адресу проєкту в налаштуваннях?</string>
     <string name="Show_Project_Url_Sheet_Description">Для підвищення безпеки можна приховати URL-адресу проєкту в налаштуваннях Tella.</string>
     <string name="Show_Project_Url_Sheet_Hide_Url">Приховати URL</string>
     <string name="Show_Project_Url_Sheet_Show_Url">Показати URL</string>
-    <string name="action_go_to_settings">перейти в налаштування</string>
     <string name="Show_Project_Url_Sheet_Description_Warning">ПОПЕРЕДЖЕННЯ: Ця опція є незворотною. Щоб змінити її, вам доведеться видалити це з\'єднання та почати спочатку.</string>
     <string name="qr_code_sender_show_instruction">Крок 1: Покажіть цей QR-код одержувачу для сканування</string>
     <string name="qr_code_recipient_show_instruction">Крок 2: Покажіть цей QR-код відправнику для сканування</string>
-    <string name="scan_recipient_qr_code">Відсканувати QR-код одержувача</string>
     <string name="continue_to_step_2">Перейти до кроку 2</string>
     <string name="qr_code_scan_sender_instruction">Крок 1: Відскануйте QR-код відправника</string>
     <string name="connection_failed">Помилка з\'єднання</string>
@@ -1202,4 +1048,36 @@
     <string name="verification_file_last_modified">Останній раз оновлено</string>
     <string name="verification_network_not_mobile">The device was not on mobile data</string>
     <string name="verification_network_nearby_cells">Nearby cell towers</string>
+    <string name="collect.form_action_change.language">Change language</string>
+    <string name="collect.form_dialog.expl_change.language">Please select the language you’d like to use for viewing and submitting this form.</string>
+    <string name="camera_flash_title">Flash</string>
+    <string name="camera_grid_title">Grid</string>
+    <string name="camera_aspect_ratio_title">Aspect</string>
+    <string name="camera_aspect_ratio_settings">Choose photo aspect ratio</string>
+    <string name="camera_aspect_ratio_selected">Photo aspect ratio %1$s selected</string>
+    <string name="camera_aspect_ratio_full">Full</string>
+    <string name="camera_flash_off">Off</string>
+    <string name="camera_flash_on">On</string>
+    <string name="camera_flash_auto">Auto</string>
+    <string name="camera_more_options">More camera options</string>
+    <string name="camera_flash_settings">Choose flash mode</string>
+    <string name="camera_back_to_more_options">Back to camera options</string>
+    <string name="camera_dismiss_options">Close camera options</string>
+    <string name="camera_flash_off_description">Flash off</string>
+    <string name="camera_flash_on_description">Flash on</string>
+    <string name="camera_flash_auto_description">Automatic flash</string>
+    <string name="camera_grid_on_feedback">GRID ON</string>
+    <string name="camera_grid_off_feedback">GRID OFF</string>
+    <string name="camera_flash_off_feedback">FLASH OFF</string>
+    <string name="camera_flash_on_feedback">FLASH ON</string>
+    <string name="camera_flash_auto_feedback">FLASH AUTO</string>
+    <string name="camera_error_unavailable">Unable to start the camera. Try opening it again.</string>
+    <string name="camera_error_capture">Unable to take the photo. Please try again.</string>
+    <string name="camera_error_recording">Unable to save the recording. Please try again.</string>
+    <string name="camera_error_control">Unable to apply this camera setting. Please try again.</string>
+    <string name="camera_stop_recording">Stop recording</string>
+    <string name="camera_recording">Recording</string>
+    <string name="camera_starting_recording">Starting recording</string>
+    <string name="camera_stopping_recording">Saving recording</string>
+    <string name="camera_take_photo_while_recording">Take photo while recording</string>
 </resources>
