@@ -15,6 +15,8 @@ import org.horizontal.tella.mobile.databinding.DialogCollectFormLanguageBinding
 import org.horizontal.tella.mobile.odk.OdkLanguages
 import org.horizontal.tella.mobile.views.adapters.uwazi.LanguageSelectorAdapter
 import org.horizontal.tella.mobile.views.adapters.uwazi.ViewLanguageItem
+import java.text.Collator
+import java.util.Locale
 
 class CollectFormLanguageDialogFragment : AppCompatDialogFragment() {
 
@@ -86,8 +88,18 @@ class CollectFormLanguageDialogFragment : AppCompatDialogFragment() {
             }
         }
 
-        val items = languages.map { language ->
-            val (nativeName, appLanguageName) = OdkLanguages.displayNames(language)
+        val appLocale = Locale.getDefault()
+        val collator = Collator.getInstance(appLocale)
+        val names = languages.associateWith { OdkLanguages.displayNames(it, appLocale) }
+        val tellaLanguage = languages.firstOrNull {
+            OdkLanguages.localeOf(it)?.language == appLocale.language
+        }
+        val ordered = listOfNotNull(tellaLanguage) + languages
+            .filterNot { it == tellaLanguage }
+            .sortedWith(compareBy(collator) { names.getValue(it).second.ifEmpty { names.getValue(it).first } })
+
+        val items = ordered.map { language ->
+            val (nativeName, appLanguageName) = names.getValue(language)
             ViewLanguageItem(
                 languageSmallText = appLanguageName,
                 languageBigText = nativeName,
@@ -96,6 +108,6 @@ class CollectFormLanguageDialogFragment : AppCompatDialogFragment() {
                 onLanguageClicked = { selectedLanguage = language }
             )
         }
-        languageSelectorAdapter.setLanguages(items, languages.indexOf(current).coerceAtLeast(0))
+        languageSelectorAdapter.setLanguages(items, ordered.indexOf(current).coerceAtLeast(0))
     }
 }
