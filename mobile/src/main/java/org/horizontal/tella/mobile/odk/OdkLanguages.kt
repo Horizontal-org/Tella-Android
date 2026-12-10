@@ -27,6 +27,12 @@ object OdkLanguages {
         return nameOf(codeLocale, codeLocale) to nameOf(codeLocale, appLocale)
     }
 
+    @JvmStatic
+    fun localeOf(label: String): Locale? {
+        val (name, code) = splitLabel(label)
+        return languagesByName[name.lowercase(Locale.ROOT)] ?: localeFromCode(code)
+    }
+
     private val languagesByName: Map<String, Locale> by lazy {
         val names = HashMap<String, Locale>()
         Locale.getISOLanguages().map { Locale(it) }.filter { isKnown(it) }.forEach { locale ->
