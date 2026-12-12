@@ -63,7 +63,7 @@
         <item quantity="many">Файлів успішно переміщено</item>
         <item quantity="other">Файлів успішно переміщено</item>
     </plurals>
-    <string name="Vault_Confirm_delete_Description">Деякі з вибраних файлів наразі використовуються у ваших з’єднаннях. Видалення може вплинути на форми та звіти, які ще не були надіслані.</string>
+    <string name="Vault_Confirm_delete_Description">Деякі з вибраних файлів наразі використовуються у ваших підключеннях. Видалення може вплинути на форми та звіти, які ще не були надіслані.</string>
     <string name="Vault_Warning_Title">Попередження</string>
     <string name="Vault_Delete_anyway">Все одно видалити</string>
     <string name="Vault_Keep_Original">ЗАЛИШИТИ ОРИГІНАЛ</string>
@@ -73,7 +73,7 @@
     <string name="Vault_SaveToDevice_SheetTitle">Зберегти \"%1$s\" на пристрій?</string>
     <string name="Vault_SaveToDevice_SheetAction">ЗБЕРЕГТИ НА ПРИСТРІЙ</string>
     <string name="Vault_Folder_Empty_Msg">Ця папка порожня! Натисніть кнопку + нижче, щоб імпортувати файл або створити папку.</string>
-    <string name="Vault_Viewer_Pdf_Page">Page %1$d of %2$d</string>
-    <string name="Vault_Viewer_Cannot_Open_File">This file could not be opened</string>
-    <string name="Vault_Viewer_unsupported_Format">This file format cannot be opened in Tella</string>
+    <string name="Vault_Viewer_Pdf_Page">Сторінка %1$d із %2$d</string>
+    <string name="Vault_Viewer_Cannot_Open_File">Не вдалося відкрити цей файл</string>
+    <string name="Vault_Viewer_unsupported_Format">Цей формат файлу неможливо відкрити в Tella</string>
 </resources>
