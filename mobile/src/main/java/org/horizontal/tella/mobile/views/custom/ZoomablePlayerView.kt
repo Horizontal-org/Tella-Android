@@ -3,6 +3,7 @@ package org.horizontal.tella.mobile.views.custom
 import android.animation.ValueAnimator
 import android.annotation.SuppressLint
 import android.content.Context
+import android.content.res.Configuration
 import android.graphics.Rect
 import android.graphics.RectF
 import android.util.AttributeSet
@@ -98,6 +99,17 @@ class ZoomablePlayerView @JvmOverloads constructor(
     override fun setPlayer(player: Player?) {
         if (player !== this.player) resetZoom()
         super.setPlayer(player)
+    }
+
+    private var orientation = resources.configuration.orientation
+
+    // Pan offsets are only valid for the old size. Not onSizeChanged: toggling system bars resizes too.
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        if (newConfig.orientation != orientation) {
+            orientation = newConfig.orientation
+            resetZoom()
+        }
     }
 
     fun resetZoom() {

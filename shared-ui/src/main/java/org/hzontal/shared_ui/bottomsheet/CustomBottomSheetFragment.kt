@@ -2,6 +2,7 @@ package org.hzontal.shared_ui.bottomsheet
 
 import android.app.Dialog
 import android.content.DialogInterface
+import android.content.res.Configuration
 import android.graphics.Color
 import android.graphics.drawable.ColorDrawable
 import android.os.Build
@@ -280,12 +281,36 @@ open class CustomBottomSheetFragment : BottomSheetDialogFragment() {
                     // can make short-content sheets appear pinned at the top of the screen.
                     if (isFullscreen) {
                         BottomSheetBehavior.from(it).state = BottomSheetBehavior.STATE_EXPANDED
+                    } else {
+                        applyOrientation(it, resources.configuration.orientation)
                     }
                 }
             }
         }
 
         return dialog
+    }
+
+    /** Top sheets opt out: forcing them open in landscape isn't needed. */
+    protected open val expandInLandscape: Boolean = true
+
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        if (isFullscreen) return
+        // The sheet may have been opened in portrait and rotated while open.
+        dialog?.findViewById<View>(R.id.design_bottom_sheet)?.let { applyOrientation(it, newConfig.orientation) }
+    }
+
+    // In landscape the default peek height only fits the title, hiding the actions.
+    private fun applyOrientation(sheet: View, orientation: Int) {
+        if (!expandInLandscape) return
+        val behavior = BottomSheetBehavior.from(sheet)
+        if (orientation == Configuration.ORIENTATION_LANDSCAPE) {
+            behavior.skipCollapsed = true
+            behavior.state = BottomSheetBehavior.STATE_EXPANDED
+        } else {
+            behavior.skipCollapsed = false
+        }
     }
 
     companion object {
