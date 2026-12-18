@@ -10,6 +10,7 @@ import org.hzontal.shared_ui.R
 
 class CustomTopSheetFragment : CustomBottomSheetFragment() {
 
+    override val expandInLandscape: Boolean = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
