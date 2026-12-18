@@ -1,3 +1,5 @@
+[![Translation status](https://hosted.weblate.org/widget/tella/android/svg-badge.svg)](https://hosted.weblate.org/engage/tella/)
+
 <img src="docs/Tella2.0-feature.png" alt="Tella" width="350"/>
 
 ## Table of Contents
@@ -22,11 +24,11 @@
 
 In challenging environments, with limited or no internet connectivity or in the face of repression, Tella is an app that makes it easier and safer to document human rights violations and collect data. Tella is available Android and iOS. 
 
-More information about how to get Tella --including user guides-- can be found on our [documentation platform](https://tella-app.org/docs).
+More information about how to get Tella --including user guides-- can be found on our [documentation platform](https://tella.app/docs/).
 
-| [![Camouflage](docs/Camouflage.gif)](https://tella-app.org/features#encryption/)  | [![Encrypting](docs/Encrypting.gif)](https://tella-app.org/) | [![Server Connections](docs/Server.gif)](https://tella-app.org/for-organizations) |
+| [![Camouflage](docs/Camouflage.gif)](https://tella.app/features#encryption)  | [![Encrypting](docs/Encrypting.gif)](https://tella.app/) | [![Server Connections](docs/Server.gif)](https://tella.app/for-organizations) |
 |:---:|:---:|:---:|
-| [Tella camouflaged as a calculator](https://tella-app.org/features#camouflage) | [Taking and encrypting a video](https://tella-app.org/features#encryption) | [Sending data to a server](https://tella-app.org/for-organizations) |
+| [Tella camouflaged as a calculator](https://tella.app/features#camouflage) | [Taking and encrypting a video](https://tella.app/features#encryption) | [Sending data to a server](https://tella.app/for-organizations) |
 
 Tella:
 - encrypts photo, video, documents and audio files in a separate gallery so it cannot be accessed from the phone's regular gallery or file explorer.
@@ -55,21 +57,11 @@ Tella is used by:
 - Electoral observation and monitoring organizations to monitor elections from inside and outside polling stations in real time and expose electoral fraud.
 - Research institutions and international organizations to conduct research, interviews or surveys in challenging environments, particularly in conflict areas.
 
-You can read usage stories [here](https://tella-app.org/user-stories).
+You can read usage stories [here](https://tella.app/user-stories).
 
 ## Detailed list of features <a id="features"></a>
 
-A detailed list of all Tella features can be found here: https://tella-app.org/features. 
-
-
-## How to get Tella and start using it? <a id="use-tella"></a>
-
-Tella is currently available on Android, iOS and the F-Droid store. We also share the Tella .apk to be installed manually. [Here there is more information](https://tella-app.org/faq#general). A step-by-step guide on how to use Tella can be found [here](https://tella-app.org/get-started-android).
-
-
-## Detailed list of features <a id="features"></a>
-
-A detailed list of features for Tella Android, Tella Android FOSS and Tella iOS can be found [on the documentation](https://tella-app.org/features).
+A detailed list of features for Tella Android, Tella Android FOSS and Tella iOS can be found [on the documentation](https://tella.app/features).
 
 ## How to get Tella and start using it? <a id="use-tella"></a>
 
@@ -89,13 +81,13 @@ We also maintain **Tella Android FOSS** in the [F-Droid store](https://f-droid.o
 | **`playstore`** | Tella Android | `org.hzontal.tella` | Includes Firebase Crashlytics, Google Drive, Dropbox, and Google sign-in |
 | **`fdroid`** | Tella Android FOSS | `org.hzontal.tellaFOSS` | Excludes proprietary Google and Dropbox SDKs; published on F-Droid |
 
-Details about features available in each version can be found on the [Tella documentation](https://tella-app.org/features).
+Details about features available in each version can be found on the [Tella documentation](https://tella.app/features).
 
 F-Droid release builds pass `-Pfdroid` (see `fastlane/README.md` and `docs/fdroid-release-verification.md`).
 
 
 ### Get started on Tella Android
-A get started guide for Tella Android is available [here](https://tella-app.org/get-started-android).
+A get started guide for Tella Android is available [here](https://tella.app/get-started-android).
 
 
 ## Tech & frameworks used <a id="tech-used"></a>
@@ -108,7 +100,7 @@ This software uses the following open source packages:
 
 ## Contributing to the code <a id="contributing"></a>
 
-**Step 1: Get familiar with Tella.** The best way is simply to download Tella play with it and try the different features, or [read our documentation here](https://docs.tella-app.org).
+**Step 1: Get familiar with Tella.** The best way is simply to download Tella play with it and try the different features, or [read our documentation here](https://tella.app/docs/).
 
 **Step 2: Find an issue to work on.** Please find an issue that you would like to take on and comment to assign yourself if no one else has done so already.  Also, feel free to ask us about priorities, general guidance, and we will get back to you ASAP!
 
@@ -121,14 +113,16 @@ This software uses the following open source packages:
 **Step 6: Pushing your branch and creating a pull request** Push your branch up and create a pull request. Please indicate which issue your PR addresses in the title.
 
 ## Translating the app <a id="translating"></a>
-Tella is currently available in [more than 25 languages](https://tella-app.org/translating-tella). We are always looking to translate Tella into more languages. 
+Tella is currently available in [more than 20 languages](https://tella.app/translating-tella). We are always looking to translate Tella into more languages.
 
-If you are interested in adding a new language, or if you noticed a mistake or a missing translation, you can join [follow our contributing guidelines](https://tella-app.org/translating-tella/#how-do-i-become-a-translator). 
+Tella is translated by users and supporters on [Weblate](https://hosted.weblate.org/engage/tella/). If you'd like to help make Tella available in your language, or if you noticed a mistake or a missing translation, you can join and start translating there — no coding required. More guidance on how to do it [here](https://tella.app/translating-tella). If you need any help, please [contact us!](https://tella.app/contact-us)
+
+[![Tella Android translation progress](https://hosted.weblate.org/widget/tella/android/multi-auto.svg)](https://hosted.weblate.org/engage/tella/)
 
 ## Contact us <a id="contact"></a>
 We love hearing from users, designers, and developers!
 
-We offer different ways to [contact us](https://tella-app.org/contact-us). 
+We offer different ways to [contact us](https://tella.app/contact-us). 
 
  If you have any question, ideas or suggestions on how we can improve or what new features we should add, or if you need support deploying Tella, don't hesitate to reach out!
 
