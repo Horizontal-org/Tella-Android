@@ -1,6 +1,5 @@
 package org.horizontal.tella.mobile.views.custom;
 
-import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.util.AttributeSet;
@@ -140,14 +139,14 @@ public class CollectAttachmentPreviewView extends LinearLayout implements IColle
         binding.fileSize.setText(FileUtil.getFileSizeString(vaultFile.size));
     }
 
+    // Not cast to Activity: in Uwazi (a Hilt fragment) the context is a wrapper and the cast threw silently.
     private void showVideoViewerActivity() {
         if (vaultFile == null) {
             return;
         }
 
         try {
-            Activity activity = (Activity) getContext();
-            activity.startActivity(new Intent(getContext(), VideoViewerActivity.class)
+            getContext().startActivity(new Intent(getContext(), VideoViewerActivity.class)
                     .putExtra(VideoViewerActivity.VIEW_VIDEO, vaultFile)
                     .putExtra(VideoViewerActivity.NO_ACTIONS, true));
         } catch (Exception e) {
@@ -161,8 +160,7 @@ public class CollectAttachmentPreviewView extends LinearLayout implements IColle
         }
 
         try {
-            Activity activity = (Activity) getContext();
-            activity.startActivity(new Intent(getContext(), PhotoViewerActivity.class)
+            getContext().startActivity(new Intent(getContext(), PhotoViewerActivity.class)
                     .putExtra(PhotoViewerActivity.VIEW_PHOTO, vaultFile)
                     .putExtra(PhotoViewerActivity.NO_ACTIONS, true));
         } catch (Exception e) {
@@ -176,8 +174,7 @@ public class CollectAttachmentPreviewView extends LinearLayout implements IColle
         }
 
         try {
-            Activity activity = (Activity) getContext();
-            activity.startActivity(new Intent(getContext(), AudioPlayActivity.class)
+            getContext().startActivity(new Intent(getContext(), AudioPlayActivity.class)
                     .putExtra(AudioPlayActivity.PLAY_MEDIA_FILE, vaultFile)
                     .putExtra(AudioPlayActivity.NO_ACTIONS, true));
         } catch (Exception e) {
