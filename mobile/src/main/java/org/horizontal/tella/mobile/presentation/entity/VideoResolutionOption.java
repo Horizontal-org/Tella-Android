@@ -8,11 +8,21 @@ public class VideoResolutionOption {
     private final String alias;
     private final QualitySelector qualitySelector;
     private final int stringResId;
+    private final String detail;
+    private final int feedbackResId;
 
-    public VideoResolutionOption(@NonNull String alias, @NonNull QualitySelector qualitySelector, @StringRes int stringResId) {
+    public VideoResolutionOption(
+            @NonNull String alias,
+            @NonNull QualitySelector qualitySelector,
+            @StringRes int stringResId,
+            @NonNull String detail,
+            @StringRes int feedbackResId
+    ) {
         this.alias = alias;
         this.qualitySelector = qualitySelector;
         this.stringResId = stringResId;
+        this.detail = detail;
+        this.feedbackResId = feedbackResId;
     }
 
     @NonNull
@@ -28,5 +38,15 @@ public class VideoResolutionOption {
     @StringRes
     public int getVideoQualityStringResourceId() {
         return stringResId;
+    }
+
+    @NonNull
+    public String getDetail() {
+        return detail;
+    }
+
+    @StringRes
+    public int getFeedbackStringResourceId() {
+        return feedbackResId;
     }
 }
