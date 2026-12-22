@@ -278,11 +278,16 @@ Turn on GPS so Tella can record the position of your evidence.</string>
   <string name="recorder_meta_space.available.days">%1$d days %2$d hours (%3$s) left</string>
   <string name="recorder_meta_space.available.hours">%1$d hours %2$d min (%3$s) left</string>
   <string name="camera_video.resolution_dialog.title">Select video resolution</string>
-  <string name="camera_video.resolution_dialog.expl">Higher resolution means that the video will be of higher quality but the file size will also be larger.</string>
+  <string name="camera_video.resolution_dialog.expl">A higher resolution means that the video will be of higher quality, but the file size will also be larger.</string>
   <string name="camera_video.resolution_select_highest">Highest possible</string>
   <string name="camera_video.resolution_select_1080p">High (1080p)</string>
   <string name="camera_video.resolution_select_720p">Medium (720p)</string>
   <string name="camera_video.resolution_select_480p">Low (480p)</string>
+  <string name="camera_resolution_title">Resolution</string>
+  <string name="camera_resolution_highest_feedback">HIGHEST POSSIBLE RESOLUTION</string>
+  <string name="camera_resolution_high_feedback">HIGH RESOLUTION</string>
+  <string name="camera_resolution_medium_feedback">MEDIUM RESOLUTION</string>
+  <string name="camera_resolution_low_feedback">LOW RESOLUTION</string>
   <string name="camera_flash_title">Flash</string>
   <string name="camera_grid_title">Grid</string>
   <string name="camera_aspect_ratio_title">Aspect</string>

@@ -29,7 +29,6 @@ import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.viewModels
 import androidx.annotation.OptIn
-import androidx.appcompat.app.AlertDialog
 import androidx.camera.camera2.interop.Camera2CameraInfo
 import androidx.camera.camera2.interop.Camera2Interop
 import androidx.camera.camera2.interop.ExperimentalCamera2Interop
@@ -52,6 +51,7 @@ import androidx.camera.video.VideoRecordEvent
 import androidx.camera.view.PreviewView
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
+import androidx.core.view.children
 import androidx.core.view.isVisible
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
@@ -71,8 +71,8 @@ import org.horizontal.tella.mobile.media.MediaFileHandler
 import org.horizontal.tella.mobile.mvp.contract.IMetadataAttachPresenterContract
 import org.horizontal.tella.mobile.mvp.presenter.MetadataAttacher
 import org.horizontal.tella.mobile.mvvm.viewmodel.TellaFileUploadSchedulerViewModel
+import org.horizontal.tella.mobile.presentation.entity.VideoResolutionOption
 import org.horizontal.tella.mobile.util.C
-import org.horizontal.tella.mobile.util.CameraDialogsUtil
 import org.horizontal.tella.mobile.util.VideoResolutionManager
 import org.horizontal.tella.mobile.util.crash.CrashReporterProvider
 import org.horizontal.tella.mobile.util.getDuplicateErrorMessageResId
@@ -116,7 +116,6 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
     private var progressDialog: ProgressDialog? = null
     private var capturedMediaFile: VaultFile? = null
     private var lastMediaFile: VaultFile? = null
-    private var videoQualityDialog: AlertDialog? = null
     private var videoResolutionManager: VideoResolutionManager? = null
     private var lastClickTime = System.currentTimeMillis()
     private var currentRootParent: String? = null
@@ -315,7 +314,6 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         previewController.resetFocus()
         super.onDestroy()
         hideProgressDialog()
-        hideVideoResolutionDialog()
         shutterSound?.release()
         shutterSound = null
         cameraProvider?.unbindAll()
@@ -751,20 +749,40 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         }
     }
 
-    private fun chooseVideoResolution() {
-        videoResolutionManager?.let { manager ->
-            videoQualityDialog = CameraDialogsUtil.showVideoResolutionDialog(
-                this,
-                { applyVideoQuality() },
-                manager
-            )
+    private fun showResolutionPanel() {
+        if (videoResolutionManager == null) return
+        updateResolutionOptions()
+        setCameraPanel(binding.resolutionPanel)
+    }
+
+    private fun updateResolutionOptions() {
+        val manager = videoResolutionManager ?: return
+        val selectedKey = manager.videoQualityOptionKey
+        binding.resolutionOptions.removeAllViews()
+        manager.optionsList.forEach { option ->
+            val view = layoutInflater.inflate(
+                R.layout.camera_resolution_option, binding.resolutionOptions, false
+            ) as TextView
+            // Translated labels look like "High (1080p)"; the resolution goes on its own line
+            val name = getString(option.videoQualityStringResourceId).split('(', '（').first().trim()
+            view.text = "$name\n${option.detail}"
+            view.isSelected = option.videoQualityKey == selectedKey
+            view.setOnClickListener { selectVideoResolution(option) }
+            binding.resolutionOptions.addView(view)
         }
     }
 
-    private fun applyVideoQuality() {
-        if (mode == CameraMode.VIDEO) {
-            startVideo()
+    private fun selectVideoResolution(option: VideoResolutionOption) {
+        val manager = videoResolutionManager ?: return
+        // Rebinding the camera would cut off a recording in progress
+        if (mode != CameraMode.VIDEO || videoRecording) return
+        if (option.videoQualityKey == manager.videoQualityOptionKey) return
+        manager.putVideoQualityOption(option.videoQualityKey)
+        binding.resolutionOptions.children.forEachIndexed { index, view ->
+            view.isSelected = manager.optionsList[index].videoQualityKey == option.videoQualityKey
         }
+        binding.statusBadge.show(option.feedbackStringResourceId, true)
+        startVideo()
     }
 
     @OptIn(ExperimentalCamera2Interop::class)
@@ -787,13 +805,6 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         }
         if (mode == CameraMode.VIDEO && videoResolutionManager != null) {
             resolutionButton.visibility = View.VISIBLE
-        }
-    }
-
-    private fun hideVideoResolutionDialog() {
-        if (videoQualityDialog != null) {
-            videoQualityDialog!!.dismiss()
-            videoQualityDialog = null
         }
     }
 
@@ -851,7 +862,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         binding.switchButton.setOnClickListener { onSwitchClicked() }
         binding.flashButton.setOnClickListener { showFlashPanel() }
         binding.previewImage.setOnClickListener { onPreviewClicked() }
-        binding.resolutionButton.setOnClickListener { chooseVideoResolution() }
+        binding.resolutionButton.setOnClickListener { showResolutionPanel() }
         setupCameraOptions()
     }
 
@@ -863,8 +874,10 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         binding.menuGridButton.setOnClickListener { onGridClicked() }
         binding.menuFlashButton.setOnClickListener { showFlashPanel() }
         binding.menuAspectRatioValue.setOnClickListener { showAspectRatioPanel() }
+        binding.menuResolutionButton.setOnClickListener { showResolutionPanel() }
         binding.flashBackButton.setOnClickListener { showMorePanel() }
         binding.aspectRatioBackButton.setOnClickListener { showMorePanel() }
+        binding.resolutionBackButton.setOnClickListener { showMorePanel() }
 
         listOf(
             binding.flashOffOption to ImageCapture.FLASH_MODE_OFF,
@@ -887,6 +900,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
     }
 
     private fun showMorePanel() {
+        binding.resolutionMenuItem.isVisible = resolutionButton.isVisible
         setCameraPanel(binding.morePanel)
     }
 
@@ -903,7 +917,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
 
     private fun hideCameraOptions(): Boolean {
         val wasVisible = binding.morePanel.isVisible || binding.flashPanel.isVisible ||
-            binding.aspectRatioPanel.isVisible
+            binding.aspectRatioPanel.isVisible || binding.resolutionPanel.isVisible
         setCameraPanel(null)
         return wasVisible
     }
@@ -912,6 +926,7 @@ class CameraActivity : MetadataActivity(), IMetadataAttachPresenterContract.IVie
         binding.morePanel.isVisible = panel === binding.morePanel
         binding.flashPanel.isVisible = panel === binding.flashPanel
         binding.aspectRatioPanel.isVisible = panel === binding.aspectRatioPanel
+        binding.resolutionPanel.isVisible = panel === binding.resolutionPanel
         binding.panelDismissArea.isVisible = panel != null
         binding.cameraZoom.isVisible = panel == null
         binding.moreButton.isVisible = panel == null

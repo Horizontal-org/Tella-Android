@@ -87,6 +87,15 @@
                 <TextView style="@style/CameraDesignMenuLabel" android:importantForAccessibility="no"
                     android:text="@string/camera_grid_title" />
             </LinearLayout>
+            <LinearLayout android:id="@+id/resolutionMenuItem" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:gravity="center" android:orientation="vertical" android:visibility="gone">
+                <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/menuResolutionButton"
+                    style="@style/CameraDesignMenuButton" android:contentDescription="@string/action_choose_resolution"
+                    android:scaleType="fitCenter" android:src="@drawable/ic_tune_white" />
+                <TextView style="@style/CameraDesignMenuLabel" android:importantForAccessibility="no"
+                    android:text="@string/camera_resolution_title" />
+            </LinearLayout>
             <LinearLayout android:id="@+id/aspectRatioMenuItem" android:layout_width="0dp"
                 android:layout_height="wrap_content" android:layout_weight="1"
                 android:gravity="center" android:orientation="vertical">
@@ -161,6 +170,25 @@
                     android:contentDescription="@string/camera_aspect_ratio_full"
                     android:text="@string/camera_aspect_ratio_full" />
             </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/resolutionPanel" style="@style/CameraDesignPanel"
+            android:orientation="vertical" android:padding="16dp" android:visibility="gone">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="40dp">
+                <TextView android:id="@+id/resolutionPanelTitle" style="@style/CameraDesignPanelTitle" android:layout_gravity="center"
+                    android:accessibilityHeading="true" android:text="@string/camera_resolution_title" />
+                <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/resolutionBackButton"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:layout_gravity="start|center_vertical"
+                    android:background="@drawable/camera_option_background"
+                    android:contentDescription="@string/camera_back_to_more_options"
+                    android:padding="10dp" android:scaleType="fitCenter"
+                    app:srcCompat="@drawable/ic_camera_back" />
+            </FrameLayout>
+            <TextView style="@style/Typography.ButtonDetailRegular" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp" android:gravity="center"
+                android:text="@string/camera_video.resolution_dialog.expl" android:textColor="@android:color/white" />
+            <GridLayout android:id="@+id/resolutionOptions" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp" android:columnCount="2" />
         </LinearLayout>
         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
             android:layout_gravity="top|center_horizontal" android:layout_marginTop="8dp"
