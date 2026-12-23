@@ -2,6 +2,7 @@ package org.horizontal.tella.mobile.views.activity.viewer.pager
 
 import android.content.Context
 import android.content.Intent
+import android.content.res.Configuration
 import android.graphics.Color
 import android.graphics.Rect
 import android.graphics.RectF
@@ -84,6 +85,8 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        // Follow device rotation (and its auto-rotate setting) instead of BaseActivity's phone portrait lock.
+        isManualOrientation = true
         val unlocked = MyApplication.getMainKeyHolder().exists()
         // Do not recreate viewer/edit fragments from saved state before unlocking.
         super.onCreate(if (unlocked) savedInstanceState else null)
@@ -123,7 +126,10 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
     private fun applyToolbarUnderStatusBar() {
         val toolbarHeight = binding.toolbar.layoutParams.height
         ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
-            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            // Cutout too: in landscape the camera notch sits on a side edge.
+            val bars = insets.getInsets(
+                WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout()
+            )
             v.setPadding(bars.left, 0, bars.right, bars.bottom)
             with(binding.toolbar) {
                 setPadding(paddingLeft, bars.top, paddingRight, paddingBottom)
@@ -176,6 +182,9 @@ class MediaPagerActivity : BaseLockActivity(), ViewerHost {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R || seeThrough == windowSeeThrough) return
         if (seeThrough) {
             if (exitTarget == null) return
+            // A see-through window lets the portrait-locked screen behind dictate orientation,
+            // flipping the display mid-pinch. In landscape, pinch just closes without it.
+            if (resources.configuration.orientation == Configuration.ORIENTATION_LANDSCAPE) return
             window.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
             windowSeeThrough = setTranslucent(true)
             if (!windowSeeThrough) window.setBackgroundDrawable(ColorDrawable(Color.BLACK))

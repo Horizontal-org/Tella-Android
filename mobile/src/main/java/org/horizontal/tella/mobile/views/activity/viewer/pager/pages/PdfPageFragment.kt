@@ -56,6 +56,16 @@ class PdfPageFragment : ViewerPageFragment() {
             pages = RecyclerView(context).also {
                 it.layoutManager = LinearLayoutManager(context)
                 it.overScrollMode = View.OVER_SCROLL_NEVER
+                // Pages are rendered at the list's width, so re-render after rotation. Keyed on
+                // orientation: hiding the side nav bar in landscape also changes the width.
+                var orientation = it.resources.configuration.orientation
+                it.addOnLayoutChangeListener { _, left, _, right, _, oldLeft, _, oldRight, _ ->
+                    val current = it.resources.configuration.orientation
+                    if (current != orientation && right - left != oldRight - oldLeft) {
+                        orientation = current
+                        it.post { pageAdapter?.notifyDataSetChanged() }
+                    }
+                }
                 addView(it, FrameLayout.LayoutParams(-1, -1))
             }
             loading = ProgressBar(context).also {
@@ -165,7 +175,10 @@ class PdfPageFragment : ViewerPageFragment() {
             return PageHolder(ImageView(parent.context).apply {
                 setBackgroundColor(Color.WHITE)
                 scaleType = ImageView.ScaleType.FIT_CENTER
-                layoutParams = RecyclerView.LayoutParams(-1, parent.resources.displayMetrics.heightPixels)
+                layoutParams = RecyclerView.LayoutParams(
+                    -1,
+                    parent.height.takeIf { it > 0 } ?: parent.resources.displayMetrics.heightPixels
+                )
                 setOnClickListener { viewerHost.toggleChrome() }
             }).also { holders.add(it) }
         }
